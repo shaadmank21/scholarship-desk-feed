@@ -126,7 +126,21 @@
    "nursing",
    "medicine",
    "dental",
-   "pharmacy "
+   "pharmacy ",
+   "china",
+   "chinese",
+   "australia",
+   "new zealand",
+   "malaysia",
+   "taiwan",
+   "hong kong",
+   "singapore",
+   "brunei",
+   "thailand",
+   "russia",
+   "indonesia",
+   "india ",
+   "pakistan"
   ]
  },
  "link_check_days": 7,
