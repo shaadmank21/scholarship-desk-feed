@@ -1,0 +1,307 @@
+#!/usr/bin/env python3
+"""Scholarship Desk notifier.
+
+Runs once a day (GitHub Actions) and:
+  1. emails deadline reminders for your opportunities (30/14/7/3/1/0 days before by default),
+  2. searches RSS feeds for NEW fully funded master's leads that match your fields,
+  3. watches official pages and tells you when one changes (re-check the deadline!),
+  4. checks every apply/official link once a week and flags links that stopped working,
+  5. writes data/feed.json, which your Scholarship Desk HTML reads when online.
+
+Standard library only. Run locally with:  python notifier.py --dry-run
+"""
+import datetime as dt
+import hashlib
+import html
+import json
+import os
+import re
+import smtplib
+import ssl
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from email.mime.multipart import MIMEMultipart
+from email.mime.text import MIMEText
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+CFG = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
+DATA_PATH = os.path.join(ROOT, "data", "opportunities.json")
+FEED_PATH = os.path.join(ROOT, "data", "feed.json")
+STATE_PATH = os.path.join(ROOT, "state", "state.json")
+DRY = "--dry-run" in sys.argv or not (os.environ.get("GMAIL_USER") and os.environ.get("GMAIL_APP_PASSWORD"))
+UA = {"User-Agent": "Mozilla/5.0 (ScholarshipDeskNotifier; personal use)"}
+
+# Bangladesh time (UTC+6) decides what "today" is.
+TODAY = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=6)).date()
+
+
+def log(*a):
+    print("[notifier]", *a, flush=True)
+
+
+def load_json(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
+
+
+def fetch(url, timeout=25):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        raw = r.read(3_000_000)
+        enc = r.headers.get_content_charset() or "utf-8"
+    return raw.decode(enc, errors="replace")
+
+
+def strip_html(text):
+    text = re.sub(r"(?is)<(script|style|noscript).*?</\1>", " ", text)
+    text = re.sub(r"(?s)<[^>]+>", " ", text)
+    text = html.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+# ---------------------------------------------------------------- 1. reminders
+def tracked(data):
+    ids = set(CFG.get("track_ids") or [])
+    if ids:
+        return [d for d in data if d["id"] in ids]
+    return [d for d in data if d.get("fit", {}).get("score", 0) >= CFG.get("min_fit", 75)
+            and d.get("funding", {}).get("level") in ("Full", "Full (low stipend)")]
+
+
+def deadlines(data):
+    hits, upcoming = [], []
+    days_list = set(CFG.get("remind_days", [30, 14, 7, 3, 1, 0]))
+    for d in tracked(data):
+        if not d.get("deadline"):
+            continue
+        dl = dt.date.fromisoformat(d["deadline"])
+        left = (dl - TODAY).days
+        if left < 0:
+            continue
+        row = {"name": d.get("short") or d["name"], "deadline": d["deadline"], "left": left,
+               "apply": d.get("apply") or d.get("official") or "", "expected": d.get("dateStatus") == "expected"}
+        if left in days_list:
+            hits.append(row)
+        if left <= CFG.get("digest_window_days", 45):
+            upcoming.append(row)
+    return sorted(hits, key=lambda r: r["left"]), sorted(upcoming, key=lambda r: r["left"])
+
+
+# ---------------------------------------------------------------- 2. new leads
+def matches(text):
+    t = text.lower()
+    k = CFG["keywords"]
+    return (any(w in t for w in k["field"]) and any(w in t for w in k["funding"])
+            and any(w in t for w in k["level"]) and not any(w in t for w in k["exclude"]))
+
+
+def parse_feed(xml_text):
+    items = []
+    root = ET.fromstring(xml_text.encode("utf-8", errors="replace"))
+    for it in root.iter():
+        tag = it.tag.split("}")[-1]
+        if tag not in ("item", "entry"):
+            continue
+        get = lambda name: next((c for c in it if c.tag.split("}")[-1] == name), None)
+        title = (get("title").text or "") if get("title") is not None else ""
+        link_el = get("link")
+        link = ""
+        if link_el is not None:
+            link = link_el.text or link_el.attrib.get("href", "")
+        desc_el = get("description") if get("description") is not None else get("summary")
+        desc = strip_html(desc_el.text or "") if desc_el is not None else ""
+        items.append({"title": strip_html(title), "url": link.strip(), "desc": desc[:400]})
+    return items
+
+
+def find_leads(state, known_urls):
+    seen = set(state.setdefault("seen_leads", []))
+    new = []
+    for src in CFG.get("rss_feeds", []):
+        try:
+            items = parse_feed(fetch(src))
+        except Exception as e:  # network/parse errors never stop the run
+            log("feed failed:", src, "-", e)
+            continue
+        host = urllib.parse.urlparse(src).netloc
+        for it in items:
+            if not it["url"] or it["url"] in seen or it["url"] in known_urls:
+                continue
+            seen.add(it["url"])
+            if matches(it["title"] + " " + it["desc"]):
+                new.append({"id": hashlib.sha1(it["url"].encode()).hexdigest()[:12], "title": it["title"],
+                            "url": it["url"], "source": host, "found": TODAY.isoformat(), "snippet": it["desc"][:240]})
+    state["seen_leads"] = list(seen)[-5000:]
+    log(f"{len(new)} new leads")
+    return new
+
+
+# ---------------------------------------------------------------- 3. page watch
+DATE_HINT = re.compile(r"(?i)(deadline|apply by|closes?|application period|until)[^.]{0,90}")
+
+
+def watch_pages(data, state):
+    hashes = state.setdefault("page_hashes", {})
+    changed = []
+    pages = [d for d in tracked(data) if d.get("official")][: CFG.get("max_pages", 40)]
+    for d in pages:
+        url = d["official"]
+        try:
+            text = strip_html(fetch(url))
+        except Exception as e:
+            log("page failed:", url, "-", e)
+            continue
+        h = hashlib.sha256(text.encode()).hexdigest()
+        if url in hashes and hashes[url] != h:
+            m = DATE_HINT.search(text)
+            changed.append({"name": d.get("short") or d["name"], "url": url, "hint": m.group(0) if m else ""})
+        hashes[url] = h
+    log(f"{len(changed)} official pages changed")
+    return changed
+
+
+# ---------------------------------------------------------------- 4. link health
+BLOCKED = {401, 403, 405, 406, 429, 451, 503, 999}  # bot walls: not proof the page is gone
+
+
+def base_domain(host):
+    parts = (host or "").lower().split(".")
+    if len(parts) >= 3 and parts[-2] in ("ac", "co", "go", "or", "edu", "gov", "com", "org", "re", "ne"):
+        return ".".join(parts[-3:])
+    return ".".join(parts[-2:])
+
+
+def probe(url, timeout=20):
+    """Return (status, final_url, note). status: ok | bad | unknown."""
+    for method in ("HEAD", "GET"):
+        try:
+            req = urllib.request.Request(url, headers=UA, method=method)
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                final = r.geturl()
+                if base_domain(urllib.parse.urlparse(final).netloc) != base_domain(urllib.parse.urlparse(url).netloc):
+                    return "bad", final, "redirects to another website: " + urllib.parse.urlparse(final).netloc
+                return "ok", final, str(r.status)
+        except urllib.error.HTTPError as e:
+            if method == "HEAD" and e.code in (400, 403, 404, 405, 501):
+                continue  # many servers refuse HEAD; retry with GET
+            if e.code in (404, 410):
+                return "bad", url, f"page not found ({e.code})"
+            if e.code in BLOCKED:
+                return "unknown", url, f"site blocks automated checks ({e.code})"
+            return ("bad" if e.code >= 500 else "unknown"), url, f"HTTP {e.code}"
+        except Exception as e:  # DNS failure, refused, timeout, TLS
+            msg = str(getattr(e, "reason", e))
+            if method == "HEAD":
+                continue
+            if re.search(r"(?i)name or service|getaddrinfo|nodename|no address", msg):
+                return "bad", url, "website address no longer exists"
+            return "unknown", url, msg[:80]
+    return "unknown", url, "no answer"
+
+
+def check_links(data, state):
+    """Weekly (or with --check-links). A link is flagged only after failing on two runs in a row."""
+    last = state.get("links_checked")
+    due = "--check-links" in sys.argv or not last or (TODAY - dt.date.fromisoformat(last)).days >= CFG.get("link_check_days", 7)
+    status = state.setdefault("link_status", {})
+    if not due:
+        return status, []
+    fails = state.setdefault("link_fails", {})
+    newly_bad = []
+    for d in data:
+        for kind in ("apply", "official"):
+            url = d.get(kind)
+            if not url:
+                continue
+            key = f"{d['id']}|{kind}"
+            st, final, note = probe(url)
+            if st == "bad":
+                fails[key] = fails.get(key, 0) + 1
+            elif st == "ok":
+                fails.pop(key, None)
+            if fails.get(key, 0) >= 2 and not status.get(d["id"], {}).get("bad"):
+                newly_bad.append({"name": d.get("short") or d["name"], "url": url, "hint": f"{kind} link: {note}"})
+            rec = status.setdefault(d["id"], {})
+            rec[kind] = {"status": st, "note": note}
+            rec["bad"] = any(fails.get(f"{d['id']}|{k}", 0) >= 2 for k in ("apply", "official"))
+            rec["checked"] = TODAY.isoformat()
+    state["links_checked"] = TODAY.isoformat()
+    log(f"links checked; {sum(1 for v in status.values() if v.get('bad'))} broken, {len(newly_bad)} newly broken")
+    return status, newly_bad
+
+
+# ---------------------------------------------------------------- 5. email
+def email_html(hits, upcoming, leads, changed, broken=()):
+    def rows(items, cols):
+        return "".join("<tr>" + "".join(f"<td style='padding:6px 10px;border-bottom:1px solid #e5e7eb'>{c(i)}</td>" for c in cols) + "</tr>" for i in items)
+    link = lambda u, t: f"<a href='{html.escape(u)}'>{html.escape(t)}</a>" if u else html.escape(t)
+    parts = [f"<h2 style='font-family:system-ui,Segoe UI,sans-serif'>Scholarship Desk – {TODAY:%d %b %Y}</h2>"]
+    if hits:
+        parts.append("<h3>⏰ Reminders today</h3><table>" + rows(hits, [lambda r: f"<b>{r['left']} days</b>", lambda r: link(r['apply'], r['name']), lambda r: r['deadline'] + (" (expected)" if r['expected'] else "")]) + "</table>")
+    if changed:
+        parts.append("<h3>🔄 Official pages changed – re-check deadline/rules</h3><table>" + rows(changed, [lambda r: link(r['url'], r['name']), lambda r: html.escape(r['hint'])]) + "</table>")
+    if broken:
+        parts.append("<h3>Links that stopped working – search the official site instead</h3><table>" + rows(broken, [lambda r: link(r['url'], r['name']), lambda r: html.escape(r['hint'])]) + "</table>")
+    if leads:
+        parts.append(f"<h3>🆕 {len(leads)} new leads (unverified)</h3><table>" + rows(leads[:25], [lambda r: link(r['url'], r['title']), lambda r: html.escape(r['source'])]) + "</table>")
+    if upcoming:
+        parts.append("<h3>📅 Next deadlines</h3><table>" + rows(upcoming, [lambda r: f"{r['left']} d", lambda r: link(r['apply'], r['name']), lambda r: r['deadline']]) + "</table>")
+    parts.append("<p style='color:#6b7280'>Open your Scholarship Desk and press Sync to pull these updates. Always confirm on the official page before applying.</p>")
+    return "<div style='font-family:system-ui,Segoe UI,sans-serif;font-size:14px'>" + "".join(parts) + "</div>"
+
+
+def send(subject, body_html):
+    to = os.environ.get("EMAIL_TO") or CFG.get("email_to", "")
+    if DRY:
+        out = os.path.join(ROOT, "state", "last_email.html")
+        open(out, "w", encoding="utf-8").write(body_html)
+        log(f"DRY RUN – email for {to or '(no address)'} saved to state/last_email.html: {subject}")
+        return
+    msg = MIMEMultipart("alternative")
+    msg["Subject"], msg["From"], msg["To"] = subject, os.environ["GMAIL_USER"], to
+    msg.attach(MIMEText(strip_html(body_html), "plain", "utf-8"))
+    msg.attach(MIMEText(body_html, "html", "utf-8"))
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context()) as s:
+        s.login(os.environ["GMAIL_USER"], os.environ["GMAIL_APP_PASSWORD"])
+        s.sendmail(os.environ["GMAIL_USER"], [to], msg.as_string())
+    log("email sent to", to)
+
+
+# ---------------------------------------------------------------- main
+def main():
+    data = load_json(DATA_PATH, [])
+    state = load_json(STATE_PATH, {})
+    known = {d.get("apply") for d in data} | {d.get("official") for d in data}
+    hits, upcoming = deadlines(data)
+    leads = find_leads(state, known)
+    changed = watch_pages(data, state)
+    link_status, broken = check_links(data, state)
+
+    old = load_json(FEED_PATH, {}).get("candidates", [])
+    cands = (leads + old)[: CFG.get("keep_leads", 150)]
+    feed = {"generated": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).strftime("%Y-%m-%dT%H:%M:%SZ"), "records": data,
+            "candidates": cands, "changed_pages": changed,
+            "link_status": {k: {"bad": v.get("bad", False), "checked": v.get("checked", "")} for k, v in link_status.items()}}
+    json.dump(feed, open(FEED_PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+    digest_day = TODAY.weekday() == CFG.get("digest_weekday", 0)  # 0 = Monday
+    if hits or leads or changed or broken or digest_day or "--force-email" in sys.argv:
+        bits = [f"{len(hits)} reminder(s)" if hits else "", f"{len(leads)} new lead(s)" if leads else "",
+                f"{len(changed)} page change(s)" if changed else "", f"{len(broken)} broken link(s)" if broken else ""]
+        subj = "Scholarships: " + (", ".join(b for b in bits if b) or "weekly summary")
+        send(subj, email_html(hits, upcoming, leads, changed, broken))
+    else:
+        log("nothing to email today")
+    state["last_run"] = TODAY.isoformat()
+    os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
+    json.dump(state, open(STATE_PATH, "w", encoding="utf-8"), indent=1)
+
+
+if __name__ == "__main__":
+    main()

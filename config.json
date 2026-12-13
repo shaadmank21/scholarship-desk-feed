@@ -1,0 +1,86 @@
+{
+ "email_to": "shaadman66@gmail.com",
+ "remind_days": [
+  30,
+  14,
+  7,
+  3,
+  1,
+  0
+ ],
+ "digest_weekday": 0,
+ "digest_window_days": 45,
+ "track_ids": [
+  "fipdes",
+  "bioceb",
+  "chemoinfo",
+  "dafm",
+  "ectplus",
+  "sh-mate-fsqe",
+  "sh-szte-fste",
+  "kaist",
+  "gks-embassy",
+  "aap-shikoku",
+  "ust-kfri",
+  "mext-bd"
+ ],
+ "min_fit": 75,
+ "max_pages": 40,
+ "keep_leads": 150,
+ "rss_feeds": [
+  "https://news.google.com/rss/search?q=%22fully+funded%22+master+%22food+science%22+scholarship+2027&hl=en",
+  "https://news.google.com/rss/search?q=%22Erasmus+Mundus%22+food+OR+chemistry+OR+agriculture+2027&hl=en",
+  "https://news.google.com/rss/search?q=fully+funded+MSc+chemistry+scholarship+2027+international&hl=en",
+  "https://news.google.com/rss/search?q=fully+funded+master+agriculture+scholarship+2027+Korea+OR+Japan+OR+Saudi&hl=en",
+  "https://www.scholars4dev.com/feed/",
+  "https://opportunitydesk.org/feed/",
+  "https://www.mastere.tn/en/feed/",
+  "https://erasmusscholarship.com/feed/"
+ ],
+ "keywords": {
+  "field": [
+   "food",
+   "nutrition",
+   "chemist",
+   "chemical",
+   "agri",
+   "agro",
+   "biotech",
+   "analytical",
+   "bioeconom",
+   "crop",
+   "plant",
+   "dairy",
+   "aquacult",
+   "toxicolog",
+   "catalys",
+   "erasmus mundus"
+  ],
+  "funding": [
+   "fully funded",
+   "fully-funded",
+   "full scholarship",
+   "stipend",
+   "tuition waiver",
+   "erasmus mundus",
+   "monthly allowance",
+   "full funding",
+   "fellowship"
+  ],
+  "level": [
+   "master",
+   "msc",
+   "m.sc",
+   "postgraduate",
+   "graduate"
+  ],
+  "exclude": [
+   "undergraduate only",
+   "bachelor's only",
+   "phd only",
+   "postdoc",
+   "high school"
+  ]
+ },
+ "link_check_days": 7
+}
