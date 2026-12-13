@@ -96,7 +96,7 @@ def deadlines(data):
 # ---------------------------------------------------------------- 2. new leads
 def relevant_title(title):
     """Your fields must appear in the headline itself, and off-topic subjects are dropped."""
-    t = title.lower()
+    t = re.sub(r"\s+[-|–]\s+[^-|–]{2,60}$", "", title).lower()  # drop " - Publisher" from news headlines
     k = CFG["keywords"]
     return any(w in t for w in k["field"]) and not any(w in t for w in k.get("exclude_topics", []))
 
