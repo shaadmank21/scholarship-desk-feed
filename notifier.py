@@ -251,12 +251,74 @@ def check_links(data, state):
     return status, newly_bad
 
 
+# ---------------------------------------------------------------- top picks + new entries
+SITE = "https://shaadmank21.github.io/scholarship-desk-feed./"
+
+
+def eligible(d):
+    f, fee, e = d.get("funding", {}), d.get("fee", {}), d.get("english", {})
+    if f.get("level") not in ("Full", "Full (low stipend)"):
+        return False
+    if fee.get("free") is False and (fee.get("usd") is None or fee["usd"] > 100):
+        return False
+    if e.get("ielts") and e["ielts"] > 7 and not e.get("moi"):
+        return False
+    return not d.get("deadline") or dt.date.fromisoformat(d["deadline"]) >= TODAY
+
+
+def stipend_text(d):
+    s = d.get("funding", {}).get("stip") or {}
+    if s.get("amt"):
+        return f"{s['cur']} {s['amt']:,} a {s.get('per', 'month')}"
+    return s.get("note") or "Stipend included"
+
+
+def card(d, label=""):
+    dl = d.get("deadline")
+    left = (dt.date.fromisoformat(dl) - TODAY).days if dl else None
+    when = f"{dt.date.fromisoformat(dl):%d %b %Y} ({left} days)" if dl else "Date not announced"
+    warn = ""
+    if d.get("fee", {}).get("free") is False:
+        warn = f" · fee ≈ USD {d['fee'].get('usd', '?')}"
+    if (d.get("english", {}).get("ielts") or 0) > 6.5 and not d.get("english", {}).get("moi"):
+        warn += " · needs IELTS 7.0"
+    return (f"<div style='border:1px solid #DCE4DE;border-radius:12px;padding:12px 14px;margin:8px 0'>"
+            f"{('<div style="font-size:12px;color:#9a6a00;font-weight:700">' + label + '</div>') if label else ''}"
+            f"<div style='font-size:16px;font-weight:700;color:#13241B'>{html.escape(d.get('short') or d['name'])}</div>"
+            f"<div style='color:#5C6B63;font-size:13px'>{html.escape(d.get('country', ''))} · {html.escape(stipend_text(d))}"
+            f" · profile fit {d.get('fit', {}).get('score', '?')}/100{html.escape(warn)}</div>"
+            f"<div style='font-size:13px;margin-top:4px'>Deadline: <b>{when}</b></div>"
+            f"<a href='{html.escape(d.get('apply') or d.get('official') or SITE)}' style='display:inline-block;margin-top:8px;background:#1E6B4E;color:#fff;"
+            f"padding:7px 12px;border-radius:8px;text-decoration:none;font-weight:600'>Open application</a></div>")
+
+
+def top_picks(data, n=5):
+    pool = [d for d in data if eligible(d)]
+    soon = [d for d in pool if d.get("deadline") and (dt.date.fromisoformat(d["deadline"]) - TODAY).days <= 120]
+    rank = lambda d: (-(d.get("fit", {}).get("score") or 0), d.get("deadline") or "9999")
+    return sorted(soon or pool, key=rank)[:n]
+
+
+def new_entries(data, state):
+    known = set(state.get("known_ids", []))
+    ids = [d["id"] for d in data]
+    state["known_ids"] = ids
+    if not known:          # first run: remember the list, announce nothing
+        return []
+    return [d for d in data if d["id"] not in known and eligible(d)]
+
+
 # ---------------------------------------------------------------- 5. email
-def email_html(hits, upcoming, leads, changed, broken=()):
+def email_html(hits, upcoming, leads, changed, broken=(), picks=(), added=()):
     def rows(items, cols):
         return "".join("<tr>" + "".join(f"<td style='padding:6px 10px;border-bottom:1px solid #e5e7eb'>{c(i)}</td>" for c in cols) + "</tr>" for i in items)
     link = lambda u, t: f"<a href='{html.escape(u)}'>{html.escape(t)}</a>" if u else html.escape(t)
-    parts = [f"<h2 style='font-family:system-ui,Segoe UI,sans-serif'>Scholarship Desk – {TODAY:%d %b %Y}</h2>"]
+    parts = [f"<h2 style='font-family:system-ui,Segoe UI,sans-serif;color:#13241B'>Scholarship Desk – {TODAY:%d %b %Y}</h2>",
+             f"<p style='color:#5C6B63'>Open your desk: <a href='{SITE}'>{SITE}</a></p>"]
+    if added:
+        parts.append(f"<h3>🎉 New fully funded matches added ({len(added)})</h3>" + "".join(card(d, "NEW") for d in added))
+    if picks:
+        parts.append("<h3>⭐ Your best fully funded opportunities right now</h3>" + "".join(card(d) for d in picks))
     if hits:
         parts.append("<h3>⏰ Reminders today</h3><table>" + rows(hits, [lambda r: f"<b>{r['left']} days</b>", lambda r: link(r['apply'], r['name']), lambda r: r['deadline'] + (" (expected)" if r['expected'] else "")]) + "</table>")
     if changed:
@@ -297,6 +359,8 @@ def main():
     leads = find_leads(state, known)
     changed = watch_pages(data, state)
     link_status, broken = check_links(data, state)
+    added = new_entries(data, state)
+    picks = top_picks(data)
 
     old = load_json(FEED_PATH, {}).get("candidates", [])
     cands = [c for c in (leads + old) if relevant_title(c.get("title", ""))][: CFG.get("keep_leads", 150)]
@@ -306,11 +370,11 @@ def main():
     json.dump(feed, open(FEED_PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     digest_day = TODAY.weekday() == CFG.get("digest_weekday", 0)  # 0 = Monday
-    if hits or leads or changed or broken or digest_day or "--force-email" in sys.argv:
-        bits = [f"{len(hits)} reminder(s)" if hits else "", f"{len(leads)} new lead(s)" if leads else "",
+    if added or hits or leads or changed or broken or digest_day or "--force-email" in sys.argv:
+        bits = [f"{len(added)} new fully funded match(es)" if added else "", f"{len(hits)} reminder(s)" if hits else "", f"{len(leads)} new lead(s)" if leads else "",
                 f"{len(changed)} page change(s)" if changed else "", f"{len(broken)} broken link(s)" if broken else ""]
         subj = "Scholarships: " + (", ".join(b for b in bits if b) or "weekly summary")
-        send(subj, email_html(hits, upcoming, leads, changed, broken))
+        send(subj, email_html(hits, upcoming, leads, changed, broken, picks, added))
     else:
         log("nothing to email today")
     state["last_run"] = TODAY.isoformat()
