@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T21:01:07Z",
+ "generated": "2026-12-13T21:03:36Z",
  "records": [
   {
    "level": "Central",
@@ -8843,7 +8843,18 @@
    "snippet": "Deadline: December 31, 2026. L’article Erasmus Mundus PlantHealth Joint Master 2027-2029 est apparu en premier sur Mastere.tn ."
   }
  ],
- "changed_pages": [],
+ "changed_pages": [
+  {
+   "name": "ChEMoinformatics+",
+   "url": "https://masterchemoinfo.u-strasbg.fr/en/news",
+   "hint": "until March 15, 2027 ! https://masterchemoinfo"
+  },
+  {
+   "name": "GKS Embassy Track",
+   "url": "https://www.studyinkorea.go.kr/",
+   "hint": "close Why Korea More / Less The Appeal of Korea High-Quality Education Various Scholarship Oppo"
+  }
+ ],
  "link_status": {
   "fipdes": {
    "bad": false,
