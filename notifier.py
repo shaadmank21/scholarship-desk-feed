@@ -94,10 +94,17 @@ def deadlines(data):
 
 
 # ---------------------------------------------------------------- 2. new leads
-def matches(text):
-    t = text.lower()
+def relevant_title(title):
+    """Your fields must appear in the headline itself, and off-topic subjects are dropped."""
+    t = title.lower()
     k = CFG["keywords"]
-    return (any(w in t for w in k["field"]) and any(w in t for w in k["funding"])
+    return any(w in t for w in k["field"]) and not any(w in t for w in k.get("exclude_topics", []))
+
+
+def matches(title, desc=""):
+    t = (title + " " + desc).lower()
+    k = CFG["keywords"]
+    return (relevant_title(title) and any(w in t for w in k["funding"])
             and any(w in t for w in k["level"]) and not any(w in t for w in k["exclude"]))
 
 
@@ -134,7 +141,7 @@ def find_leads(state, known_urls):
             if not it["url"] or it["url"] in seen or it["url"] in known_urls:
                 continue
             seen.add(it["url"])
-            if matches(it["title"] + " " + it["desc"]):
+            if matches(it["title"], it["desc"]):
                 new.append({"id": hashlib.sha1(it["url"].encode()).hexdigest()[:12], "title": it["title"],
                             "url": it["url"], "source": host, "found": TODAY.isoformat(), "snippet": it["desc"][:240]})
     state["seen_leads"] = list(seen)[-5000:]
@@ -168,6 +175,8 @@ def watch_pages(data, state):
 
 # ---------------------------------------------------------------- 4. link health
 BLOCKED = {401, 403, 405, 406, 429, 451, 503, 999}  # bot walls: not proof the page is gone
+BROWSER = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+           "Accept": "text/html,application/xhtml+xml,*/*;q=0.8", "Accept-Language": "en-US,en;q=0.9"}
 
 
 def base_domain(host):
@@ -181,7 +190,7 @@ def probe(url, timeout=20):
     """Return (status, final_url, note). status: ok | bad | unknown."""
     for method in ("HEAD", "GET"):
         try:
-            req = urllib.request.Request(url, headers=UA, method=method)
+            req = urllib.request.Request(url, headers=BROWSER, method=method)
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 final = r.geturl()
                 if base_domain(urllib.parse.urlparse(final).netloc) != base_domain(urllib.parse.urlparse(url).netloc):
@@ -200,6 +209,9 @@ def probe(url, timeout=20):
             if method == "HEAD":
                 continue
             if re.search(r"(?i)name or service|getaddrinfo|nodename|no address", msg):
+                host = urllib.parse.urlparse(url).netloc.lower()
+                if any(host.endswith(t) for t in CFG.get("regional_domains", [])):
+                    return "unknown", url, "regional site not reachable from GitHub's servers"
                 return "bad", url, "website address no longer exists"
             return "unknown", url, msg[:80]
     return "unknown", url, "no answer"
@@ -214,7 +226,10 @@ def check_links(data, state):
         return status, []
     fails = state.setdefault("link_fails", {})
     newly_bad = []
+    ignore = set(CFG.get("link_ignore_ids", []))
     for d in data:
+        if d["id"] in ignore:
+            continue
         for kind in ("apply", "official"):
             url = d.get(kind)
             if not url:
@@ -284,7 +299,7 @@ def main():
     link_status, broken = check_links(data, state)
 
     old = load_json(FEED_PATH, {}).get("candidates", [])
-    cands = (leads + old)[: CFG.get("keep_leads", 150)]
+    cands = [c for c in (leads + old) if relevant_title(c.get("title", ""))][: CFG.get("keep_leads", 150)]
     feed = {"generated": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).strftime("%Y-%m-%dT%H:%M:%SZ"), "records": data,
             "candidates": cands, "changed_pages": changed,
             "link_status": {k: {"bad": v.get("bad", False), "checked": v.get("checked", "")} for k, v in link_status.items()}}

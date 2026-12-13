@@ -43,6 +43,9 @@ Edit `config.json` directly on GitHub (pencil icon):
   Leave it empty `[]` to cover every fully funded entry with fit ≥ `min_fit`.
 - `remind_days` – e.g. `[45, 30, 14, 7, 3, 1, 0]`.
 - `link_check_days` – how often links are checked (default 7).
+- `regional_domains` – sites (e.g. Saudi `.sa`) that GitHub's US servers often can't reach; never reported as broken.
+- `link_ignore_ids` – entries checked by hand that block automated checks (POSTECH and SUSTAGRI, verified 14 Dec 2026).
+- `keywords.exclude_topics` – headline words that drop a lead (journalism, cyber, business …).
 - `rss_feeds` and `keywords` – add sources or words; a lead must contain a field word, a funding word and a level word.
 
 To correct or add an opportunity, edit `data/opportunities.json` (same format as the desk). The desk picks up

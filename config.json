@@ -54,7 +54,14 @@
    "aquacult",
    "toxicolog",
    "catalys",
-   "erasmus mundus"
+   "food science",
+   "food safety",
+   "nutraceutical",
+   "functional food",
+   "bioactive",
+   "horticult",
+   "fisheries",
+   "veterinary public health"
   ],
   "funding": [
    "fully funded",
@@ -80,7 +87,54 @@
    "phd only",
    "postdoc",
    "high school"
+  ],
+  "exclude_topics": [
+   "journalism",
+   "media",
+   "cyber",
+   "mathemat",
+   "maths",
+   "migration",
+   "humanitarian",
+   "law",
+   "business",
+   "management",
+   "policy",
+   "public health",
+   "education",
+   "tourism",
+   "economics",
+   "finance",
+   "history",
+   "philosophy",
+   "art ",
+   "music",
+   "film",
+   "linguistic",
+   "social",
+   "political",
+   "gender",
+   "computer science",
+   "software",
+   "semiconductor",
+   "quantum",
+   "physics",
+   "astronom",
+   "space",
+   "energy",
+   "marketing",
+   "nursing",
+   "medicine",
+   "dental",
+   "pharmacy "
   ]
  },
- "link_check_days": 7
+ "link_check_days": 7,
+ "regional_domains": [
+  ".sa"
+ ],
+ "link_ignore_ids": [
+  "postech",
+  "sustagri"
+ ]
 }
