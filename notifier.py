@@ -252,7 +252,7 @@ def check_links(data, state):
 
 
 # ---------------------------------------------------------------- top picks + new entries
-SITE = "https://shaadmank21.github.io/scholarship-desk-feed./"
+SITE = "https://shaadmank21.github.io/scholarship-desk-feed/"
 
 
 def eligible(d):

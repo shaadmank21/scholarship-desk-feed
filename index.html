@@ -274,7 +274,7 @@ const RATE0={EUR:140,USD:122,GBP:163,CAD:88,KRW:.088,JPY:.80,SAR:32.5,HUF:.36,TR
 const SYM={EUR:"€",USD:"$",GBP:"£",CAD:"C$",KRW:"₩",JPY:"¥",SAR:"SAR ",HUF:"HUF ",TRY:"TRY ",SEK:"SEK "};
 const REGCODE={"Europe":"EU","South Korea":"KR","Japan":"JP","Saudi Arabia":"SA","USA":"US","Canada":"CA","Türkiye":"TR"};
 const KEY="sdesk_v5";
-const DEFAULT_FEED=/^https?:$/.test(location.protocol)?"feed.json":"https://raw.githubusercontent.com/shaadmank21/scholarship-desk-feed./main/data/feed.json";
+const DEFAULT_FEED=/^https?:$/.test(location.protocol)?"feed.json":"https://raw.githubusercontent.com/shaadmank21/scholarship-desk-feed/main/data/feed.json";
 const DAY=864e5, today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
 
 /* ---------- state ---------- */
@@ -437,8 +437,8 @@ function setupCard(){if(S.setupHidden)return"";
  return `<section class="sec" style="margin-bottom:22px"><div class="panel" style="border-left:4px solid var(--turmeric)"><h2 style="font-size:17px;margin:0 0 6px">One step left: daily email</h2>
  <p class="note" style="margin:0 0 8px">Your list already updates itself. To also get the 8:00 email at ${esc(S.email)}:</p>
  <ol class="steps" style="margin:0 0 10px;padding-left:18px;font-size:14px"><li><a href="https://myaccount.google.com/apppasswords" target="_blank" rel="noopener">Create a Google app password</a> (needs 2-Step Verification) and copy the 16 letters.</li>
- <li><a href="https://github.com/shaadmank21/scholarship-desk-feed./settings/secrets/actions" target="_blank" rel="noopener">Open your repository's secrets</a> and add three: <code>GMAIL_USER</code> = your Gmail, <code>GMAIL_APP_PASSWORD</code> = the 16 letters, <code>EMAIL_TO</code> = ${esc(S.email)}.</li></ol>
- <div class="row"><button class="btn sm" data-act="hidesetup">Done, hide this</button><a class="btn sm plain" href="https://shaadmank21.github.io/scholarship-desk-feed./" target="_blank" rel="noopener">Open my live website</a></div></div></section>`}
+ <li><a href="https://github.com/shaadmank21/scholarship-desk-feed/settings/secrets/actions" target="_blank" rel="noopener">Open your repository's secrets</a> and add three: <code>GMAIL_USER</code> = your Gmail, <code>GMAIL_APP_PASSWORD</code> = the 16 letters, <code>EMAIL_TO</code> = ${esc(S.email)}.</li></ol>
+ <div class="row"><button class="btn sm" data-act="hidesetup">Done, hide this</button><a class="btn sm plain" href="https://shaadmank21.github.io/scholarship-desk-feed/" target="_blank" rel="noopener">Open my live website</a></div></div></section>`}
 /* ---------- EXPLORE ---------- */
 function filtered(){const f=S.f,q=f.q.trim().toLowerCase();
  let L=ALL.filter(d=>{const mm=match(d),n=left(d);
@@ -552,7 +552,7 @@ function vSettings(){const F=S.feed;return topbar("Settings","Reminders, automat
  <section class="panel"><h3>Your data</h3><p>Everything you save stays in this browser. Download a backup before clearing your browser or changing computers.</p>
   <div class="row"><button class="btn" data-act="backup">Download backup</button><label class="btn">Restore backup<input type="file" id="impBackup" accept=".json" hidden></label><button class="btn warn" data-act="erase">Erase my data</button><button class="btn" data-act="theme">${ico("moon")}Switch light/dark</button></div>
   <details style="margin-top:12px"><summary>Currency rates used for taka estimates</summary><div class="row" style="margin-top:8px">${Object.keys(RATE0).map(c=>`<label class="note">1 ${c} = ৳<input class="inp" style="width:82px" type="number" step="any" data-rate="${c}" value="${S.rates[c]}"></label>`).join("")}</div></details></section>
- <section class="panel"><h3>Your live website</h3><p>Open your desk from any phone or computer: <a href="https://shaadmank21.github.io/scholarship-desk-feed./" target="_blank" rel="noopener">https://shaadmank21.github.io/scholarship-desk-feed./</a>. Saved items and ticks stay in each browser, so use one device for tracking or download a backup.</p></section>
+ <section class="panel"><h3>Your live website</h3><p>Open your desk from any phone or computer: <a href="https://shaadmank21.github.io/scholarship-desk-feed/" target="_blank" rel="noopener">https://shaadmank21.github.io/scholarship-desk-feed/</a>. Saved items and ticks stay in each browser, so use one device for tracking or download a backup.</p></section>
  <section class="panel"><h3>About this list</h3><p>${ALL.length} fully funded opportunities, checked on ${esc(BUILT)}: ${ALL.filter(d=>match(d).tier===1).length} fully eligible and ${ALL.filter(d=>match(d).tier===2).length} eligible with a warning (application fee up to USD 100, IELTS 7.0, or in Türkiye). ${ALL.filter(d=>d.verify.level==="Official").length} were checked on the official page; ${ALL.filter(d=>/rules/.test(d.verify.level)).length} follow last cycle's official rules because the 2027 call isn't out yet. Always open the official page before you submit.</p>
   <p><b>Profile match</b> combines how well the subjects fit your chemistry, food and agriculture background (30%), how close the research is to your thesis, papers and lab skills (50%), and how cleanly you meet the requirements (20%).</p>
   <details><summary>Checked and left out (${EXCLUDED.length})</summary>${EXCLUDED.map(x=>`<div class="task"><span class="t">${esc(x.n)}<small>${esc(x.r)}</small></span></div>`).join("")}</details></section></div>`}

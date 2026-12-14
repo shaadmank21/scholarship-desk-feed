@@ -1,6 +1,6 @@
 # Scholarship Desk – daily notifier (free, no website needed)
 
-**Feed link for the desk:** https://raw.githubusercontent.com/shaadmank21/scholarship-desk-feed./main/data/feed.json
+**Feed link for the desk:** https://raw.githubusercontent.com/shaadmank21/scholarship-desk-feed/main/data/feed.json
 
 **Still to do (owner only):** add the three secrets `GMAIL_USER`, `GMAIL_APP_PASSWORD`, `EMAIL_TO` under Settings → Secrets and variables → Actions. Until then the daily run works but saves the email to `state/last_email.html` instead of sending it.
 
