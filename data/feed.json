@@ -1185,7 +1185,7 @@
    "type": "Erasmus Mundus",
    "duration": "2 years",
    "intake": "Sep 2027",
-   "dateStatus": "expected",
+   "dateStatus": "confirmed",
    "deadlineTime": "",
    "fields": [
     "Agriculture",
@@ -1206,14 +1206,18 @@
    ],
    "src": [
     {
-     "t": "IMSOGLO official",
-     "u": "https://imsoglo.eu/"
+     "t": "IMSOGLO scholarships & fees (official)",
+     "u": "https://imsoglo.eu/scholarships-fees/"
+    },
+    {
+     "t": "IMSOGLO admission & application (official)",
+     "u": "https://imsoglo.eu/admission-application/"
     }
    ],
    "verify": {
-    "level": "Secondary",
-    "checked": "2026-12-09",
-    "note": "28 Feb 2027 scholarship round from a secondary listing; confirm on imsoglo.eu."
+    "level": "Official",
+    "checked": "2026-12-14",
+    "note": "Official scholarships page: \"The deadline to apply for an Erasmus Mundus Scholarship for student intake 2027 is 28 February 2027.\" Admission page gives the English rules."
    },
    "id": "imsoglo",
    "name": "IMSOGLO – Erasmus Mundus International Master in Soils and Global Change",
@@ -1239,9 +1243,9 @@
     "total": "≈ €33,600 allowance over 24 months + participation costs"
    },
    "english": {
-    "text": "Check page.",
-    "ielts": null,
-    "moi": null
+    "text": "Academic IELTS 6.5 overall, at least 6 in every part (IELTS online not accepted); TOEFL iBT 90 or Cambridge C1. A language-of-instruction letter is accepted only for degrees from listed English-speaking countries – not Bangladesh.",
+    "ielts": 6.5,
+    "moi": false
    },
    "fee": {
     "free": null,
@@ -1255,8 +1259,8 @@
     "ok": true,
     "note": "EMJM rules only bar people who already held an EMJM scholarship. A previous master's is allowed; justify the second one clearly."
    },
-   "apply": "https://imsoglo.eu/",
-   "official": "https://imsoglo.eu/",
+   "apply": "https://imsoglo.eu/admission-application/",
+   "official": "https://imsoglo.eu/scholarships-fees/",
    "fit": {
     "score": 58,
     "comp": "Medium",
@@ -1753,6 +1757,113 @@
      "Highlight microbiology (probiotics, Bacillus extracts) and HPLC/GC–MS work."
     ],
     "sop": "Food-chain safety and quality engineering."
+   }
+  },
+  {
+   "level": "Central",
+   "type": "Government",
+   "duration": "2 years (4 semesters, 120 ECTS)",
+   "intake": "Sep 2027",
+   "dateStatus": "confirmed",
+   "deadlineTime": "14:00 CET",
+   "fields": [
+    "Food",
+    "Product design",
+    "Food safety"
+   ],
+   "cautions": [
+    "You can list up to two programmes in one SH application – pick your best two.",
+    "Entry needs a related BSc with at least 60 credits in the field – your BSc is Chemistry, so show your food MSc courses too and ask MATE whether they count."
+   ],
+   "docs": [
+    "SH online application form (English) + photo taken within 2 years",
+    "Motivation letter (at least 1 page, Times New Roman 12)",
+    "English proof (IELTS or MOI) with translation if needed",
+    "BSc degree certificate + translation",
+    "Transcript of records + translation",
+    "Passport data page",
+    "Bangladesh MoE nomination documents (Sending Partner step)",
+    "Medical certificate (only if awarded)"
+   ],
+   "src": [
+    {
+     "t": "Stipendium Hungaricum 2027/28 Call for Applications (official PDF)",
+     "u": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf"
+    },
+    {
+     "t": "SH programme page (official)",
+     "u": "https://apply.stipendiumhungaricum.hu/courses/course/915"
+    },
+    {
+     "t": "Study in Hungary programme listing",
+     "u": "https://tempus.tpf.hu/studyfinder/index/show/981"
+    }
+   ],
+   "verify": {
+    "level": "Official",
+    "checked": "2026-12-14",
+    "note": "Deadline (15 Jan 2027, 2 pm), benefits, no fee and Bangladesh as Sending Partner read in the official 2027/28 call. Programme page: 4 semesters/120 ECTS, BSc in a related field (min. 60 credits), B2 English, oral online interview, 1 reference + motivation letter."
+   },
+   "id": "sh-mate-fste",
+   "name": "Stipendium Hungaricum – MSc Food Science and Technology Engineering, MATE (Budapest)",
+   "short": "SH · MATE Food Science & Tech",
+   "region": "Europe",
+   "country": "Hungary",
+   "flags": [
+    "HU"
+   ],
+   "hosts": "Hungarian University of Agriculture and Life Sciences (MATE), Institute of Food Science and Technology (Budapest)",
+   "deadline": "2027-01-15",
+   "funding": {
+    "level": "Full (low stipend)",
+    "tuition": "Tuition-free",
+    "stip": {
+     "amt": 43700,
+     "cur": "HUF",
+     "per": "month"
+    },
+    "travel": "Not covered",
+    "housing": "Free dormitory place or HUF 40,000/month housing contribution",
+    "insurance": "Hungarian state health care + supplementary insurance up to HUF 65,000/year",
+    "total": "Tuition + HUF 43,700/month (≈ €120) for 12 months/year + housing + insurance"
+   },
+   "english": {
+    "text": "English B2 minimum (MATE list of accepted certificates; no IELTS score given) + online interview. Your IELTS 7.0 is above B2.",
+    "ielts": 6.0,
+    "moi": null
+   },
+   "fee": {
+    "free": true,
+    "text": "No application fee (official 2027/28 call: \"The application has no additional costs\")"
+   },
+   "bd": {
+    "eligible": true,
+    "note": "Bangladesh is an official Sending Partner (2027/28 call). Also follow the Ministry of Education (Dhaka) nomination step; it may close earlier."
+   },
+   "second": {
+    "ok": null,
+    "note": "The 2027/28 call does not bar a second master's; it is silent. Confirm in the programme's entry requirements."
+   },
+   "apply": "https://apply.stipendiumhungaricum.hu/",
+   "official": "https://apply.stipendiumhungaricum.hu/courses/course/915",
+   "fit": {
+    "score": 84,
+    "comp": "Medium-high",
+    "why": [
+     "Food science and technology engineering is the process side of your Food Processing & Preservation MSc – preservation, unit operations and product development.",
+     "Your enzymatic + ultrasound (sonochemical) extraction work is food process engineering you can build on in the thesis year.",
+     "HPLC/GC–MS/FTIR skills cover the food-analysis modules."
+    ],
+    "gaps": [
+     "Overlaps strongly with your first master’s – the letter must say what is new (engineering, scale-up).",
+     "Low stipend (about €120 a month + dorm or HUF 40,000 housing)."
+    ],
+    "plan": [
+     "Choose it as one of your two SH programmes (it pairs well with Szeged Food Science & Tech or MATE Food Safety).",
+     "Do the Bangladesh Ministry of Education nomination step early.",
+     "Prepare for the online interview: process engineering basics + your thesis results."
+    ],
+    "sop": "Scaling green extraction of functional ingredients from crop by-products into food processes."
    }
   },
   {
