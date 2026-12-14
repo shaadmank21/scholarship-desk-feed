@@ -27,6 +27,6 @@ jobs:
         run: |
           git config user.name "scholarship-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs
+          git add docs index.html feed.json .nojekyll data/feed.json
           git diff --staged --quiet || git commit -m "Website rebuild $(date -u +%F)"
           git push

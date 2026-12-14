@@ -21,13 +21,22 @@ def main():
     enc = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     page = (ROOT / "site/desk_template.html").read_text(encoding="utf-8")
     page = page.replace("/*__DATA__*/[]", enc(data)).replace("/*__EXCLUDED__*/[]", enc(excluded)).replace("/*__BUILT__*/", built)
+    # keep the feed's records in step with the list, so new entries reach every copy of the desk within minutes
+    feed_path = ROOT / "data/feed.json"
+    if feed_path.exists():
+        feed = json.loads(feed_path.read_text(encoding="utf-8"))
+        if feed.get("records") != data:
+            feed["records"] = data
+            feed_path.write_text(json.dumps(feed, ensure_ascii=False, indent=1), encoding="utf-8")
+    # GitHub Pages may serve either the top folder or docs/ – publish the desk in both
     docs = ROOT / "docs"
     docs.mkdir(exist_ok=True)
-    (docs / "index.html").write_text(page, encoding="utf-8")
-    (docs / ".nojekyll").write_text("")
-    if (ROOT / "data/feed.json").exists():
-        shutil.copyfile(ROOT / "data/feed.json", docs / "feed.json")
-    print(f"built docs/index.html: {len(data)} opportunities, data checked {built}")
+    for folder in (ROOT, docs):
+        (folder / "index.html").write_text(page, encoding="utf-8")
+        (folder / ".nojekyll").write_text("")
+        if feed_path.exists():
+            shutil.copyfile(feed_path, folder / "feed.json")
+    print(f"built index.html and docs/index.html: {len(data)} opportunities, data checked {built}")
 
 
 if __name__ == "__main__":
