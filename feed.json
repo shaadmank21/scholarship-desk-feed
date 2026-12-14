@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T21:03:36Z",
+ "generated": "2026-12-14T16:36:40Z",
  "records": [
   {
    "level": "Central",
@@ -8972,14 +8972,19 @@
  ],
  "changed_pages": [
   {
-   "name": "ChEMoinformatics+",
-   "url": "https://masterchemoinfo.u-strasbg.fr/en/news",
-   "hint": "until March 15, 2027 ! https://masterchemoinfo"
+   "name": "SH · Szeged Food Science & Tech",
+   "url": "https://apply.stipendiumhungaricum.hu/courses/course/1734",
+   "hint": "deadlines and requirements that apply specifically to you"
   },
   {
    "name": "GKS Embassy Track",
    "url": "https://www.studyinkorea.go.kr/",
    "hint": "close Why Korea More / Less The Appeal of Korea High-Quality Education Various Scholarship Oppo"
+  },
+  {
+   "name": "UST-KFRI · AI Food Biotech",
+   "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/AB/view.do?majorNo=36",
+   "hint": ""
   }
  ],
  "link_status": {
