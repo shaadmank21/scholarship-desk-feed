@@ -1091,13 +1091,13 @@
    "type": "Erasmus Mundus",
    "duration": "2 years",
    "intake": "Sep 2027",
-   "dateStatus": "expected",
-   "deadlineTime": "",
+   "dateStatus": "confirmed",
+   "deadlineTime": "23:59 Paris time",
    "fields": [
     "Chemistry"
    ],
    "cautions": [
-    "≈75% average reported; your BSc (3.049/4) is close to the line – check their conversion."
+    "Minimum GPA 75% of the scale maximum – your BSc 3.049/4 (≈76%) is just above the line."
    ],
    "docs": [
     "Online application form",
@@ -1114,12 +1114,20 @@
     {
      "t": "CNE official",
      "u": "https://master-cne.eu/"
+    },
+    {
+     "t": "Official application information",
+     "u": "https://master-cne.eu/index.php/application-information/"
+    },
+    {
+     "t": "Official 2027 application platform",
+     "u": "https://application.master-cne.eu/cne-2027"
     }
    ],
    "verify": {
-    "level": "Secondary",
-    "checked": "2026-12-14",
-    "note": "Listings disagree (2 Feb vs 15 Feb 2027) – the earlier date is shown. Minimum ≈75% grade reported."
+    "level": "Official",
+    "checked": "2026-12-15",
+    "note": "Official application platform: 2027 campaign opens 2 Nov 2026 and closes 15 Feb 2027, 23:59 Paris time; one application covers admission and the EMJM scholarship. Application is free; minimum GPA 75% of the scale maximum."
    },
    "id": "cne",
    "name": "CNE – Erasmus Mundus Joint Master in Chemical Nano-Engineering",
@@ -1132,7 +1140,7 @@
     "IT"
    ],
    "hosts": "Aix-Marseille (coord.), Wrocław, Rome Tor Vergata",
-   "deadline": "2027-02-02",
+   "deadline": "2027-02-15",
    "funding": {
     "level": "Full",
     "tuition": "All participation costs (tuition, insurance, mandatory fees) covered",
@@ -1147,13 +1155,13 @@
     "total": "≈ €33,600 allowance over 24 months + participation costs"
    },
    "english": {
-    "text": "Check page.",
-    "ielts": null,
-    "moi": null
+    "text": "IELTS 6.5 or TOEFL iBT 91 (FAQ; the application page says IELTS 6.2). If you studied in an English-taught programme, a certificate from your university is enough.",
+    "ielts": 6.5,
+    "moi": true
    },
    "fee": {
-    "free": null,
-    "text": "Not stated"
+    "free": true,
+    "text": "No fee – the online application is free of charge (official)"
    },
    "bd": {
     "eligible": true,
@@ -1163,13 +1171,14 @@
     "ok": true,
     "note": "EMJM rules only bar people who already held an EMJM scholarship. A previous master's is allowed; justify the second one clearly."
    },
-   "apply": "https://master-cne.eu/",
+   "apply": "https://application.master-cne.eu/cne-2027",
    "official": "https://master-cne.eu/",
    "fit": {
     "score": 58,
     "comp": "High",
     "why": [
-     "Chemistry degree accepted."
+     "Chemistry degree accepted.",
+     "Official deadline is 15 Feb 2027 (not 2 Feb), and applying is free."
     ],
     "gaps": [
      "Nano-engineering is far from food."
@@ -5577,8 +5586,8 @@
    ],
    "verify": {
     "level": "Official rules (2026 cycle)",
-    "checked": "2026-12-14",
-    "note": "2026 fall MEXT deadline was 26 Jan 2026 (6 MEXT slots across three universities). Fall 2027 guide 'may be available in December' – check now."
+    "checked": "2026-12-15",
+    "note": "Checked 15 Dec 2026: only the spring 2027 general guide is posted; the official page says the fall guide 'may be available in December' with applications in January. 2026 fall MEXT deadline was 26 Jan 2026 (6 MEXT slots across three universities)."
    },
    "id": "aap-shikoku",
    "name": "AAP Special Course (Ehime · Kagawa · Kochi) – MEXT University Recommendation / Special Selection, Fall 2027",
@@ -8934,6 +8943,539 @@
     "note": "Not stated – ask the university."
    },
    "apply": "https://studyinsaudi.moe.gov.sa/"
+  },
+  {
+   "level": "Professor/Lab",
+   "type": "University",
+   "duration": "2 years (thesis MS)",
+   "intake": "Fall 2027",
+   "dateStatus": "confirmed",
+   "deadlineTime": "",
+   "fields": [
+    "Food",
+    "Chemistry"
+   ],
+   "cautions": [
+    "IELTS 7.0 minimum – your 7.0 just meets it (warning).",
+    "Small application fee (USD 81) – listed with a warning.",
+    "A professor must accept you into their lab, and they decide on the RA – email faculty now."
+   ],
+   "docs": [
+    "Online application + fee",
+    "Transcripts (BSc + MS)",
+    "IELTS/TOEFL",
+    "Statement of purpose",
+    "3 recommendation letters",
+    "CV + publications",
+    "Writing sample (optional)"
+   ],
+   "src": [
+    {
+     "t": "Official department page",
+     "u": "https://fns.wisc.edu/graduate/food-science-graduate-program/"
+    },
+    {
+     "t": "UW–Madison Graduate School requirements",
+     "u": "https://info.grad.wisc.edu/requirements-for-admission"
+    },
+    {
+     "t": "UW–Madison Graduate School – apply (fee)",
+     "u": "https://grad.wisc.edu/apply/"
+    }
+   ],
+   "verify": {
+    "level": "Official",
+    "checked": "2026-12-15",
+    "note": "Official department page: fall deadline 15 January (all materials received); a faculty member must accept you and decides on the RA; RAs include a stipend, tuition remission and health insurance. Graduate School: USD 75 fee + USD 6 international processing fee; IELTS 7.0."
+   },
+   "id": "uw-fs",
+   "name": "University of Wisconsin–Madison – MS Food Science with research assistantship",
+   "short": "Wisconsin Food Science",
+   "region": "USA",
+   "country": "United States",
+   "flags": [
+    "US"
+   ],
+   "hosts": "University of Wisconsin–Madison, Madison WI",
+   "deadline": "2027-01-15",
+   "funding": {
+    "level": "Full",
+    "tuition": "Tuition remission with the research assistantship",
+    "stip": {
+     "amt": null,
+     "cur": "USD",
+     "per": "month",
+     "note": "RA stipend (amount not published on the department page)"
+    },
+    "travel": "Not covered",
+    "housing": "From stipend",
+    "insurance": "Health insurance package included with the RA",
+    "total": "Research assistantships, awarded by individual professors, include a stipend, tuition remission and health insurance"
+   },
+   "english": {
+    "text": "UW–Madison Graduate School: IELTS 7.0 (some programmes admit at 6.5 with an English test on arrival). Waived only if your bachelor's was taught exclusively in English and the transcript or university confirms it.",
+    "ielts": 7.0,
+    "moi": null
+   },
+   "fee": {
+    "free": false,
+    "usd": 81,
+    "text": "USD 75 + USD 6 international processing fee (official UW–Madison Graduate School)"
+   },
+   "bd": {
+    "eligible": true,
+    "note": "International applicants."
+   },
+   "second": {
+    "ok": true,
+    "note": "A thesis MS after a non-US master's is normal if the research direction is new."
+   },
+   "apply": "https://fns.wisc.edu/graduate/food-science-graduate-program/",
+   "official": "https://fns.wisc.edu/graduate/food-science-graduate-program/",
+   "fit": {
+    "score": 82,
+    "comp": "High",
+    "why": [
+     "Official: an RA brings a stipend, tuition remission and health insurance.",
+     "Your enzyme + ultrasound valorisation thesis and HPLC/LC-MS/GC-MS skills fit food chemistry and bioactives labs.",
+     "Deadline 15 Jan 2027 – still reachable if you contact faculty this week."
+    ],
+    "gaps": [
+     "IELTS exactly at the 7.0 minimum – no margin.",
+     "Needs a faculty member to accept you before admission."
+    ],
+    "plan": [
+     "This week: email 3–4 UW food science faculty whose work matches bioactives/food chemistry, with CV + your 2025 paper.",
+     "Have all materials in by 15 Jan 2027."
+    ],
+    "sop": "Name the lab and pitch an AI-guided by-product valorisation project close to their work."
+   }
+  },
+  {
+   "level": "Professor/Lab",
+   "type": "University",
+   "duration": "2 years (thesis MS)",
+   "intake": "Autumn 2027",
+   "dateStatus": "confirmed",
+   "deadlineTime": "",
+   "fields": [
+    "Food",
+    "Chemistry"
+   ],
+   "cautions": [
+    "Small application fee (USD 70) – listed with a warning.",
+    "Date shown is the department's strongly recommended 1 February; the formal autumn deadline is 15 April 2027.",
+    "Funding is competitive (about 80% of students funded) – apply early."
+   ],
+   "docs": [
+    "Online application + fee",
+    "Transcripts (BSc + MS)",
+    "IELTS/TOEFL",
+    "Statement of purpose",
+    "3 recommendation letters",
+    "CV + publications",
+    "Writing sample (optional)"
+   ],
+   "src": [
+    {
+     "t": "Official department page (FAQ)",
+     "u": "https://fst.osu.edu/future-students/prospective-graduate-students"
+    },
+    {
+     "t": "Ohio State international requirements",
+     "u": "https://gpadmissions.osu.edu/intl/requirements.html"
+    },
+    {
+     "t": "Ohio State graduate application fee",
+     "u": "https://gpadmissions.osu.edu/grad/apply-online.html"
+    }
+   ],
+   "verify": {
+    "level": "Official",
+    "checked": "2026-12-15",
+    "note": "Official FST page: autumn deadline 15 April, 'strongly recommend' applying by 1 February; ~80% of students funded by associateships or fellowships and tuition is paid for all on these appointments; no GRE; an advisor is needed to be admitted. Graduate Admissions: USD 70 international fee, IELTS 6.5."
+   },
+   "id": "osu-fst",
+   "name": "The Ohio State University – MS Food Science & Technology with graduate associateship",
+   "short": "Ohio State Food Science",
+   "region": "USA",
+   "country": "United States",
+   "flags": [
+    "US"
+   ],
+   "hosts": "The Ohio State University, Columbus OH",
+   "deadline": "2027-02-01",
+   "funding": {
+    "level": "Full",
+    "tuition": "Tuition paid for all students on fellowships or associateships",
+    "stip": {
+     "amt": null,
+     "cur": "USD",
+     "per": "month",
+     "note": "Associateship stipend (amount not stated on the department page)"
+    },
+    "travel": "Not covered",
+    "housing": "From stipend",
+    "insurance": "Not stated on the pages read – check",
+    "total": "About 80% of students are funded through graduate associate positions or fellowships; tuition is paid for everyone on these appointments"
+   },
+   "english": {
+    "text": "IELTS 6.5 (TOEFL iBT 79). Bangladesh isn't on Ohio State's exempt list, so an MOI letter isn't accepted.",
+    "ielts": 6.5,
+    "moi": false
+   },
+   "fee": {
+    "free": false,
+    "usd": 70,
+    "text": "USD 70 international application fee (official Ohio State Graduate Admissions)"
+   },
+   "bd": {
+    "eligible": true,
+    "note": "International applicants (about half the department's students are international)."
+   },
+   "second": {
+    "ok": true,
+    "note": "A thesis MS after a non-US master's is normal if the research direction is new."
+   },
+   "apply": "https://fst.osu.edu/future-students/prospective-graduate-students",
+   "official": "https://fst.osu.edu/future-students/prospective-graduate-students",
+   "fit": {
+    "score": 80,
+    "comp": "High",
+    "why": [
+     "Official: tuition is paid for every student on a fellowship or associateship; about 80% are funded.",
+     "No GRE and IELTS 6.5 – you clear the bar comfortably.",
+     "Your functional-ingredient work (enzymatic + sonochemical extraction, mouse study) suits food chemistry and functional-food research."
+    ],
+    "gaps": [
+     "The early fellowship round (before 1 Dec) has passed.",
+     "You need an advisor to be admitted."
+    ],
+    "plan": [
+     "Submit by 1 Feb 2027.",
+     "After submitting, email 2–3 faculty – the department suggests contacting them once your application is in."
+    ],
+    "sop": "Link your sweet-potato-leaf valorisation and in-vivo results to one FST lab's current work."
+   }
+  },
+  {
+   "level": "Professor/Lab",
+   "type": "University",
+   "duration": "2 years (thesis MS)",
+   "intake": "Fall 2027",
+   "dateStatus": "confirmed",
+   "deadlineTime": "",
+   "fields": [
+    "Food",
+    "Chemistry"
+   ],
+   "cautions": [
+    "Small application fee (USD 85) – listed with a warning.",
+    "Funding is 'extremely limited' and under 7% of applicants are admitted – you need a professor's commitment first.",
+    "An older department page says the GRE is required (300 combined) – confirm before applying.",
+    "Date shown is the funding-consideration deadline; the final international deadline is 1 April 2027."
+   ],
+   "docs": [
+    "Online application + fee",
+    "Transcripts (BSc + MS)",
+    "IELTS/TOEFL",
+    "Statement of purpose",
+    "3 recommendation letters",
+    "CV + publications",
+    "Writing sample (optional)"
+   ],
+   "src": [
+    {
+     "t": "Official department FAQ",
+     "u": "https://foodsci.oregonstate.edu/foodsci/graduate-program-application-faqs"
+    },
+    {
+     "t": "Official admissions & financial information",
+     "u": "https://foodsci.oregonstate.edu/foodsci/graduate-program-admissions-and-financial-information"
+    },
+    {
+     "t": "Oregon State graduate catalog (fee)",
+     "u": "https://catalog.oregonstate.edu/admission/graduate-admission/"
+    }
+   ],
+   "verify": {
+    "level": "Official",
+    "checked": "2026-12-15",
+    "note": "Official FST FAQ: apply by 15 January for funding (international fall deadline 1 April); GRA pays USD 1,200–2,000/month, tuition waived at 0.30 FTE or more with 90% of fees remitted; students admitted only with a professor's prior commitment. Catalog: USD 85 fee."
+   },
+   "id": "orst-fst",
+   "name": "Oregon State University – MS Food Science & Technology with graduate research assistantship",
+   "short": "Oregon State Food Science",
+   "region": "USA",
+   "country": "United States",
+   "flags": [
+    "US"
+   ],
+   "hosts": "Oregon State University, Corvallis OR",
+   "deadline": "2027-01-15",
+   "funding": {
+    "level": "Full",
+    "tuition": "Tuition waived with a GRA of 0.30 FTE or more (90% of fees remitted)",
+    "stip": {
+     "amt": 1200,
+     "cur": "USD",
+     "per": "month",
+     "note": "USD 1,200–2,000/month depending on effort"
+    },
+    "travel": "Not covered",
+    "housing": "From stipend",
+    "insurance": "Not stated – check",
+    "total": "GRA offered by your advisor: USD 1,200–2,000/month + tuition waiver + 90% of fees"
+   },
+   "english": {
+    "text": "IELTS 6.5 (TOEFL iBT 80, at least 18 per section). Bangladesh isn't on Oregon State's waiver list.",
+    "ielts": 6.5,
+    "moi": false
+   },
+   "fee": {
+    "free": false,
+    "usd": 85,
+    "text": "USD 85 nonrefundable fee (official Oregon State graduate catalog)"
+   },
+   "bd": {
+    "eligible": true,
+    "note": "International applicants."
+   },
+   "second": {
+    "ok": true,
+    "note": "A thesis MS after a non-US master's is normal if the research direction is new."
+   },
+   "apply": "https://foodsci.oregonstate.edu/foodsci/graduate-program-application-faqs",
+   "official": "https://foodsci.oregonstate.edu/foodsci/graduate-program-admissions-and-financial-information",
+   "fit": {
+    "score": 74,
+    "comp": "Very high",
+    "why": [
+     "Official: a GRA brings a tuition waiver + USD 1,200–2,000/month.",
+     "Your food chemistry and bioactive-extraction skills fit FST research labs.",
+     "Funding deadline 15 Jan 2027 – only worth it if a professor replies quickly."
+    ],
+    "gaps": [
+     "Very selective; GRE may be needed."
+    ],
+    "plan": [
+     "Email 3 faculty now with CV + paper; ask if they have a funded GRA for fall 2027.",
+     "Apply by 15 Jan 2027 only if one replies positively."
+    ],
+    "sop": "Tie your by-product valorisation work to the professor's funded project."
+   }
+  },
+  {
+   "level": "University",
+   "type": "University",
+   "duration": "2 years (thesis MS)",
+   "intake": "Fall 2027",
+   "dateStatus": "confirmed",
+   "deadlineTime": "",
+   "fields": [
+    "Chemistry",
+    "Analytical"
+   ],
+   "cautions": [
+    "Small application fee (USD 50) – listed with a warning.",
+    "Only the thesis MS is funded (the non-thesis MS usually isn't).",
+    "Some costs come out of the stipend: half the general fee, activity fees and required health insurance.",
+    "Stipend figure is the 2024–25 rate – ask for the 2027 rate."
+   ],
+   "docs": [
+    "Online application + fee",
+    "Transcripts (BSc + MS)",
+    "IELTS/TOEFL",
+    "Statement of purpose",
+    "3 recommendation letters",
+    "CV + publications",
+    "Writing sample (optional)"
+   ],
+   "src": [
+    {
+     "t": "Official department graduate page",
+     "u": "https://miamioh.edu/cas/graduate-programs/chemistry-biochemistry"
+    },
+    {
+     "t": "Miami University international application (English)",
+     "u": "https://miamioh.edu/admission-aid/apply/graduate-students/international-application.html"
+    },
+    {
+     "t": "Miami University graduate application (fee)",
+     "u": "https://miamioh.edu/admission-aid/apply/graduate-students/index.html"
+    }
+   ],
+   "verify": {
+    "level": "Official",
+    "checked": "2026-12-15",
+    "note": "Official department page: deadline 20 January (letters by 1 February), no priority deadlines; MS students are considered for assistantships and 'virtually all' accepted graduate students receive one; 100% instructional fee + non-resident surcharge waived; stipend USD 28,174 (2024–25). Graduate admissions: USD 50 fee, IELTS 6.5."
+   },
+   "id": "miami-chem",
+   "name": "Miami University (Ohio) – MS Chemistry (thesis) with graduate assistantship",
+   "short": "Miami (Ohio) Chemistry",
+   "region": "USA",
+   "country": "United States",
+   "flags": [
+    "US"
+   ],
+   "hosts": "Miami University, Oxford OH",
+   "deadline": "2027-01-20",
+   "funding": {
+    "level": "Full",
+    "tuition": "100% of the instructional fee and non-resident surcharge + 50% of the general fee waived",
+    "stip": {
+     "amt": 28174,
+     "cur": "USD",
+     "per": "year",
+     "note": "USD 28,174 over 10 months (2024–25 rate; same for all graduate students)"
+    },
+    "travel": "Not covered",
+    "housing": "From stipend",
+    "insurance": "Required health insurance (≈ USD 2,151/yr in 2022–23) paid by you unless waived",
+    "total": "Virtually all accepted graduate students get an assistantship: tuition waiver + ≈ USD 28,000 stipend (2024–25)"
+   },
+   "english": {
+    "text": "IELTS 6.5 (TOEFL iBT 80). Bangladesh isn't on Miami's exemption list.",
+    "ielts": 6.5,
+    "moi": false
+   },
+   "fee": {
+    "free": false,
+    "usd": 50,
+    "text": "USD 50 graduate degree application fee (official Miami University)"
+   },
+   "bd": {
+    "eligible": true,
+    "note": "International applicants."
+   },
+   "second": {
+    "ok": true,
+    "note": "A thesis MS after a non-US master's is normal if the research direction is new."
+   },
+   "apply": "https://miamioh.edu/cas/graduate-programs/chemistry-biochemistry",
+   "official": "https://miamioh.edu/cas/graduate-programs/chemistry-biochemistry",
+   "fit": {
+    "score": 78,
+    "comp": "High",
+    "why": [
+     "Official: virtually all accepted graduate students get an assistantship – tuition waiver + ≈ USD 28k stipend.",
+     "Analytical chemistry is a core research area – your HPLC, GC-MS, LC-MS and chemometrics apply directly.",
+     "Your BSc Chemistry makes you a standard applicant; lowest fee on your US list."
+    ],
+    "gaps": [
+     "Less food-focused – choose an analytical or bioanalytical lab."
+    ],
+    "plan": [
+     "Apply by 20 Jan 2027; ask referees to upload by 1 Feb.",
+     "Name 2 analytical faculty in your statement."
+    ],
+    "sop": "Analytical chemistry + chemometrics for complex natural matrices such as your plant-waste extracts."
+   }
+  },
+  {
+   "level": "University",
+   "type": "University",
+   "duration": "2 years (thesis MS)",
+   "intake": "Fall 2027",
+   "dateStatus": "tba",
+   "deadlineTime": "",
+   "fields": [
+    "Chemistry",
+    "Analytical"
+   ],
+   "cautions": [
+    "Small application fee (USD 75) – listed with a warning.",
+    "No fixed deadline: rolling 'round robin' review that may run into March/April – apply in January for merit top-ups.",
+    "Only the research (thesis) MS is funded."
+   ],
+   "docs": [
+    "Online application + fee",
+    "Transcripts (BSc + MS)",
+    "IELTS/TOEFL",
+    "Statement of purpose",
+    "3 recommendation letters",
+    "CV + publications",
+    "Writing sample (optional)"
+   ],
+   "src": [
+    {
+     "t": "Official department assistantships page",
+     "u": "https://www.utoledo.edu/nsm/chemistry/grad/assistantships.html"
+    },
+    {
+     "t": "Official chemistry admission requirements",
+     "u": "https://www.utoledo.edu/nsm/chemistry/grad/admission-requirements.html"
+    },
+    {
+     "t": "UToledo graduate catalog (fee)",
+     "u": "https://catalog.utoledo.edu/graduate/graduate-studies/college-policies/admission-requirements/"
+    }
+   ],
+   "verify": {
+    "level": "Official",
+    "checked": "2026-12-15",
+    "note": "Official department page: every entering research MS student gets an assistantship with a complete tuition waiver; base stipend USD 19,000 for MS (2025–26), up to USD 27,000; rolling review that may extend into March/April; GRE not required. Catalog and 2026–27 fee table: USD 75 international fee. IELTS 6.5 (speaking 6.5)."
+   },
+   "id": "utoledo-chem",
+   "name": "University of Toledo – MS Chemistry (thesis) with assistantship",
+   "short": "Toledo Chemistry",
+   "region": "USA",
+   "country": "United States",
+   "flags": [
+    "US"
+   ],
+   "hosts": "University of Toledo, Toledo OH",
+   "deadline": null,
+   "funding": {
+    "level": "Full",
+    "tuition": "Complete tuition waiver for every entering thesis MS student",
+    "stip": {
+     "amt": 19000,
+     "cur": "USD",
+     "per": "year",
+     "note": "USD 19,000 base, 12 months (2025–26); up to USD 27,000 by record"
+    },
+    "travel": "Not covered",
+    "housing": "From stipend",
+    "insurance": "Not stated – check",
+    "total": "Every entering research MS student gets an assistantship: complete tuition waiver + USD 19,000–27,000 stipend"
+   },
+   "english": {
+    "text": "IELTS 6.5 overall with speaking 6.5 (TOEFL 80, speaking 22). Bangladesh isn't on Toledo's exempt list.",
+    "ielts": 6.5,
+    "moi": false
+   },
+   "fee": {
+    "free": false,
+    "usd": 75,
+    "text": "USD 75 international application fee (official UToledo catalog and 2026–27 fee table)"
+   },
+   "bd": {
+    "eligible": true,
+    "note": "International applicants."
+   },
+   "second": {
+    "ok": true,
+    "note": "A thesis MS after a non-US master's is normal if the research direction is new."
+   },
+   "apply": "https://www.utoledo.edu/nsm/chemistry/grad/assistantships.html",
+   "official": "https://www.utoledo.edu/nsm/chemistry/grad/assistantships.html",
+   "fit": {
+    "score": 72,
+    "comp": "Medium-high",
+    "why": [
+     "Official: every entering thesis MS student is funded – complete tuition waiver + USD 19,000+.",
+     "No GRE; IELTS 6.5 with speaking 6.5.",
+     "Your instrument skills (HPLC, GC-MS, LC-MS, ATR-FTIR, SEM) are an asset in any chemistry lab."
+    ],
+    "gaps": [
+     "Lower stipend; not a food department."
+    ],
+    "plan": [
+     "Apply in January 2027 (early applications get fellowship top-ups)."
+    ],
+    "sop": "Analytical method development for bioactive compounds."
+   }
   }
  ],
  "candidates": [
