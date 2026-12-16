@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T20:59:03Z",
+ "generated": "2026-12-16T13:01:00Z",
  "records": [
   {
    "level": "Central",
@@ -9514,29 +9514,9 @@
  ],
  "changed_pages": [
   {
-   "name": "FIPDes",
-   "url": "https://www.fipdes.eu/?Scholarships-160",
-   "hint": "Deadlines Selection procedure Fees Scholarships FAQ Career & Alumni FIPDA Alumni Association Emplo"
-  },
-  {
-   "name": "ChEMoinformatics+",
-   "url": "https://masterchemoinfo.u-strasbg.fr/en/news",
-   "hint": "until March 15, 2027 ! https://masterchemoinfo"
-  },
-  {
-   "name": "SH · MATE Food Safety & Quality",
-   "url": "https://foodscience.uni-mate.hu/msc-in-food-safety-and-quality-engineering",
-   "hint": ""
-  },
-  {
-   "name": "GKS Embassy Track",
-   "url": "https://www.studyinkorea.go.kr/",
-   "hint": "close Why Korea More / Less The Appeal of Korea High-Quality Education Various Scholarship Oppo"
-  },
-  {
-   "name": "UST-KFRI · AI Food Biotech",
-   "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/AB/view.do?majorNo=36",
-   "hint": ""
+   "name": "SH · Szeged Food Science & Tech",
+   "url": "https://apply.stipendiumhungaricum.hu/courses/course/1734",
+   "hint": "deadlines and requirements that apply specifically to you"
   }
  ],
  "link_status": {
