@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T13:01:00Z",
+ "generated": "2026-12-17T07:56:29Z",
  "records": [
   {
    "level": "Central",
@@ -9514,9 +9514,29 @@
  ],
  "changed_pages": [
   {
-   "name": "SH · Szeged Food Science & Tech",
-   "url": "https://apply.stipendiumhungaricum.hu/courses/course/1734",
-   "hint": "deadlines and requirements that apply specifically to you"
+   "name": "ChEMoinformatics+",
+   "url": "https://masterchemoinfo.u-strasbg.fr/en/news",
+   "hint": "until March 15, 2027 ! https://masterchemoinfo"
+  },
+  {
+   "name": "Danube AgriFood (DAFM)",
+   "url": "https://agrifoodmaster.eu/index.html",
+   "hint": ""
+  },
+  {
+   "name": "ECT+ One Health",
+   "url": "https://www.ectplus.eu/",
+   "hint": ""
+  },
+  {
+   "name": "SH · MATE Food Safety & Quality",
+   "url": "https://foodscience.uni-mate.hu/msc-in-food-safety-and-quality-engineering",
+   "hint": ""
+  },
+  {
+   "name": "UST-KFRI · AI Food Biotech",
+   "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/AB/view.do?majorNo=36",
+   "hint": ""
   }
  ],
  "link_status": {
