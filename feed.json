@@ -30,12 +30,16 @@
     {
      "t": "FIPDes scholarships (official)",
      "u": "https://www.fipdes.eu/?Scholarships-160"
+    },
+    {
+     "t": "AgroParisTech EM application portal (official)",
+     "u": "https://candidatures-erasmusmundus.agroparistech.fr/"
     }
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-09",
-    "note": "Official FIPDes scholarship + application pages. Up to 30 students recruited; nationality caps on funded seats."
+    "checked": "2026-12-20",
+    "note": "Official FIPDes scholarship + application pages. Up to 30 students recruited; nationality caps on funded seats. Re-checked 20 Dec 2026: portal campaign 'FIPDes Application 2027' closes 25/01/2027 at 14:00 (Europe/Paris)."
    },
    "id": "fipdes",
    "name": "FIPDes – Erasmus Mundus Joint Master in Food Innovation and Product Design",
@@ -108,7 +112,7 @@
    "duration": "2 years (120 ECTS)",
    "intake": "Sep 2027",
    "dateStatus": "confirmed",
-   "deadlineTime": "11:30 CET",
+   "deadlineTime": "11:30 Paris time",
    "fields": [
     "Bioeconomy",
     "Chemistry",
@@ -131,12 +135,16 @@
     {
      "t": "AgroParisTech Erasmus Mundus call",
      "u": "https://agroparistech.fr/en/news/erasmus-mundus-masters-programs-applications-are-now-open"
+    },
+    {
+     "t": "Bioceb cohort 2027–2029 application portal (official)",
+     "u": "https://candidatures-erasmusmundus.agroparistech.fr/bioceb-applications-cohort-2027-2029"
     }
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-09",
-    "note": "AgroParisTech call page and portal (window 3 Nov 2026 – 19 Jan 2027). One page mentions a motivation video."
+    "checked": "2026-12-20",
+    "note": "Re-checked 20 Dec 2026: AgroParisTech portal and news (20 Oct 2026) – window 3 Nov 2026 – 19 Jan 2027, 11:30 Paris time; IELTS 6.5 with Writing 6.0. One page mentions a motivation video."
    },
    "id": "bioceb",
    "name": "Bioceb – Erasmus Mundus Joint Master in Biological and Chemical Engineering for a Sustainable Bioeconomy",
@@ -165,8 +173,8 @@
     "total": "≈ €33,600 allowance over 24 months + participation costs"
    },
    "english": {
-    "text": "English-taught; check the accepted tests and any waiver on the programme page.",
-    "ielts": null,
+    "text": "B2: IELTS Academic 6.5 overall with at least 6.0 in Writing (TOEFL iBT, PTE, Cambridge C1/C2 also accepted).",
+    "ielts": 6.5,
     "moi": null
    },
    "fee": {
@@ -419,7 +427,10 @@
     "Environment",
     "Food safety"
    ],
-   "cautions": [],
+   "cautions": [
+    "Two steps: pass the eligibility check (Step 1) by 15 January, then submit the Erasmus Mundus scholarship application (Step 2A) by 1 March.",
+    "IELTS 7.0 needed unless your English-medium letter from HSTU is accepted – your 7.0 just meets it (warning)."
+   ],
    "docs": [
     "Online application form",
     "Europass-style CV (research first)",
@@ -439,12 +450,20 @@
     {
      "t": "Listing with 15 Jan 2027",
      "u": "https://www.scholarshipair.com/scholarships/erasmus-mundus-joint-master-in-ect-one-health-scholarship-2027"
+    },
+    {
+     "t": "ECT+ application timeline (official)",
+     "u": "https://www.ectplus.eu/application-enrolment/timeline-application-process/"
+    },
+    {
+     "t": "ECT+ language policy (official)",
+     "u": "https://www.ectplus.eu/application-enrolment/language-policy/"
     }
    ],
    "verify": {
-    "level": "Secondary",
-    "checked": "2026-12-14",
-    "note": "Official site confirms the portal is open and funding for five more cohorts; the 15 Jan 2027 date comes from scholarship listings."
+    "level": "Official",
+    "checked": "2026-12-20",
+    "note": "Official ECT+ timeline (chronogram dated Oct 2026): open call 9 Nov; Step 1 eligibility deadline 15 January; Step 2A Erasmus Mundus scholarship deadline 1 March; scholarship decision 9 April. Language policy: IELTS 7 / TOEFL iBT 91 / PTE 66, or an English-taught degree with an official letter. The year is not printed next to the dates; 2027 listings agree."
    },
    "id": "ectplus",
    "name": "ECT+ One Health – Erasmus Mundus Joint Master in Environmental Contamination and Toxicology",
@@ -473,9 +492,9 @@
     "total": "≈ €33,600 allowance over 24 months + participation costs"
    },
    "english": {
-    "text": "English-taught; see application portal for the test rule.",
-    "ielts": null,
-    "moi": null
+    "text": "IELTS Academic 7.0 (or TOEFL iBT 91 / PTE Academic 66), or a degree taught in English proven by an official letter from your university.",
+    "ielts": 7.0,
+    "moi": true
    },
    "fee": {
     "free": null,
@@ -489,7 +508,7 @@
     "ok": true,
     "note": "EMJM rules only bar people who already held an EMJM scholarship. A previous master's is allowed; justify the second one clearly."
    },
-   "apply": "https://www.ectplus.eu/",
+   "apply": "https://www.ectplus.eu/application-enrolment/application/",
    "official": "https://www.ectplus.eu/",
    "fit": {
     "score": 78,
@@ -614,7 +633,7 @@
    "duration": "2 years (120 ECTS)",
    "intake": "Sep 2027",
    "dateStatus": "confirmed",
-   "deadlineTime": "",
+   "deadlineTime": "23:59 CET",
    "fields": [
     "Agriculture",
     "AI/Data"
@@ -641,12 +660,16 @@
     {
      "t": "Listing: 7 Jan 2027",
      "u": "https://www.scholarshipair.com/scholarships/erasmus-mundus-masters-in-sustainable-agriculture-sustagri-2027"
+    },
+    {
+     "t": "SUSTAGRI calendar 2027–2029 cohort (official)",
+     "u": "https://www.unavarra.es/sites/sustagri-em/application-and-selection/calendar.html"
     }
    ],
    "verify": {
-    "level": "Secondary",
-    "checked": "2026-12-14",
-    "note": "7 Jan 2027 from two scholarship listings; official site lists eligible degrees (agricultural/computing/environmental/civil engineering 'or similar')."
+    "level": "Official",
+    "checked": "2026-12-20",
+    "note": "Official SUSTAGRI calendar (2027–2029 cohort): Erasmus Mundus full-scholarship candidates apply 23 Nov 2026 – 7 Jan 2027, 23:59 CET; one application period for all categories. Official site lists eligible degrees (agricultural/computing/environmental/civil engineering 'or similar')."
    },
    "id": "sustagri",
    "name": "SUSTAGRI – Erasmus Mundus Joint Master in Cutting-Edge Technologies for Sustainable Agriculture",
@@ -692,7 +715,7 @@
     "note": "EMJM rules only bar people who already held an EMJM scholarship. A previous master's is allowed; justify the second one clearly."
    },
    "apply": "https://sustagri-em.eu/",
-   "official": "https://sustagri-em.eu/",
+   "official": "https://www.unavarra.es/sites/sustagri-em/application-and-selection/calendar.html",
    "fit": {
     "score": 72,
     "comp": "High",
@@ -719,7 +742,9 @@
     "Chemistry",
     "AI/Data"
    ],
-   "cautions": [],
+   "cautions": [
+    "Official application page could not be read; one guide says the exact 2027 date isn't published yet (2026 closed 2 Feb) – submit by 1 Feb."
+   ],
    "docs": [
     "Online application form",
     "Europass-style CV (research first)",
@@ -735,12 +760,24 @@
     {
      "t": "TCCM official",
      "u": "https://www.emtccm.org"
+    },
+    {
+     "t": "TCCM scholarship call (official)",
+     "u": "https://www.emtccm.org/scholarship-call/"
+    },
+    {
+     "t": "Scholarship Union – TCCM 2027 (1 Feb 2027)",
+     "u": "https://scholarshipunion.com/erasmus-mundus-tccm-scholarship-2027/"
+    },
+    {
+     "t": "Opportunity Portal – TCCM 2027 (1 Feb 2027)",
+     "u": "https://opportunityportal.info/tccm-erasmus-mundus-scholarship/"
     }
    ],
    "verify": {
     "level": "Secondary",
-    "checked": "2026-12-14",
-    "note": "1 Feb 2027 reported by several listings; final-year students must finish before 1 Sep 2027."
+    "checked": "2026-12-20",
+    "note": "Re-checked 20 Dec 2026: 1 Feb 2027 per Scholarship Union (7 Nov 2026) and Opportunity Portal (6 Nov 2026), both citing emtccm.org; official scholarship page: IELTS 6.5 or English-taught-degree letter. Final-year students must finish before 1 Sep 2027."
    },
    "id": "tccm",
    "name": "TCCM – Erasmus Mundus Joint Master in Theoretical Chemistry and Computational Modelling",
@@ -770,9 +807,9 @@
     "total": "≈ €33,600 allowance over 24 months + participation costs"
    },
    "english": {
-    "text": "English (B2+); check.",
-    "ielts": null,
-    "moi": null
+    "text": "IELTS 6.5 (TOEFL iBT 87), or a document from your university showing your degree was taught in English.",
+    "ielts": 6.5,
+    "moi": true
    },
    "fee": {
     "free": null,
@@ -809,7 +846,7 @@
    "duration": "2 years (120 ECTS)",
    "intake": "Sep 2027",
    "dateStatus": "confirmed",
-   "deadlineTime": "23:59 Brussels",
+   "deadlineTime": "23:59 Paris time",
    "fields": [
     "Chemistry",
     "Biotech"
@@ -830,12 +867,20 @@
     {
      "t": "BIOPHAM official",
      "u": "https://www.master-biopham.eu/"
+    },
+    {
+     "t": "BIOPHAM application platform – Cohort 6 (official)",
+     "u": "https://plateforme.master-biopham.eu/"
+    },
+    {
+     "t": "BIOPHAM how to apply (official)",
+     "u": "https://www.master-biopham.eu/apply/how-to-apply"
     }
    ],
    "verify": {
-    "level": "Secondary",
-    "checked": "2026-12-14",
-    "note": "Cohort 6 (2027–29): opens 1 Nov 2026, closes 1 Feb 2027; ~12–13 scholarships; some biology/pharmacy degrees excluded; physics/maths preparation required."
+    "level": "Official",
+    "checked": "2026-12-20",
+    "note": "Official platform: 'Call for applications Cohort 6' closes 01/02/2027 at 23:59 (Europe/Paris) – the only call for scholarship and non-scholarship applicants. ~12–13 scholarships; some biology/pharmacy degrees excluded; physics/maths preparation required."
    },
    "id": "biopham",
    "name": "BIOPHAM – Erasmus Mundus Joint Master in Bio and Pharmaceutical Materials Science",
@@ -864,9 +909,9 @@
     "total": "≈ €33,600 allowance over 24 months + participation costs"
    },
    "english": {
-    "text": "Stated language prerequisite (check page).",
+    "text": "English proof, or an official letter from your university that English was the medium of instruction (accepted on the how-to-apply page).",
     "ielts": null,
-    "moi": null
+    "moi": true
    },
    "fee": {
     "free": null,
@@ -880,7 +925,7 @@
     "ok": true,
     "note": "EMJM rules only bar people who already held an EMJM scholarship. A previous master's is allowed; justify the second one clearly."
    },
-   "apply": "https://www.master-biopham.eu/",
+   "apply": "https://plateforme.master-biopham.eu/",
    "official": "https://www.master-biopham.eu/",
    "fit": {
     "score": 64,
@@ -1296,7 +1341,9 @@
     "Agriculture",
     "Food"
    ],
-   "cautions": [],
+   "cautions": [
+    "Offers for the September 2027 intake are conditional on EU funding (decision expected by mid-August 2027)."
+   ],
    "docs": [
     "Online application form",
     "Europass-style CV (research first)",
@@ -1316,12 +1363,16 @@
     {
      "t": "Univ. Crete notice (2026 window)",
      "u": "https://welcome.uoc.gr/?p=328300"
+    },
+    {
+     "t": "Opportunity Inside – ACES-STAR 2027 guide",
+     "u": "https://opportunityinside.com/scholarships/erasmus-mundus-aces-star-scholarship-eu-2027.html"
     }
    ],
    "verify": {
     "level": "Secondary",
-    "checked": "2026-12-14",
-    "note": "Full-scholarship window 5–29 Jan 2027 (listing; 2026 window was 6–30 Jan per Univ. Crete)."
+    "checked": "2026-12-20",
+    "note": "Re-checked 20 Dec 2026: official site blocks automated reading; Opportunity Inside 2027 guide gives full-scholarship window 5–29 Jan 2027 (fee-waiver/self-funded 1 Mar – 30 Apr); Univ. Crete and SAMS pages still show the 2026 window (6–30 Jan 2026)."
    },
    "id": "acesstar",
    "name": "ACES-STAR – Erasmus Mundus Joint Master in Aquaculture, Environment and Society",
@@ -1413,8 +1464,8 @@
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-14",
-    "note": "Official page: 1st call (Erasmus Mundus scholarships) 1 Dec 2026 – 31 Jan 2027; 2nd call 1 Feb – 30 Apr 2027 (no EM scholarship)."
+    "checked": "2026-12-20",
+    "note": "Official page: 1st call (Erasmus Mundus scholarships) 1 Dec 2026 – 31 Jan 2027; 2nd call 1 Feb – 30 Apr 2027 (no EM scholarship). Re-checked 20 Dec 2026 (page modified 14 Dec 2026): 1st call with EM scholarships 1 Dec 2026 – 31 Jan 2027."
    },
    "id": "jmpmb",
    "name": "JMPMB – EU-CONEXUS Joint Master in Marine Biotechnology (Erasmus Mundus)",
@@ -1485,7 +1536,7 @@
     "Chemistry"
    ],
    "cautions": [
-    "Needs IELTS 7.0 – above your 6.5 rule. Your CV states 7.0 overall; check that no band is below 6.0 and the test is still valid."
+    "IELTS 7.0 overall with no section below 6.0 – your 7.0 just meets it (warning); check every band and that the test is still valid on 5 Jan."
    ],
    "docs": [
     "Online application form",
@@ -1503,12 +1554,16 @@
     {
      "t": "EACH admission (official)",
      "u": "https://each.ut.ee/EACH/?p=24"
+    },
+    {
+     "t": "EACH curriculum page, University of Tartu (official)",
+     "u": "https://ut.ee/en/curriculum/excellence-analytical-chemistry"
     }
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-14",
-    "note": "Period 1 (only round with EM scholarships): 5 Nov 2026 – 5 Jan 2027. Needs ≥60 ECTS chemistry + ≥20 ECTS maths/physics and ≥66% average. Proof of residence required."
+    "checked": "2026-12-20",
+    "note": "Period 1 (only round with EM scholarships): 5 Nov 2026 – 5 Jan 2027. Needs ≥60 ECTS chemistry + ≥20 ECTS maths/physics and ≥66% average. Proof of residence required. Re-checked 20 Dec 2026 on the official Tartu curriculum page: Period 1 (EM scholarships) 5 Nov 2026 – 5 Jan 2027; IELTS 7.0, no section below 6.0."
    },
    "id": "each",
    "name": "EACH – Erasmus Mundus Joint Master in Excellence in Analytical Chemistry",
@@ -1606,12 +1661,16 @@
     {
      "t": "Programme page",
      "u": "https://apply.stipendiumhungaricum.hu/courses/course/972-ma-food-safety-and-quality-engineering"
+    },
+    {
+     "t": "SH 2027/28 call announcement (official)",
+     "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
     }
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-14",
-    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. Programme page: IELTS 6.0 or MOI accepted."
+    "checked": "2026-12-20",
+    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. Programme page: IELTS 6.0 or MOI accepted. Deadline re-confirmed 20 Dec 2026 on the official SH announcement: 15 January 2027, 2 p.m. CET."
    },
    "id": "sh-ud-fsqe",
    "name": "Stipendium Hungaricum – MSc Food Safety and Quality Engineering, University of Debrecen",
@@ -1704,12 +1763,16 @@
     {
      "t": "Programme page",
      "u": "https://apply.stipendiumhungaricum.hu/courses/course/1653-msc-food-safety-and-quality-engineering"
+    },
+    {
+     "t": "SH 2027/28 call announcement (official)",
+     "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
     }
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-14",
-    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. "
+    "checked": "2026-12-20",
+    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. Deadline re-confirmed 20 Dec 2026 on the official SH announcement: 15 January 2027, 2 p.m. CET."
    },
    "id": "sh-mate-fsqe",
    "name": "Stipendium Hungaricum – MSc Food Safety and Quality Engineering, MATE (Budapest)",
@@ -1806,12 +1869,16 @@
     {
      "t": "Study in Hungary programme listing",
      "u": "https://tempus.tpf.hu/studyfinder/index/show/981"
+    },
+    {
+     "t": "SH 2027/28 call announcement (official)",
+     "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
     }
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-14",
-    "note": "Deadline (15 Jan 2027, 2 pm), benefits, no fee and Bangladesh as Sending Partner read in the official 2027/28 call. Programme page: 4 semesters/120 ECTS, BSc in a related field (min. 60 credits), B2 English, oral online interview, 1 reference + motivation letter."
+    "checked": "2026-12-20",
+    "note": "Deadline (15 Jan 2027, 2 pm), benefits, no fee and Bangladesh as Sending Partner read in the official 2027/28 call. Programme page: 4 semesters/120 ECTS, BSc in a related field (min. 60 credits), B2 English, oral online interview, 1 reference + motivation letter. Deadline re-confirmed 20 Dec 2026 on the official SH announcement: 15 January 2027, 2 p.m. CET."
    },
    "id": "sh-mate-fste",
    "name": "Stipendium Hungaricum – MSc Food Science and Technology Engineering, MATE (Budapest)",
@@ -1907,12 +1974,16 @@
     {
      "t": "Programme page",
      "u": "https://apply.stipendiumhungaricum.hu/courses/course/1734"
+    },
+    {
+     "t": "SH 2027/28 call announcement (official)",
+     "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
     }
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-14",
-    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. "
+    "checked": "2026-12-20",
+    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. Deadline re-confirmed 20 Dec 2026 on the official SH announcement: 15 January 2027, 2 p.m. CET."
    },
    "id": "sh-szte-fste",
    "name": "Stipendium Hungaricum – MSc Food Science and Technology Engineering, University of Szeged",
@@ -2004,12 +2075,16 @@
     {
      "t": "Programme page",
      "u": "https://apply.stipendiumhungaricum.hu/courses/course/885"
+    },
+    {
+     "t": "SH 2027/28 call announcement (official)",
+     "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
     }
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-14",
-    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. "
+    "checked": "2026-12-20",
+    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. Deadline re-confirmed 20 Dec 2026 on the official SH announcement: 15 January 2027, 2 p.m. CET."
    },
    "id": "sh-mate-agbio-g",
    "name": "Stipendium Hungaricum – MSc Agricultural Biotechnology, MATE (Gödöllő)",
@@ -2100,12 +2175,16 @@
     {
      "t": "Programme page",
      "u": "https://apply.stipendiumhungaricum.hu/courses/course/900"
+    },
+    {
+     "t": "SH 2027/28 call announcement (official)",
+     "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
     }
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-14",
-    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. "
+    "checked": "2026-12-20",
+    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. Deadline re-confirmed 20 Dec 2026 on the official SH announcement: 15 January 2027, 2 p.m. CET."
    },
    "id": "sh-mate-agbio-b",
    "name": "Stipendium Hungaricum – MSc Agricultural Biotechnology, MATE (Budapest)",
@@ -2196,12 +2275,16 @@
     {
      "t": "Programme page",
      "u": "https://apply.stipendiumhungaricum.hu/courses/course/1029"
+    },
+    {
+     "t": "SH 2027/28 call announcement (official)",
+     "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
     }
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-14",
-    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. "
+    "checked": "2026-12-20",
+    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. Deadline re-confirmed 20 Dec 2026 on the official SH announcement: 15 January 2027, 2 p.m. CET."
    },
    "id": "sh-ud-chem",
    "name": "Stipendium Hungaricum – MSc Chemistry, University of Debrecen",
@@ -2292,12 +2375,16 @@
     {
      "t": "Programme page",
      "u": "https://apply.stipendiumhungaricum.hu/courses/course/459"
+    },
+    {
+     "t": "SH 2027/28 call announcement (official)",
+     "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
     }
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-14",
-    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. "
+    "checked": "2026-12-20",
+    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. Deadline re-confirmed 20 Dec 2026 on the official SH announcement: 15 January 2027, 2 p.m. CET."
    },
    "id": "sh-elte-chem",
    "name": "Stipendium Hungaricum – MSc Chemistry, ELTE (Eötvös Loránd University)",
@@ -2388,12 +2475,16 @@
     {
      "t": "Programme page",
      "u": "https://apply.stipendiumhungaricum.hu/courses/course/1707"
+    },
+    {
+     "t": "SH 2027/28 call announcement (official)",
+     "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
     }
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-14",
-    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. "
+    "checked": "2026-12-20",
+    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. Deadline re-confirmed 20 Dec 2026 on the official SH announcement: 15 January 2027, 2 p.m. CET."
    },
    "id": "sh-pte-chem",
    "name": "Stipendium Hungaricum – MSc Chemistry, University of Pécs",
@@ -2483,12 +2574,16 @@
     {
      "t": "Programme page",
      "u": "https://apply.stipendiumhungaricum.hu/courses/course/1209"
+    },
+    {
+     "t": "SH 2027/28 call announcement (official)",
+     "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
     }
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-14",
-    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. "
+    "checked": "2026-12-20",
+    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. Deadline re-confirmed 20 Dec 2026 on the official SH announcement: 15 January 2027, 2 p.m. CET."
    },
    "id": "sh-pannon-chem",
    "name": "Stipendium Hungaricum – MSc Chemistry, University of Pannonia (Veszprém)",
@@ -2578,12 +2673,16 @@
     {
      "t": "Programme page",
      "u": "https://sci.u-szeged.hu/english/graduate-programs/chemistry-msc"
+    },
+    {
+     "t": "SH 2027/28 call announcement (official)",
+     "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
     }
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-14",
-    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. SH availability for this course not individually checked."
+    "checked": "2026-12-20",
+    "note": "Deadline, benefits and Bangladesh eligibility from the official 2027/28 call. SH availability for this course not individually checked. Deadline re-confirmed 20 Dec 2026 on the official SH announcement: 15 January 2027, 2 p.m. CET."
    },
    "id": "sh-szte-chem",
    "name": "Stipendium Hungaricum – MSc Chemistry, University of Szeged",
@@ -5553,7 +5652,7 @@
    "type": "Government",
    "duration": "5-year MS + PhD course (2-yr master's first)",
    "intake": "Oct 2027",
-   "dateStatus": "expected",
+   "dateStatus": "confirmed",
    "deadlineTime": "",
    "fields": [
     "Agriculture",
@@ -5561,7 +5660,8 @@
     "Food"
    ],
    "cautions": [
-    "You must contact and secure a supervisor before applying."
+    "You must contact and secure a supervisor before applying.",
+    "Deadline is 19 January 2027 (only 30 days away) – supervisor consent comes first."
    ],
    "docs": [
     "MEXT application form + placement preference form",
@@ -5582,12 +5682,16 @@
     {
      "t": "2026 fall guide (official PDF)",
      "u": "https://www.ag.kagawa-u.ac.jp/aap/wp-content/uploads/2025/12/（確定版）2026AAP特別コース秋入学募集要項-再差し替え.pdf"
+    },
+    {
+     "t": "AAP application page – 2027 fall deadlines (official)",
+     "u": "https://www.ag.kagawa-u.ac.jp/aap/application/"
     }
    ],
    "verify": {
-    "level": "Official rules (2026 cycle)",
-    "checked": "2026-12-15",
-    "note": "Checked 15 Dec 2026: only the spring 2027 general guide is posted; the official page says the fall guide 'may be available in December' with applications in January. 2026 fall MEXT deadline was 26 Jan 2026 (6 MEXT slots across three universities)."
+    "level": "Official",
+    "checked": "2026-12-20",
+    "note": "Official AAP application page (Kagawa): 'Application Deadline for 2027 Fall Enrollment' – MEXT Special Selection 19 January 2027; AAP General Selection 23 April 2027. Ehime's page had not yet posted the fall 2027 guide on 20 Dec 2026."
    },
    "id": "aap-shikoku",
    "name": "AAP Special Course (Ehime · Kagawa · Kochi) – MEXT University Recommendation / Special Selection, Fall 2027",
@@ -5598,7 +5702,7 @@
     "JP"
    ],
    "hosts": "Graduate Schools of Agriculture: Ehime, Kagawa, Kochi Universities",
-   "deadline": "2027-01-25",
+   "deadline": "2027-01-19",
    "funding": {
     "level": "Full",
     "tuition": "Tuition, entrance exam and admission fees covered",
@@ -5642,8 +5746,8 @@
      "Only six MEXT slots."
     ],
     "plan": [
-     "Email two AAP faculty this week with your AI/food CV.",
-     "Download the fall 2027 guide as soon as it appears."
+     "Email two AAP faculty this week with your AI/food CV – you need a supervisor before 19 January.",
+     "Download the fall 2027 MEXT Special Selection guide from the AAP application page now."
     ],
     "sop": "Digital agriculture tools for postharvest quality in South Asia."
    }
@@ -5653,13 +5757,17 @@
    "type": "Government",
    "duration": "2 years",
    "intake": "Oct 2027",
-   "dateStatus": "expected",
+   "dateStatus": "confirmed",
    "deadlineTime": "",
    "fields": [
     "Agriculture",
     "Food"
    ],
-   "cautions": [],
+   "cautions": [
+    "Only about 3 weeks left: a Kobe supervisor must submit your documents between 5 and 15 January 2027.",
+    "Priority goes to Southeast Asian citizens; Bangladesh normally counts as Southwest Asia in Japanese government terms – confirm with the supervisor.",
+    "Integrated 5-year course (master's Oct 2027 – Sep 2029, then doctoral); the master's is awarded after 2 years."
+   ],
    "docs": [
     "MEXT application form + placement preference form",
     "Field of study & research plan (agreed with a Japanese professor)",
@@ -5675,12 +5783,16 @@
     {
      "t": "Kobe Univ. application guidelines",
      "u": "https://www.ans.kobe-u.ac.jp/english/nougakubu/admin.html"
+    },
+    {
+     "t": "Kobe 2027 MEXT Special Selection guideline (official PDF)",
+     "u": "https://www.ans.kobe-u.ac.jp/english/nougakubu/pdf/2027_MEXT_guideline.pdf"
     }
    ],
    "verify": {
-    "level": "Official rules (2026 cycle)",
-    "checked": "2026-12-14",
-    "note": "October 2026 deadline was 7 May 2026; the October 2027 date should follow the same pattern."
+    "level": "Official",
+    "checked": "2026-12-20",
+    "note": "Official 2027 MEXT Special Selection guideline (updated 10 Nov 2026): October 2027 entry; documents via prospective supervisors 5–15 January 2027; results July 2027; ¥147,000/month (AY2026 rate); fees exempt; airfare; CEFR B2 (IELTS 5.5+)."
    },
    "id": "kobe-mext",
    "name": "Kobe University – MEXT Special Selection: Education Program for Next-Generation Agriculture Leaders (Master's)",
@@ -5691,23 +5803,23 @@
     "JP"
    ],
    "hosts": "Kobe University, Graduate School of Agricultural Science",
-   "deadline": "2027-05-07",
+   "deadline": "2027-01-15",
    "funding": {
     "level": "Full",
-    "tuition": "Tuition, entrance exam and admission fees covered",
+    "tuition": "Entrance, matriculation and tuition fees exempt",
     "stip": {
-     "amt": 144000,
+     "amt": 147000,
      "cur": "JPY",
      "per": "month"
     },
     "travel": "Return economy airfare",
     "housing": "From stipend",
     "insurance": "Japanese National Health Insurance (student pays small premium)",
-    "total": "≈ ¥144,000/month (master's rate, 2024–26) + tuition + airfare"
+    "total": "¥147,000/month (AY2026 rate, may change) + all fees + economy airfare"
    },
    "english": {
-    "text": "English programme (check guide).",
-    "ielts": null,
+    "text": "CEFR B2 in all four skills, e.g. IELTS Academic 5.5+, TOEFL iBT 72+, Cambridge 160+ (test taken within 2 years).",
+    "ielts": 5.5,
     "moi": null
    },
    "fee": {
@@ -5716,7 +5828,7 @@
    },
    "bd": {
     "eligible": true,
-    "note": "Check country conditions in the guide."
+    "note": "Open to citizens of Southeast or Southwest Asia (priority to Southeast Asia); born on or after 2 Apr 1992; living outside Japan."
    },
    "second": {
     "ok": null,
@@ -5734,192 +5846,7 @@
      "Professor pre-contact needed."
     ],
     "plan": [
-     "Contact a food-chemistry lab in Feb–Mar."
-    ],
-    "sop": "—"
-   }
-  },
-  {
-   "level": "University",
-   "type": "Government",
-   "duration": "2 years",
-   "intake": "Oct 2027",
-   "dateStatus": "expected",
-   "deadlineTime": "",
-   "fields": [
-    "Agriculture",
-    "Food",
-    "Biotech"
-   ],
-   "cautions": [],
-   "docs": [
-    "MEXT application form + placement preference form",
-    "Field of study & research plan (agreed with a Japanese professor)",
-    "BSc and MSc transcripts + degree certificates",
-    "Recommendation letter (dean or supervisor)",
-    "Abstract of MSc thesis",
-    "Certificate of health",
-    "Photos",
-    "Letter of acceptance from professor (if required)",
-    "IELTS TRF (optional)"
-   ],
-   "src": [
-    {
-     "t": "Tsukuba MEXT page",
-     "u": "https://www.tsukuba.ac.jp/en/students/finance/scholarships/mext"
-    }
-   ],
-   "verify": {
-    "level": "Official",
-    "checked": "2026-12-14",
-    "note": "Official page: General Program application period 'around January–February'; exact 2027 date per graduate programme."
-   },
-   "id": "tsukuba-mext",
-   "name": "University of Tsukuba – MEXT University Recommendation (General Program), Fall 2027",
-   "short": "Japan · Tsukuba (MEXT)",
-   "region": "Japan",
-   "country": "Japan",
-   "flags": [
-    "JP"
-   ],
-   "hosts": "University of Tsukuba (Life & Environmental Sciences, Agro-Bioresources)",
-   "deadline": "2027-02-15",
-   "funding": {
-    "level": "Full",
-    "tuition": "Tuition, entrance exam and admission fees covered",
-    "stip": {
-     "amt": 144000,
-     "cur": "JPY",
-     "per": "month"
-    },
-    "travel": "Return economy airfare",
-    "housing": "From stipend",
-    "insurance": "Japanese National Health Insurance (student pays small premium)",
-    "total": "≈ ¥144,000/month (master's rate, 2024–26) + tuition + airfare"
-   },
-   "english": {
-    "text": "Programme-specific.",
-    "ielts": null,
-    "moi": null
-   },
-   "fee": {
-    "free": true,
-    "text": "MEXT scholarship application is free"
-   },
-   "bd": {
-    "eligible": true,
-    "note": "Open to non-Japanese applicants abroad."
-   },
-   "second": {
-    "ok": null,
-    "note": "Not stated."
-   },
-   "apply": "https://www.tsukuba.ac.jp/en/students/finance/scholarships/mext",
-   "official": "https://www.tsukuba.ac.jp/en/students/finance/scholarships/mext",
-   "fit": {
-    "score": 78,
-    "comp": "High",
-    "why": [
-     "Strong agro-bioresource and food science groups."
-    ],
-    "gaps": [
-     "Pick the right degree programme and supervisor first."
-    ],
-    "plan": [
-     "Check your target programme's internal deadline in early January."
-    ],
-    "sop": "—"
-   }
-  },
-  {
-   "level": "University",
-   "type": "Government",
-   "duration": "2 years",
-   "intake": "Oct 2027",
-   "dateStatus": "expected",
-   "deadlineTime": "",
-   "fields": [
-    "Biotech",
-    "Environment"
-   ],
-   "cautions": [
-    "Only works if you already applied to GSFS admission (Schedule B)."
-   ],
-   "docs": [
-    "MEXT application form + placement preference form",
-    "Field of study & research plan (agreed with a Japanese professor)",
-    "BSc and MSc transcripts + degree certificates",
-    "Recommendation letter (dean or supervisor)",
-    "Abstract of MSc thesis",
-    "Certificate of health",
-    "Photos",
-    "Letter of acceptance from professor (if required)",
-    "IELTS TRF (optional)"
-   ],
-   "src": [
-    {
-     "t": "GSFS MEXT (official)",
-     "u": "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/mext_scholarship_univ/"
-    }
-   ],
-   "verify": {
-    "level": "Official",
-    "checked": "2026-12-14",
-    "note": "Official: info sent to eligible Schedule-B applicants late Dec 2026/early Jan 2027; documents expected by 22 Jan 2027. Only for GSFS admission applicants."
-   },
-   "id": "utokyo-gsfs-mext",
-   "name": "University of Tokyo GSFS – MEXT University Recommendation (General), Fall 2027",
-   "short": "Japan · UTokyo GSFS (MEXT)",
-   "region": "Japan",
-   "country": "Japan",
-   "flags": [
-    "JP"
-   ],
-   "hosts": "Graduate School of Frontier Sciences, University of Tokyo",
-   "deadline": "2027-01-22",
-   "funding": {
-    "level": "Full",
-    "tuition": "Tuition, entrance exam and admission fees covered",
-    "stip": {
-     "amt": 144000,
-     "cur": "JPY",
-     "per": "month"
-    },
-    "travel": "Return economy airfare",
-    "housing": "From stipend",
-    "insurance": "Japanese National Health Insurance (student pays small premium)",
-    "total": "≈ ¥144,000/month (master's rate, 2024–26) + tuition + airfare"
-   },
-   "english": {
-    "text": "Per GSFS admission (Schedule B).",
-    "ielts": null,
-    "moi": null
-   },
-   "fee": {
-    "free": true,
-    "text": "Scholarship application free; GSFS admission fee may apply"
-   },
-   "bd": {
-    "eligible": true,
-    "note": "Open."
-   },
-   "second": {
-    "ok": null,
-    "note": "Not stated."
-   },
-   "apply": "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/mext_scholarship_univ/",
-   "official": "https://www.k.u-tokyo.ac.jp/en/exam/master/foreign_research_students/mext_scholarship_univ/",
-   "fit": {
-    "score": 62,
-    "comp": "Very high",
-    "why": [
-     "Integrated Biosciences / Environmental Studies departments."
-    ],
-    "gaps": [
-     "Food focus weaker; must already be a GSFS applicant."
-    ],
-    "plan": [
-     "Low priority unless already applying to GSFS."
+     "Email Kobe food-chemistry / agro-bioresource professors this week – the supervisor submits your file between 5 and 15 January."
     ],
     "sop": "—"
    }
@@ -5937,7 +5864,7 @@
     "Agriculture"
    ],
    "cautions": [
-    "English bar 7.0/6.5 is above your 6.5 rule.",
+    "IELTS 7.0 overall with 6.5 in every section – your 7.0 overall just meets it; check each band (warning).",
     "BSc CGPA 3.049 is just above the 3.0 minimum."
    ],
    "docs": [
@@ -5953,12 +5880,16 @@
     {
      "t": "KAUST fees & funding",
      "u": "https://admissions.kaust.edu.sa/fees-funding"
+    },
+    {
+     "t": "KAUST admission timelines (official)",
+     "u": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines"
     }
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-09",
-    "note": "Fall 2027 (MS) round closes 3 Jan 2027. Minimum GPA 3.0; most admitted applicants are above 3.3."
+    "checked": "2026-12-20",
+    "note": "Fall 2027 (MS) round closes 3 Jan 2027. Minimum GPA 3.0; most admitted applicants are above 3.3. Re-checked 20 Dec 2026 on the official admission timeline: Fall 2027 Round 2 (MS, MS/PhD, PhD) closes 3 Jan 2027; decisions by 17 Mar 2027 (dates marked tentative)."
    },
    "id": "kaust",
    "name": "KAUST MS Fellowship (Fall 2027)",
@@ -6324,8 +6255,8 @@
    ],
    "verify": {
     "level": "Official rules (2026 cycle)",
-    "checked": "2026-12-09",
-    "note": "2027/28 closed. Next cycle usually opens early August with an early-November deadline (2028/29 dates not announced). Needs 2,800 hours of work experience – volunteering counts."
+    "checked": "2026-12-20",
+    "note": "2027/28 closed. Next cycle usually opens early August with an early-November deadline (2028/29 dates not announced). Needs 2,800 hours of work experience – volunteering counts. Re-checked 20 Dec 2026: official page says 2027–2028 applications are closed; no 2028–29 dates yet."
    },
    "id": "chevening",
    "name": "Chevening Scholarship – Bangladesh (2028/29 cycle)",
@@ -7433,7 +7364,7 @@
     "Chemistry"
    ],
    "cautions": [
-    "Application fee → fails your fee-free rule.",
+    "Small application fee (USD 75) – listed with a warning.",
     "Funding = an assistantship from a professor: email faculty before applying."
    ],
    "docs": [
@@ -7914,8 +7845,9 @@
     "Chemistry"
    ],
    "cautions": [
-    "Application fee → fails your fee-free rule.",
-    "Funding = an assistantship from a professor: email faculty before applying."
+    "Small application fee (USD 75) – listed with a warning.",
+    "Funding = an assistantship from a professor: email faculty before applying.",
+    "The Graduate School asks assistantship seekers to submit everything by 15 January for full funding consideration."
    ],
    "docs": [
     "Online application + fee",
@@ -7930,12 +7862,16 @@
     {
      "t": "Official department page",
      "u": "https://fst.vt.edu/degrees-and-programs/graduate/admission.html"
+    },
+    {
+     "t": "Virginia Tech Graduate School deadlines (official)",
+     "u": "https://graduateschool.vt.edu/admissions/how-to-apply/application-deadlines.html"
     }
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-14",
-    "note": "Official department admission page (1 Feb deadline; USD 75 fee, no need-based waivers)."
+    "checked": "2026-12-20",
+    "note": "Re-checked 20 Dec 2026: department page – 1 Feb deadline (domestic and international), USD 75 fee, IELTS 6.5, stipend ≈ USD 2,400/month for 9 months with tuition paid; Graduate School – assistantship seekers by 15 January."
    },
    "id": "vt-fst",
    "name": "Virginia Tech – MS Life Sciences (Food Science & Technology) with graduate assistantship",
@@ -7949,20 +7885,20 @@
    "deadline": "2027-02-01",
    "funding": {
     "level": "Full",
-    "tuition": "Tuition waiver with the assistantship",
+    "tuition": "Assistantship pays tuition and some academic fees",
     "stip": {
-     "amt": null,
+     "amt": 2400,
      "cur": "USD",
      "per": "month",
-     "note": "Assistantship stipend (set by university)"
+     "note": "≈ USD 2,400/month for 9 months (department page; year not stated)"
     },
     "travel": "Not covered",
     "housing": "From stipend",
-    "insurance": "Health insurance or discount (varies)",
-    "total": "Financial support includes tuition, a stipend and a contribution to the university health plan"
+    "insurance": "88% of the university health-insurance cost waived",
+    "total": "≈ USD 2,400/month for 9 months + tuition and some fees + 88% health-insurance waiver (department page)"
    },
    "english": {
-    "text": "Virginia Tech Graduate School (IELTS 6.5 typical – check)",
+    "text": "IELTS 6.5 (TOEFL iBT 90, 20+ per section; speaking 25+ for an assistantship). Duolingo not accepted.",
     "ielts": 6.5,
     "moi": null
    },
@@ -8108,7 +8044,9 @@
    ],
    "cautions": [
     "You need a supervisor who agrees to fund you – email labs now.",
-    "Small application fee (≈ USD 91) – listed with a warning."
+    "Small application fee (≈ USD 91) – listed with a warning.",
+    "Deadline corrected to 7 January: the Biochemistry department page sets 7 Jan for non-Canadians, although the general Graduate Studies page still says 15 Jan.",
+    "If no supervisor has accepted you by 15 March, the application is cancelled; the department does not take self-funded students."
    ],
    "docs": [
     "Online application + fee",
@@ -8127,12 +8065,16 @@
     {
      "t": "McGill MSc Biochemistry admissions (official)",
      "u": "https://www.mcgill.ca/gradapplicants/programs/biochemistry"
+    },
+    {
+     "t": "McGill Biochemistry application dates (official)",
+     "u": "https://www.mcgill.ca/biochemistry/graduate-studies/prospective-students-0/application-dates-and-deadlines"
     }
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-14",
-    "note": "Official McGill pages: international Fall deadline 15 January; 2026–27 minimum stipend policy covers tuition and fees on top of the allowance; IELTS 6.5."
+    "checked": "2026-12-20",
+    "note": "Re-checked 20 Dec 2026: Biochemistry department dates page (updated Jul 2026) – non-Canadian Fall deadline 7 January, supervisor by 15 March; Graduate Studies page says 15 January (earlier date used). Stipend policy: 2026–27 MSc minimum CAD 23,321 + tuition + student fees + insurance."
    },
    "id": "mcgill-biochem",
    "name": "McGill University – MSc Biochemistry (thesis) with guaranteed funding package",
@@ -8143,7 +8085,7 @@
     "CA"
    ],
    "hosts": "McGill University (Faculty of Medicine & Health Sciences), Montréal",
-   "deadline": "2027-01-15",
+   "deadline": "2027-01-07",
    "funding": {
     "level": "Full",
     "tuition": "Tuition, student fees and insurance are paid on top of the living allowance",
@@ -8230,8 +8172,8 @@
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-14",
-    "note": "Official Memorial pages: 1 February international deadline for Fall; MSc funding CAD 20,000; international tuition + fees CAD 6,444; application fee CAD 120."
+    "checked": "2026-12-20",
+    "note": "Official Memorial pages: 1 February international deadline for Fall; MSc funding CAD 20,000; international tuition + fees CAD 6,444; application fee CAD 120. Re-checked 20 Dec 2026: programme page (updated 27 Oct 2026) – 1 Feb international deadline for Fall; MSc funding CAD 20,000."
    },
    "id": "mun-chem",
    "name": "Memorial University of Newfoundland – MSc Chemistry (thesis), funded package",
@@ -8420,12 +8362,16 @@
     {
      "t": "Teagasc Walsh Scholars Programme (official)",
      "u": "https://teagasc.ie/about/research-innovation/the-walsh-scholars-programme/"
+    },
+    {
+     "t": "2027 Walsh Scholarships call (official)",
+     "u": "https://www.teagasc.ie/about/research--innovation/postgraduate-scholarships/call-for-applications/"
     }
    ],
    "verify": {
     "level": "Official rules (2026 cycle)",
-    "checked": "2026-12-14",
-    "note": "Teagasc: stipend €25,000 + fees up to €6,000; most 2026 projects closed 18 March 2026. MSc posts are fewer than PhD posts – watch the 2027 list from January."
+    "checked": "2026-12-20",
+    "note": "Official 2027 call: supervisor proposals closed 10 Sep 2026, outcomes finalised Dec 2026, earliest start May 2027 – student MSc/PhD posts are advertised after that (none listed yet on 20 Dec 2026). Stipend €25,000 + fees up to €6,000 (2026 rules); most 2026 posts closed 18 Mar 2026."
    },
    "id": "teagasc-walsh",
    "name": "Teagasc Walsh Scholarships – funded Research Master's (MSc) in agri-food, Ireland",
@@ -8776,7 +8722,8 @@
     "Food"
    ],
    "cautions": [
-    "Deadline is from secondary sources – confirm in the portal."
+    "Deadline is from secondary sources – confirm in the portal.",
+    "The listing could not confirm a guaranteed monthly allowance for Qassim's package – confirm the stipend in the portal before applying."
    ],
    "docs": [
     "Study in Saudi online application",
@@ -8789,12 +8736,20 @@
     {
      "t": "Study in Saudi portal (official)",
      "u": "https://studyinsaudi.moe.gov.sa/"
+    },
+    {
+     "t": "Scholarship Union – Qassim 2027 (11 Feb 2027)",
+     "u": "https://scholarshipunion.com/qassim-university-scholarship-2027/"
+    },
+    {
+     "t": "Qassim University graduate admission procedures (official)",
+     "u": "https://www.qu.edu.sa/en/graduate-admission/procedures/"
     }
    ],
    "verify": {
     "level": "Secondary",
-    "checked": "2026-12-14",
-    "note": "Reported 2027 deadline 11 February; age limit 30 for master's under Ministry rules. Confirm on Study in Saudi."
+    "checked": "2026-12-20",
+    "note": "Re-checked 20 Dec 2026: Scholarship Union (updated 7 Nov 2026) gives 11 Feb 2027 and age limits 30 (master's) / 35 (PhD); Qassim's official page sends applicants outside Saudi Arabia to Study in Saudi and gives only Hijri dates."
    },
    "id": "qassim",
    "name": "Qassim University – International Master's Scholarship (College of Agriculture & Food)",
@@ -8981,12 +8936,16 @@
     {
      "t": "UW–Madison Graduate School – apply (fee)",
      "u": "https://grad.wisc.edu/apply/"
+    },
+    {
+     "t": "UW–Madison Guide: MS Food Science (official)",
+     "u": "https://guide.wisc.edu/graduate/food-science/food-science-ms"
     }
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-15",
-    "note": "Official department page: fall deadline 15 January (all materials received); a faculty member must accept you and decides on the RA; RAs include a stipend, tuition remission and health insurance. Graduate School: USD 75 fee + USD 6 international processing fee; IELTS 7.0."
+    "checked": "2026-12-20",
+    "note": "Official department page: fall deadline 15 January (all materials received); a faculty member must accept you and decides on the RA; RAs include a stipend, tuition remission and health insurance. Graduate School: USD 75 fee + USD 6 international processing fee; IELTS 7.0. Re-checked 20 Dec 2026: department page and Guide both give 15 January for fall (complete by then to be considered for funding)."
    },
    "id": "uw-fs",
    "name": "University of Wisconsin–Madison – MS Food Science with research assistantship",
@@ -9065,7 +9024,8 @@
    "cautions": [
     "Small application fee (USD 70) – listed with a warning.",
     "Date shown is the department's strongly recommended 1 February; the formal autumn deadline is 15 April 2027.",
-    "Funding is competitive (about 80% of students funded) – apply early."
+    "Funding is competitive (about 80% of students funded) – apply early.",
+    "University fellowship nominations closed 1 December; funding now comes through graduate associateships."
    ],
    "docs": [
     "Online application + fee",
@@ -9092,8 +9052,8 @@
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-15",
-    "note": "Official FST page: autumn deadline 15 April, 'strongly recommend' applying by 1 February; ~80% of students funded by associateships or fellowships and tuition is paid for all on these appointments; no GRE; an advisor is needed to be admitted. Graduate Admissions: USD 70 international fee, IELTS 6.5."
+    "checked": "2026-12-20",
+    "note": "Official FST page: autumn deadline 15 April, 'strongly recommend' applying by 1 February; ~80% of students funded by associateships or fellowships and tuition is paid for all on these appointments; no GRE; an advisor is needed to be admitted. Graduate Admissions: USD 70 international fee, IELTS 6.5. Re-checked 20 Dec 2026: autumn deadline 15 April, strongly recommend applying by 1 February; fellowship deadline 1 December has passed."
    },
    "id": "osu-fst",
    "name": "The Ohio State University – MS Food Science & Technology with graduate associateship",
@@ -9200,8 +9160,8 @@
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-15",
-    "note": "Official FST FAQ: apply by 15 January for funding (international fall deadline 1 April); GRA pays USD 1,200–2,000/month, tuition waived at 0.30 FTE or more with 90% of fees remitted; students admitted only with a professor's prior commitment. Catalog: USD 85 fee."
+    "checked": "2026-12-20",
+    "note": "Official FST FAQ: apply by 15 January for funding (international fall deadline 1 April); GRA pays USD 1,200–2,000/month, tuition waived at 0.30 FTE or more with 90% of fees remitted; students admitted only with a professor's prior commitment. Catalog: USD 85 fee. Re-checked 20 Dec 2026: FAQ (updated Jul 2025) – apply by 15 January for fellowships/funding; international fall deadline 1 April; IELTS 6.5."
    },
    "id": "orst-fst",
    "name": "Oregon State University – MS Food Science & Technology with graduate research assistantship",
@@ -9307,8 +9267,8 @@
    ],
    "verify": {
     "level": "Official",
-    "checked": "2026-12-15",
-    "note": "Official department page: deadline 20 January (letters by 1 February), no priority deadlines; MS students are considered for assistantships and 'virtually all' accepted graduate students receive one; 100% instructional fee + non-resident surcharge waived; stipend USD 28,174 (2024–25). Graduate admissions: USD 50 fee, IELTS 6.5."
+    "checked": "2026-12-20",
+    "note": "Official department page: deadline 20 January (letters by 1 February), no priority deadlines; MS students are considered for assistantships and 'virtually all' accepted graduate students receive one; 100% instructional fee + non-resident surcharge waived; stipend USD 28,174 (2024–25). Graduate admissions: USD 50 fee, IELTS 6.5. Re-checked 20 Dec 2026: fall deadline 20 January, letters by 1 February, no priority deadlines."
    },
    "id": "miami-chem",
    "name": "Miami University (Ohio) – MS Chemistry (thesis) with graduate assistantship",
