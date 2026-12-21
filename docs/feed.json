@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:24:43Z",
+ "generated": "2026-12-21T08:18:03Z",
  "records": [
   {
    "level": "Central",
@@ -9482,9 +9482,19 @@
  ],
  "changed_pages": [
   {
+   "name": "ChEMoinformatics+",
+   "url": "https://masterchemoinfo.u-strasbg.fr/en/news",
+   "hint": "until March 15, 2027 ! https://masterchemoinfo"
+  },
+  {
    "name": "Danube AgriFood (DAFM)",
    "url": "https://agrifoodmaster.eu/index.html",
-   "hint": ""
+   "hint": "deadline will be 28 February, 2027"
+  },
+  {
+   "name": "GKS Embassy Track",
+   "url": "https://www.studyinkorea.go.kr/",
+   "hint": "close Why Korea More / Less The Appeal of Korea High-Quality Education Various Scholarship Oppo"
   },
   {
    "name": "UST-KFRI · AI Food Biotech",
@@ -9495,27 +9505,27 @@
  "link_status": {
   "fipdes": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "bioceb": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "chemoinfo": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "dafm": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "ectplus": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "issf": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "sustagri": {
    "bad": false,
@@ -9523,159 +9533,159 @@
   },
   "tccm": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "biopham": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "serp": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "sucat": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "cne": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "imsoglo": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "acesstar": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "jmpmb": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "each": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "sh-ud-fsqe": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "sh-mate-fsqe": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "sh-szte-fste": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "sh-mate-agbio-g": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "sh-mate-agbio-b": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "sh-ud-chem": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "sh-elte-chem": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "sh-pte-chem": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "sh-pannon-chem": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "sh-szte-chem": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-embassy": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-ut-snu": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-ut-ku": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-ut-yonsei": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-ut-khu": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-ut-konkuk": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-ut-cau": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-ut-sejong": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-ut-knu": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-ut-jnu": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-ut-cnu": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-ut-kangwon": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-ut-jbnu": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-ut-gnu": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-ut-pnu": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-ut-cbnu": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-ut-skku": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-ut-dongguk": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gks-ut-hanyang": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "kaist": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "postech": {
    "bad": false,
@@ -9683,43 +9693,43 @@
   },
   "unist": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "gist": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "dgist": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "snu-gsfs": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "ust-kfri": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "ust-krict": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "kr-prof": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "mext-bd": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "aap-shikoku": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "kobe-mext": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "tsukuba-mext": {
    "bad": false,
@@ -9731,131 +9741,155 @@
   },
   "kaust": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "kfupm": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "ksu": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "studyinsaudi": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "chevening": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "csc-masters": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "csc-shared": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "si-sisgp": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "turkiye": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "fulbright": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "purdue-fs": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "udel-fs": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "wsu-fs": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "uark-fs": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "msu-fshn": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "unl-fdst": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "uga-fst": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "ncsu-fs": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "psu-fs": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "tamu-fst": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "uf-fshn": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "vt-fst": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "uiuc-fshn": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "mcgill-biochem": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "mun-chem": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "mun-foodsci": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "teagasc-walsh": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "ust-kbsi": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "ust-kist": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "kau": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "qassim": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "kfu": {
    "bad": false,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
+  },
+  "sh-mate-fste": {
+   "bad": false,
+   "checked": "2026-12-21"
+  },
+  "uw-fs": {
+   "bad": false,
+   "checked": "2026-12-21"
+  },
+  "osu-fst": {
+   "bad": false,
+   "checked": "2026-12-21"
+  },
+  "orst-fst": {
+   "bad": false,
+   "checked": "2026-12-21"
+  },
+  "miami-chem": {
+   "bad": false,
+   "checked": "2026-12-21"
+  },
+  "utoledo-chem": {
+   "bad": false,
+   "checked": "2026-12-21"
   }
  }
 }
