@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T08:18:03Z",
+ "generated": "2026-12-22T08:10:50Z",
  "records": [
   {
    "level": "Central",
@@ -9440,6 +9440,14 @@
  ],
  "candidates": [
   {
+   "id": "a46d8c2ef164",
+   "title": "Study in Canada: Fully Funded Master’s in Canada 2026 - Data-Driven Food Systems & Postharvest Quality - Global South Opportunities",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JLWRsVE9ZXzBnQUtqemU4QU9IRFZwZ3pmcmRIYi0xQm9CQ01QTEFIenhRRi1fSUtaU3RYQ1pmX3p1dE9lUzA0UDBVSzY1UU5ISWN5elFKNlpXNDF6ZXRuUkdRQjJtc2RXWVhV?oc=5",
+   "source": "news.google.com",
+   "found": "2026-12-22",
+   "snippet": "Study in Canada: Fully Funded Master’s in Canada 2026 - Data-Driven Food Systems & Postharvest Quality Global South Opportunities"
+  },
+  {
    "id": "925b9fef27e0",
    "title": "Apply for the VLIRUOS Master of Science in Nutrition and Food Systems 2027–2029: Full Scholarship Opportunity in Belgium for International Students - Global South Opportunities",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NaE5VdlVFMmhiSm9sYjVZRkZLdDFwZm93d19JR1YwZzZtc3hTUS1VQkF4eVNnSG9QZkpBV2ZQWmtUb1ZicnpqdkFjVm9LWi0tUWdpUTh4d05wTjRmY2ZLbFNJdXhBVW02ZVZSTDVITUhXZFJXbHc?oc=5",
@@ -9482,14 +9490,14 @@
  ],
  "changed_pages": [
   {
-   "name": "ChEMoinformatics+",
-   "url": "https://masterchemoinfo.u-strasbg.fr/en/news",
-   "hint": "until March 15, 2027 ! https://masterchemoinfo"
+   "name": "Bioceb",
+   "url": "https://agroparistech.fr/en/news/erasmus-mundus-masters-programs-applications-are-now-open",
+   "hint": ""
   },
   {
-   "name": "Danube AgriFood (DAFM)",
-   "url": "https://agrifoodmaster.eu/index.html",
-   "hint": "deadline will be 28 February, 2027"
+   "name": "SH · Szeged Food Science & Tech",
+   "url": "https://apply.stipendiumhungaricum.hu/courses/course/1734",
+   "hint": "deadlines and requirements that apply specifically to you"
   },
   {
    "name": "GKS Embassy Track",
@@ -9500,6 +9508,11 @@
    "name": "UST-KFRI · AI Food Biotech",
    "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/AB/view.do?majorNo=36",
    "hint": ""
+  },
+  {
+   "name": "Japan · AAP Agri DX (MEXT)",
+   "url": "https://www.agr.ehime-u.ac.jp/en/graduate/special",
+   "hint": "closest to yours from the faculty list in the application guidelines"
   }
  ],
  "link_status": {
