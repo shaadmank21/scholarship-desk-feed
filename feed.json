@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T08:10:50Z",
+ "generated": "2026-12-23T08:01:33Z",
  "records": [
   {
    "level": "Central",
@@ -9490,9 +9490,9 @@
  ],
  "changed_pages": [
   {
-   "name": "Bioceb",
-   "url": "https://agroparistech.fr/en/news/erasmus-mundus-masters-programs-applications-are-now-open",
-   "hint": ""
+   "name": "ChEMoinformatics+",
+   "url": "https://masterchemoinfo.u-strasbg.fr/en/news",
+   "hint": "until March 15, 2027 ! https://masterchemoinfo"
   },
   {
    "name": "SH · Szeged Food Science & Tech",
@@ -9508,11 +9508,6 @@
    "name": "UST-KFRI · AI Food Biotech",
    "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/AB/view.do?majorNo=36",
    "hint": ""
-  },
-  {
-   "name": "Japan · AAP Agri DX (MEXT)",
-   "url": "https://www.agr.ehime-u.ac.jp/en/graduate/special",
-   "hint": "closest to yours from the faculty list in the application guidelines"
   }
  ],
  "link_status": {
