@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T08:01:10Z",
+ "generated": "2026-12-25T08:20:19Z",
  "records": [
   {
    "level": "Central",
@@ -9498,14 +9498,19 @@
  ],
  "changed_pages": [
   {
-   "name": "ChEMoinformatics+",
-   "url": "https://masterchemoinfo.u-strasbg.fr/en/news",
-   "hint": "until March 15, 2027 ! https://masterchemoinfo"
+   "name": "GKS Embassy Track",
+   "url": "https://www.studyinkorea.go.kr/",
+   "hint": "close Why Korea More / Less The Appeal of Korea High-Quality Education Various Scholarship Oppo"
   },
   {
    "name": "UST-KFRI · AI Food Biotech",
    "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/AB/view.do?majorNo=36",
    "hint": ""
+  },
+  {
+   "name": "Japan · AAP Agri DX (MEXT)",
+   "url": "https://www.agr.ehime-u.ac.jp/en/graduate/special",
+   "hint": "closest to yours from the faculty list in the application guidelines"
   }
  ],
  "link_status": {
