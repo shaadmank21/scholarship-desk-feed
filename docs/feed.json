@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T19:07:00Z",
+ "generated": "2026-12-27T23:45:16Z",
  "records": [
   {
    "level": "Central",
@@ -903,7 +903,11 @@
     "sop": "Computational modelling of food bioactives."
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://www.emtccm.org",
+   "robot": true
   },
   {
    "level": "Central",
@@ -1007,7 +1011,11 @@
     "sop": "Materials for stabilising food/pharma bioactives."
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "The Erasmus Mundus Joint Master Degree BIOPHAM is a two-year master programme entirely taught in English. It aims at meeting an international demand for qualified graduates with theoretical and applied high-level…",
+   "courses": [],
+   "curriculum": "https://www.master-biopham.eu/",
+   "robot": true
   },
   {
    "level": "Central",
@@ -1103,7 +1111,11 @@
     "sop": "Spectroscopic and photochemical methods for food and environmental analysis."
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "Students discovered how data science is transforming chemistry and materials science !",
+   "courses": [],
+   "curriculum": "https://master-serp.com/",
+   "robot": true
   },
   {
    "level": "Central",
@@ -1200,7 +1212,11 @@
     "sop": "Enzymatic routes to upgrade agricultural residues."
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "Join the Erasmus Mundus SuCat Master in Sustainable Catalysis and gain expertise in chemistry and catalysis across Europe.",
+   "courses": [],
+   "curriculum": "https://www.master-sucat.eu/",
+   "robot": true
   },
   {
    "level": "Central",
@@ -1305,7 +1321,11 @@
     "sop": "Nanomaterials for food sensing."
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "Choose a 2-year Master’s programme at three partner universities in France, Poland and Italy and begin intensive training in Nano Chemical Engineering.",
+   "courses": [],
+   "curriculum": "https://master-cne.eu/",
+   "robot": true
   },
   {
    "level": "Central",
@@ -1403,7 +1423,11 @@
     "sop": "Soil–crop–food quality links."
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "The programme participation cost must be paid yearly prior to enrolment and includes tuition fees, insurance and participation in all teaching activities of the programme, including lab courses, excursions, and the…",
+   "courses": [],
+   "curriculum": "https://imsoglo.eu/scholarships-fees/",
+   "robot": true
   },
   {
    "level": "Central",
@@ -1508,7 +1532,11 @@
     "sop": "Sustainable aquafeeds from agro-waste."
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "ACES is a two-year programme, with students studying in three centres of European excellence in aquaculture research; Scotland, Crete and France. Gain practical and theoretical skills needed for a successful career…",
+   "courses": [],
+   "curriculum": "http://www.emm-aces.org/",
+   "robot": true
   },
   {
    "level": "Central",
@@ -1601,7 +1629,11 @@
     "sop": "Marine biomass as a source of functional food ingredients."
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "This Marine Biotechnology Masters gives the student multiple travel options within the alliance.",
+   "courses": [],
+   "curriculum": "https://www.eu-conexus.eu/en/marine-biotechnology/",
+   "robot": true
   },
   {
    "level": "Central",
@@ -2276,7 +2308,11 @@
    "degree": "MS",
    "opens": "Open now",
    "result": "By mid-July 2027",
-   "prof": false
+   "prof": false,
+   "about": "Hungarian University of Agriculture and Life Sciences (MATE), MSc, Agricultural Biotechnology (Gödöllő), Gödöllő, Master of Science, 4 semesters, English",
+   "courses": [],
+   "curriculum": "https://apply.stipendiumhungaricum.hu/courses/course/885",
+   "robot": true
   },
   {
    "level": "Central",
@@ -2380,7 +2416,11 @@
    "degree": "MS",
    "opens": "Open now",
    "result": "By mid-July 2027",
-   "prof": false
+   "prof": false,
+   "about": "Hungarian University of Agriculture and Life Sciences (MATE), MSc, Agricultural Biotechnology (Budapest), Budapest, Master of Science, 4 semesters, English",
+   "courses": [],
+   "curriculum": "https://apply.stipendiumhungaricum.hu/courses/course/900",
+   "robot": true
   },
   {
    "level": "Central",
@@ -2807,7 +2847,11 @@
    "degree": "MS",
    "opens": "Open now",
    "result": "By mid-July 2027",
-   "prof": false
+   "prof": false,
+   "about": "University of Pannonia, MSc, Chemistry, Veszprém, Master of Science, 4 semesters, English",
+   "courses": [],
+   "curriculum": "https://apply.stipendiumhungaricum.hu/courses/course/1209",
+   "robot": true
   },
   {
    "level": "Central",
@@ -5443,7 +5487,11 @@
     "sop": "Name the professor/lab and your matching project."
    },
    "degree": "Both",
-   "prof": false
+   "prof": false,
+   "about": "Financial aid recipients have duties to work as educational/research/administrative assistants under the supervision of Department Chair, advisor or etc. according to the department’s assistantship scheme.",
+   "courses": [],
+   "curriculum": "https://www.dgist.ac.kr/eng/sub05_03_02_01.do",
+   "robot": true
   },
   {
    "level": "University",
@@ -6357,7 +6405,11 @@
     "sop": "—"
    },
    "degree": "Both",
-   "prof": false
+   "prof": false,
+   "about": "Both male and female students may apply to study, research and build their careers in a vibrant international research environment.",
+   "courses": [],
+   "curriculum": "https://che.kfupm.edu.sa/academic-programs/grad-scholarships",
+   "robot": true
   },
   {
    "level": "University",
@@ -6454,7 +6506,11 @@
     "sop": "—"
    },
    "degree": "Both",
-   "prof": false
+   "prof": false,
+   "about": "* Academically Distinguished Students accepted in Engineering and Computer Science Programs must maintain a minimum cumulative GPA of (4.0 out of 5) in the first year’s courses as per the program’s plan.",
+   "courses": [],
+   "curriculum": "https://dar.ksu.edu.sa/en/overseas",
+   "robot": true
   },
   {
    "level": "Central",
@@ -9224,7 +9280,11 @@
    },
    "apply": "https://studyinsaudi.moe.gov.sa/",
    "degree": "Both",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://kau.edu.sa/en/page/international-student-scholarships",
+   "robot": true
   },
   {
    "level": "University",
@@ -14890,7 +14950,7 @@
   {
    "name": "Stockholm University",
    "ok": true,
-   "items": 37
+   "items": 33
   },
   {
    "name": "Nature Careers",
@@ -14950,7 +15010,7 @@
   {
    "name": "Wageningen University",
    "ok": true,
-   "items": 50
+   "items": 52
   },
   {
    "name": "AcademicTransfer (Netherlands)",
@@ -14985,7 +15045,7 @@
   {
    "name": "Umeå University",
    "ok": true,
-   "items": 76
+   "items": 75
   },
   {
    "name": "Örebro University",
@@ -15188,21 +15248,6 @@
    "name": "ChEMoinformatics+",
    "url": "https://masterchemoinfo.u-strasbg.fr/en/news",
    "hint": "until March 15, 2027 ! https://masterchemoinfo"
-  },
-  {
-   "name": "GKS Embassy Track",
-   "url": "https://www.studyinkorea.go.kr/",
-   "hint": "close Why Korea More / Less The Appeal of Korea High-Quality Education Various Scholarship Oppo"
-  },
-  {
-   "name": "KAIST (MS or PhD)",
-   "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
-   "hint": "closed from 12 PM ~ 1PM) | Korean Standard Time (UTC+09:00) Address : #110, E 16-1 (YANG Boon S"
-  },
-  {
-   "name": "UST-KFRI · AI Food Biotech",
-   "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/AB/view.do?majorNo=36",
-   "hint": ""
   },
   {
    "name": "PhD · Teagasc Walsh Scholars",

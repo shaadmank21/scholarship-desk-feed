@@ -33,6 +33,39 @@
   "cc": "CA"
  },
  {
+  "id": "A5038795533",
+  "topics": [
+   "By-product valorisation",
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Valorization of red beet peel through green extraction and carrier-driven microencapsulation for improved betalain stability",
+    "u": "https://doi.org/10.1016/j.foodchem.2025.147230",
+    "y": 2025
+   },
+   {
+    "t": "Comparative Evaluation of Ultrasonic, High Pressure, and Pulsed Electric Field Processing on the Extraction and Storage Stability of Betalains From Red Beet By‐Products",
+    "u": "https://doi.org/10.1111/1750-3841.70572",
+    "y": 2025
+   },
+   {
+    "t": "Industrial processing of chickpeas (Cicer arietinum) for protein production",
+    "u": "https://doi.org/10.1002/csc2.21361",
+    "y": 2024
+   },
+   {
+    "t": "Pulsed ultrasound assisted extraction of alternative plant protein from sugar maple leaves: Characterization of physical, structural, thermal, electrical, and techno-functional properties",
+    "u": "https://doi.org/10.1016/j.foodhyd.2024.109960",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Valérie Orsat",
+  "inst": "McGill University",
+  "cc": "CA"
+ },
+ {
   "id": "A5056818722",
   "topics": [
    "Functional foods and bioactives"
@@ -63,6 +96,70 @@
   "name": "Carmen Lammi",
   "inst": "University of Milan",
   "cc": "IT"
+ },
+ {
+  "id": "A5030422617",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Plant protein edible inks: Upgrading from 3D to 4D food printing",
+    "u": "https://doi.org/10.1016/j.fochx.2025.102280",
+    "y": 2025
+   },
+   {
+    "t": "Strategies to overcome nutritional and technological limitations of pulse proteins",
+    "u": "https://doi.org/10.1016/j.fufo.2025.100624",
+    "y": 2025
+   },
+   {
+    "t": "Sustainable proteins from wine industrial by-product: Ultrasound-assisted extraction, fractionation, and characterization",
+    "u": "https://doi.org/10.1016/j.foodchem.2024.139743",
+    "y": 2024
+   },
+   {
+    "t": "Corn silk as an underutilized sustainable source of plant proteins: Extraction, fractionation, structure, and techno-functional properties",
+    "u": "https://doi.org/10.1016/j.foodhyd.2024.110550",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Milad Hadidi",
+  "inst": "University of Vienna",
+  "cc": "AT"
+ },
+ {
+  "id": "A5079609251",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Effects of starch and β-glucan degradation on the yield, composition, surface properties, and solubility of oat proteins",
+    "u": "https://doi.org/10.1007/s00217-026-05108-6",
+    "y": 2026
+   },
+   {
+    "t": "Adsorbent resin technology for flavour removal in canola protein isolate processing",
+    "u": "https://doi.org/10.1016/j.foodchem.2025.147719",
+    "y": 2025
+   },
+   {
+    "t": "High- and low-protein pea genotypes: a comparative study of the composition, quality, and functionality of flour",
+    "u": "https://doi.org/10.1007/s00217-025-04703-3",
+    "y": 2025
+   },
+   {
+    "t": "Faba bean nutrition: Macronutrients, antinutrients, and the effect of processing",
+    "u": "https://doi.org/10.1002/cche.10830",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Michael T. Nickerson",
+  "inst": "University of Saskatchewan",
+  "cc": "CA"
  },
  {
   "id": "A5028879715",
@@ -173,6 +270,114 @@
   "cc": "TR"
  },
  {
+  "id": "A5039413090",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Towards vegan bakery products: Plant protein as an egg replacer in cookies and cakes",
+    "u": "https://doi.org/10.1016/j.afres.2026.102400",
+    "y": 2026
+   },
+   {
+    "t": "Osborne Fractionation and Functional Properties of Wheatbran Protein",
+    "u": "https://doi.org/10.1021/acsfoodscitech.6c00018",
+    "y": 2026
+   },
+   {
+    "t": "Effect on structural, functional, and rheological properties of microbial Transglutaminase crosslinked wheat bran protein isolate",
+    "u": "https://doi.org/10.1016/j.foodhyd.2026.113065",
+    "y": 2026
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Gerrit Jan Willem Euverink",
+  "inst": "University of Groningen",
+  "cc": "NL"
+ },
+ {
+  "id": "A5044792553",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Unlocking Alfalfa’s Potential as a Viable Source of Protein: Improving Protein Extraction and Characterizing the Isolated Protein",
+    "u": "https://doi.org/10.1021/acsfoodscitech.6c00462",
+    "y": 2026
+   },
+   {
+    "t": "A Machine Learning Approach to Predict Functional Performance From Measurable Protein Structural Characteristics: A Screening Tool for Protein Ingredient Quality",
+    "u": "https://doi.org/10.1002/prot.70130",
+    "y": 2026
+   },
+   {
+    "t": "Hemp (Cannabis sativa L.) protein: Impact of extraction method and cultivar on structure, function, and nutritional quality",
+    "u": "https://doi.org/10.1016/j.crfs.2024.100746",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Baraem Ismail",
+  "inst": "University of Minnesota",
+  "cc": "US"
+ },
+ {
+  "id": "A5074230245",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Microfluidization-Driven Structural Reorganization and Functional Improvements of Whole Chickpea Flour",
+    "u": "https://doi.org/10.3390/foods15132293",
+    "y": 2026
+   },
+   {
+    "t": "Tailoring kidney bean protein structure, function, antioxidant properties, and in vitro digestibility through pre- and post-extraction high-pressure microfluidization",
+    "u": "https://doi.org/10.1016/j.ifset.2025.104425",
+    "y": 2025
+   },
+   {
+    "t": "Structure-function modulation of protein-rich pumpkin seed flour via microfluidization processing for plant-based applications",
+    "u": "https://doi.org/10.1016/j.foodchem.2025.147416",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Oguz Kaan Ozturk",
+  "inst": "University of Illinois Urbana-Champaign",
+  "cc": "US"
+ },
+ {
+  "id": "A5011422824",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Advances in Pulse Seed Proteomics for Improvement of Quality and Safety of Plant‐Based Protein Ingredients",
+    "u": "https://doi.org/10.1002/sfp2.70098",
+    "y": 2026
+   },
+   {
+    "t": "Exploring Variations in Protein Composition in Pea Seeds and Processed Ingredients: A Comparative Analysis of Five Pea Varieties Using Targeted Parallel Reaction Monitoring Mass Spectrometry (PRM‐MS)",
+    "u": "https://doi.org/10.1002/leg3.70166",
+    "y": 2026
+   },
+   {
+    "t": "Identifying microbial proteins and changes in proteome in spontaneously fermented pulse protein isolates",
+    "u": "https://doi.org/10.1016/j.fochms.2025.100254",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Nandhakishore Rajagopalan",
+  "inst": "University of Saskatchewan",
+  "cc": "CA"
+ },
+ {
   "id": "A5033066083",
   "topics": [
    "By-product valorisation"
@@ -259,28 +464,6 @@
   "name": "Ana Barros",
   "inst": "University of Trás-os-Montes and Alto Douro",
   "cc": "PT"
- },
- {
-  "id": "A5038795533",
-  "topics": [
-   "By-product valorisation"
-  ],
-  "papers": [
-   {
-    "t": "Valorization of red beet peel through green extraction and carrier-driven microencapsulation for improved betalain stability",
-    "u": "https://doi.org/10.1016/j.foodchem.2025.147230",
-    "y": 2025
-   },
-   {
-    "t": "Comparative Evaluation of Ultrasonic, High Pressure, and Pulsed Electric Field Processing on the Extraction and Storage Stability of Betalains From Red Beet By‐Products",
-    "u": "https://doi.org/10.1111/1750-3841.70572",
-    "y": 2025
-   }
-  ],
-  "seen": "2026-12-27",
-  "name": "Valérie Orsat",
-  "inst": "McGill University",
-  "cc": "CA"
  },
  {
   "id": "A5028306116",
@@ -963,5 +1146,335 @@
   "name": "Miguel Palma",
   "inst": "Universidad de Cádiz",
   "cc": "ES"
+ },
+ {
+  "id": "A5039626586",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Oligosaccharides, phytate and trypsin inhibitors in sweet lupine seeds (Lupinus angustifolius L.) and commercial products derived from them",
+    "u": "https://doi.org/10.1007/s44187-025-00688-w",
+    "y": 2025
+   },
+   {
+    "t": "Opportunities and challenges of plant proteins as functional ingredients for food production",
+    "u": "https://doi.org/10.1073/pnas.2319019121",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Ute Schweiggert‐Weisz",
+  "inst": "Fraunhofer Institute for Process Engineering and Packaging",
+  "cc": "DE"
+ },
+ {
+  "id": "A5087866827",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Effect of Oil Content on Lipid and Protein Oxidation and Structural Changes During Storage of Soy‐Based Extrudates",
+    "u": "https://doi.org/10.1002/ejlt.70115",
+    "y": 2026
+   },
+   {
+    "t": "Oil binding capacity and related physicochemical properties of commercial plant protein products",
+    "u": "https://doi.org/10.1016/j.fbio.2024.103823",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Karin Schwarz",
+  "inst": "Christian-Albrechts-Universität zu Kiel",
+  "cc": "DE"
+ },
+ {
+  "id": "A5032469723",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "The generality of pH-induced liquid-liquid phase separation in plant proteins extends to commercial legume flours",
+    "u": "https://doi.org/10.1016/j.foodhyd.2024.110927",
+    "y": 2024
+   },
+   {
+    "t": "Commercial plant protein isolates: The effect of insoluble particles on gelation properties",
+    "u": "https://doi.org/10.1016/j.foodhyd.2024.110049",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Renko J. de Vries",
+  "inst": "Wageningen University & Research",
+  "cc": "NL"
+ },
+ {
+  "id": "A5032076160",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Effect of dehydration on the techno-functional properties of hydrated and acidified dry-fractionated faba bean protein concentrates",
+    "u": "https://doi.org/10.1016/j.fufo.2026.101254",
+    "y": 2026
+   },
+   {
+    "t": "Separation of oil from rapeseed protein rich extracts by microfiltration using hydrophilic ceramic membranes",
+    "u": "https://doi.org/10.1016/j.fufo.2024.100453",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Lília Ahrné",
+  "inst": "University of Copenhagen",
+  "cc": "DK"
+ },
+ {
+  "id": "A5022235682",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "The Effect of pH on Coalescence Stability of Potato Protein Stabilized Droplets Analyzed at Microsecond Time Scale Using Microfluidic Techniques",
+    "u": "https://doi.org/10.1002/sfp2.70025",
+    "y": 2025
+   },
+   {
+    "t": "Interfacial and Bulk Properties of Potato and Faba Protein in Connection with Physical Emulsion Stability at Various pH Values and High Salt Concentrations",
+    "u": "https://doi.org/10.3390/foods13233795",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Karin G. P. H. Schroën",
+  "inst": "Wageningen University & Research",
+  "cc": "NL"
+ },
+ {
+  "id": "A5034594973",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Effects of incrementally increased plant-based protein intake on gut microbiota and inflammatory–metabolic biomarkers in healthy adults",
+    "u": "https://doi.org/10.1039/d5fo02653a",
+    "y": 2026
+   },
+   {
+    "t": "Pea, faba bean, and whey protein isolates elicit comparable acute somatotropic responses in healthy women: a randomised controlled trial",
+    "u": "https://doi.org/10.1093/ijfood/vvag217",
+    "y": 2026
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Robert Jan Brummer",
+  "inst": "Örebro University",
+  "cc": "SE"
+ },
+ {
+  "id": "A5064109123",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "The compositional and structural complexity of sorghum protein ingredients drives their interfacial behavior",
+    "u": "https://doi.org/10.1016/j.colcom.2026.100889",
+    "y": 2026
+   },
+   {
+    "t": "Emulsion-stabilizing properties of sorghum protein ingredients with various tannin contents",
+    "u": "https://doi.org/10.1016/j.foodhyd.2026.113492",
+    "y": 2026
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Claire Berton‐Carabin",
+  "inst": "Wageningen University & Research",
+  "cc": "NL"
+ },
+ {
+  "id": "A5065014870",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Molecular Interplay Between Plant Proteins and Polyphenols: pH as a Switch for Structural and Functional Assembly",
+    "u": "https://doi.org/10.3390/foods14233991",
+    "y": 2025
+   },
+   {
+    "t": "Rapid and efficient high-performance liquid chromatography-ultraviolet determination of total amino acids in protein isolates by ultrasound-assisted acid hydrolysis",
+    "u": "https://doi.org/10.1016/j.ultsonch.2024.107082",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Marcin Andrzej Kurek",
+  "inst": "Warsaw University of Life Sciences",
+  "cc": "PL"
+ },
+ {
+  "id": "A5067822505",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Effect of high hydrostatic pressure on in vitro digestibility and techno-functional properties of fava bean (Vicia faba L.) protein",
+    "u": "https://doi.org/10.3389/fnut.2026.1862046",
+    "y": 2026
+   },
+   {
+    "t": "Impact of pH on the Physicochemical, Structural, and Techno‐Functional Properties of Sesame Protein Isolate",
+    "u": "https://doi.org/10.1002/fsn3.4760",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "José Manuel Lorenzo",
+  "inst": "Centro Tecnolóxico da Carne",
+  "cc": "ES"
+ },
+ {
+  "id": "A5022304347",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Effects of cold plasma processing on the nutritional quality and antioxidant potential of Pequi almond (Caryocar brasiliense Camb.) protein before and after simulated in vitro gastrointestinal digesti",
+    "u": "https://doi.org/10.1016/j.foodchem.2026.152345",
+    "y": 2026
+   },
+   {
+    "t": "High plant protein snacks as novel animal product substitutes: sensory assessment, nutritional evaluation and in vitro digestibility",
+    "u": "https://doi.org/10.1016/j.lwt.2025.117795",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Diana Ansorena",
+  "inst": "Navarre Institute of Health Research",
+  "cc": "ES"
+ },
+ {
+  "id": "A5057700302",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Rheology, Printability, and Texture of Extrusion-Based 3D-Printed Self-Supporting Soft Gels Formulated with Pea and Chickpea Proteins",
+    "u": "https://doi.org/10.3390/foods15132394",
+    "y": 2026
+   },
+   {
+    "t": "Investigating the suitability of sunflower press-cake proteins in formulated sports beverages",
+    "u": "https://doi.org/10.1039/d4fo04530k",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Laura Piazza",
+  "inst": "University of Milan",
+  "cc": "IT"
+ },
+ {
+  "id": "A5071939472",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Maternal diet shapes infant microbiota and defensive capacity against infections in early life via differential human milk composition",
+    "u": "https://doi.org/10.1016/j.ebiom.2025.105850",
+    "y": 2025
+   },
+   {
+    "t": "A diet rich in fibre and vegetable protein during gestation and lactation shapes maternal immunity, intestinal microbiota and lipid metabolism",
+    "u": "https://doi.org/10.1016/j.ebiom.2025.105784",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Francisco José Pérez-Cano",
+  "inst": "Universitat de Barcelona",
+  "cc": "ES"
+ },
+ {
+  "id": "A5008603169",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Evaluating the effect of plant protein functionalities on the performance of high-protein plant-based cheese",
+    "u": "https://doi.org/10.1016/j.foodchem.2025.145553",
+    "y": 2025
+   },
+   {
+    "t": "Physicochemical and functional characterization of plant protein isolates and their influence on plant-based mozzarella cheese performance",
+    "u": "https://doi.org/10.1016/j.foodhyd.2025.111222",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Alejandro G. Marangoni",
+  "inst": "University of Guelph",
+  "cc": "CA"
+ },
+ {
+  "id": "A5075928230",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Plant-based protein processing and undesirable consequences of food processing: a focus on protein quality, sulfur amino acid bioavailability, and quantification",
+    "u": "https://doi.org/10.1039/d5fb00653h",
+    "y": 2026
+   },
+   {
+    "t": "Comparative study on yellow pea protein extracted with deep eutectic solvent: A novel and eco-friendly solvent in food processing",
+    "u": "https://doi.org/10.1016/j.foodhyd.2025.112149",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Nandika Bandara",
+  "inst": "Richardson Centre for Food Technology and Research",
+  "cc": "CA"
+ },
+ {
+  "id": "A5071319035",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Production of mung bean protein isolates by isoelectric precipitation and ultrafiltration-diafiltration: impact on the composition, structural and techno-functional properties as well as in vitro dige",
+    "u": "https://doi.org/10.1016/j.foodchem.2026.149560",
+    "y": 2026
+   },
+   {
+    "t": "Impact of high hydrostatic pressure on casein micelle‐pea protein systems and comparison with heat treatment",
+    "u": "https://doi.org/10.1002/sfp2.1041",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Alain Doyen",
+  "inst": "Université Laval",
+  "cc": "CA"
  }
 ]
