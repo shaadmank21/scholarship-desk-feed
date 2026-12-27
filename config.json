@@ -222,72 +222,63 @@
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=food%20science",
    "match": "/jobs/\\d+",
-   "pages": 2,
-   "paging": "&page={m}"
+   "pause": 6
   },
   {
    "name": "EURAXESS (food chemistry)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=food%20chemistry",
    "match": "/jobs/\\d+",
-   "pages": 2,
-   "paging": "&page={m}"
+   "pause": 6
   },
   {
    "name": "EURAXESS (analytical chemistry)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=analytical%20chemistry",
    "match": "/jobs/\\d+",
-   "pages": 2,
-   "paging": "&page={m}"
+   "pause": 6
   },
   {
    "name": "EURAXESS (food engineering)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=food%20engineering",
    "match": "/jobs/\\d+",
-   "pages": 2,
-   "paging": "&page={m}"
+   "pause": 6
   },
   {
    "name": "EURAXESS (functional food)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=functional%20food",
    "match": "/jobs/\\d+",
-   "pages": 2,
-   "paging": "&page={m}"
+   "pause": 6
   },
   {
    "name": "EURAXESS (by-product valorisation)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=by-product%20valorisation",
    "match": "/jobs/\\d+",
-   "pages": 2,
-   "paging": "&page={m}"
+   "pause": 6
   },
   {
    "name": "EURAXESS (mass spectrometry)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=mass%20spectrometry",
    "match": "/jobs/\\d+",
-   "pages": 2,
-   "paging": "&page={m}"
+   "pause": 6
   },
   {
    "name": "EURAXESS (fermentation food)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=fermentation%20food",
    "match": "/jobs/\\d+",
-   "pages": 2,
-   "paging": "&page={m}"
+   "pause": 6
   },
   {
    "name": "EURAXESS (nutrition PhD)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=nutrition%20PhD",
    "match": "/jobs/\\d+",
-   "pages": 2,
-   "paging": "&page={m}"
+   "pause": 6
   },
   {
    "name": "Aarhus University",
@@ -394,25 +385,29 @@
    "name": "EURAXESS (Netherlands food)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=Wageningen",
-   "match": "/jobs/\\d+"
+   "match": "/jobs/\\d+",
+   "pause": 6
   },
   {
    "name": "EURAXESS (Copenhagen)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=University%20of%20Copenhagen%20PhD",
-   "match": "/jobs/\\d+"
+   "match": "/jobs/\\d+",
+   "pause": 6
   },
   {
    "name": "EURAXESS (Denmark food)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=Denmark%20food%20PhD",
-   "match": "/jobs/\\d+"
+   "match": "/jobs/\\d+",
+   "pause": 6
   },
   {
    "name": "EURAXESS (chemometrics)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=chemometrics",
-   "match": "/jobs/\\d+"
+   "match": "/jobs/\\d+",
+   "pause": 6
   },
   {
    "name": "KTH",

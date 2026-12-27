@@ -12,6 +12,7 @@ import imaplib
 import json
 import os
 import re
+import time
 import urllib.parse
 import urllib.robotparser
 
@@ -23,7 +24,7 @@ TOPICS = [
     (38, 18, r"valori[sz]|by-?products?|side[- ]streams?|upcycl|press cakes?|agri-?food waste|food waste", "Bioeconomy", "By-product valorisation, the topic of your MS thesis"),
     (38, 16, r"food (process|preserv|tech|engineer|scien|chem|formulation|structur|material|innovat|analy)\w*", "Food", "Food processing and food science, your MS field"),
     (36, 16, r"functional food|bioactive|nutraceutical|dietary fib|polyphenol|phytochemical|antioxidant", "Food", "Functional foods and bioactive compounds, like your thesis"),
-    (36, 16, r"analytical chem|mass spectromet|lc[-/ ]?(ms|hrms)|gc[-/ ]?ms|chromatograph|chemometric|metabolomic|foodomic|flavou?r|ft-?ir|spectroscop", "Analytical", "Uses analytical methods you already know (LC-MS, GC-MS, FTIR, chemometrics)"),
+    (36, 16, r"analytical chem|mass spectromet|lc[-/ ]?(ms|hrms)|gc[-/ ]?ms|chromatograph|chemometric|metabolomic|foodomic|flavou?r|ft-?ir|(?:infrared|raman|nir|food) spectroscop", "Analytical", "Uses analytical methods you already know (LC-MS, GC-MS, FTIR, chemometrics)"),
     (28, 12, r"food safety|food quality|mycotoxin|contaminant|adulterat|authenticity", "Food safety", "Food safety and quality analysis"),
     (38, 14, r"protein (extract|fraction|ingredient)\w*|plant[- ](based|protein)|alternative protein", "Biotech", "Protein extraction and ingredients, close to your lab work"),
     (26, 12, r"ferment|enzym|ultraso|extraction", "Biotech", "Extraction, enzymes or fermentation, close to your lab work"),
@@ -54,7 +55,7 @@ COUNTRIES = {  # name patterns -> (country, region, flag)
 OUTSIDE = r"china|chinese|australia|tasmania|new zealand|malaysia|singapore|hong kong|taiwan|india\b|pakistan|russia|south africa|brazil|qatar|emirates|thailand|indonesia|israel|iran"
 TLD = {"nl": "netherlands", "dk": "denmark", "se": "sweden", "no": "norway", "fi": "finland", "de": "germany", "at": "austria", "ch": "switzerland", "be": "belgium", "ie": "ireland", "fr": "france", "es": "spain", "pt": "portugal",
        "it": "italy", "hu": "hungary", "cz": "czech", "pl": "poland", "ee": "estonia", "gr": "greece", "uk": "united kingdom", "ca": "canada", "kr": "korea", "jp": "japan", "sa": "saudi"}
-OFF_FIELD = r"biodivers|governance|landscape|policy|policies|drought|climate|ecolog|livestock|animal|veterinar|\bsoil|forest|decision[- ]making|breeding|gender|econom(?:ic|y)|urban|water management|robot|langlands"
+OFF_FIELD = r"biodivers|governance|landscape|policy|policies|drought|climate|ecolog|livestock|animal|veterinar|\bsoil|forest|decision[- ]making|breeding|gender|econom(?:ic|y)|urban|water management|robot|langlands|rare earth|metallurg|lithium|(?:enzyme|protein|molecular) design|synthetic biology"
 STOP = set("phd position positions in at the of a an and for on with fully funded doctoral student researcher candidate university research from to by project scholarship fellowship master masters ms msc new open food science".split())
 
 
@@ -160,7 +161,7 @@ def degree(title, text):
 
 
 AGGREGATORS = r"phdfinder|agristok|researchersjob|opportunitiesforyouth|scholaridea|vacancyedu|opportunitiescorners|scholars4dev|opportunitydesk|phdscanner|applykite|euraxess"
-NOT_ADVERT = r"facebook|twitter|x\.com|linkedin|instagram|youtube|t\.me|telegram|whatsapp|google|pinterest|wordpress|gravatar|doubleclick|w3\.org|schema\.org|cloudflare"
+NOT_ADVERT = r"facebook|twitter|x\.com|linkedin|instagram|youtube|t\.me|telegram|whatsapp|google|pinterest|wordpress|gravatar|doubleclick|w3\.org|schema\.org|cloudflare|partner\.|affiliat|fintiba|expatrio|mawista|coracle|amazon|amzn|grammarly|wise\.com|preply|udemy|coursera|patreon|paypal|buymeacoffee"   # adverts and shops, never the university
 
 
 def original_advert(page, url):
@@ -215,7 +216,8 @@ def judge(item, page, today, min_fit):
     fit, why, fields = score(title, text)
     if fit < min_fit:
         return None, "weak profile match"
-    pay = re.search(r"(?:€|eur|£|gbp|\$|usd|sek|dkk|nok|chf)\s?\d[\d., ]{2,8}(?:\s?(?:-|–|to)\s?(?:€|£|\$)?\s?\d[\d., ]{2,8})?(?:[^.]{0,25}(?:month|year|annum))?", text.lower())
+    pays = re.finditer(r"(?:€|eur|£|gbp|\$|usd|sek|dkk|nok|chf)\s?\d[\d., ]{2,8}(?:\s?(?:-|–|to)\s?(?:€|£|\$)?\s?\d[\d., ]{2,8})?(?:[^.]{0,25}(?:month|year|annum))?", text.lower())
+    pay = next((p for p in pays if int("0" + re.sub(r"\D", "", re.split(r"[.,]\d\d?(?!\d)", re.search(r"\d[\d., ]*", p.group(0)).group(0))[0])) >= 400), None)   # small sums are fees
     prof = re.search(r"\b(?:Prof(?:essor)?\.?|Dr\.?)(?: Dr\.?)? ((?:[A-ZÀ-Ý][\w'’-]+ ?){1,3})", text)
     country, region, flag = place
     name = re.sub(r"\s+", " ", title).strip(" –-|")[:170]
@@ -263,6 +265,7 @@ def raw_links(page, base, match):
 def read_source(s, fetch, parse_feed):
     got, raw = [], ""
     for n in range(1, s.get("pages", 1) + 1):   # deeper pages of the same search
+        time.sleep(s.get("pause", 0))
         raw = fetch(s["url"] + (s.get("paging", "&paged={n}").format(n=n, m=n - 1) if n > 1 else ""), 25)
         got += (parse_feed(raw) if s["type"] == "rss" else []) or links(raw, s["url"])
     if s.get("match"):
