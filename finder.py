@@ -25,7 +25,8 @@ TOPICS = [
     (36, 16, r"functional food|bioactive|nutraceutical|dietary fib|polyphenol|phytochemical|antioxidant", "Food", "Functional foods and bioactive compounds, like your thesis"),
     (36, 16, r"analytical chem|mass spectromet|lc[-/ ]?(ms|hrms)|gc[-/ ]?ms|chromatograph|chemometric|metabolomic|foodomic|flavou?r|ft-?ir|spectroscop", "Analytical", "Uses analytical methods you already know (LC-MS, GC-MS, FTIR, chemometrics)"),
     (28, 12, r"food safety|food quality|mycotoxin|contaminant|adulterat|authenticity", "Food safety", "Food safety and quality analysis"),
-    (26, 12, r"protein (extract|fraction|ingredient)\w*|plant[- ](based|protein)|alternative protein|ferment|enzym|ultraso", "Biotech", "Extraction, enzymes or fermentation, close to your lab work"),
+    (38, 14, r"protein (extract|fraction|ingredient)\w*|plant[- ](based|protein)|alternative protein", "Biotech", "Protein extraction and ingredients, close to your lab work"),
+    (26, 12, r"ferment|enzym|ultraso|extraction", "Biotech", "Extraction, enzymes or fermentation, close to your lab work"),
     (24, 10, r"\bnutrition|\bdairy|beverage|\bcereal", "Nutrition", "Nutrition and food products"),
     (14, 10, r"machine learning|artificial intelligence|\bai\b|data[- ]driven|predictive model", "AI/Data", "Uses machine learning, which you apply in Python"),
     (14, 5, r"\bchemistry|\bagri|\bbiotech|bioeconom|\bhorticult|\bcrop|\bfood", "Agriculture", "Related to your chemistry and food background"),
@@ -33,16 +34,18 @@ TOPICS = [
 NOT_STUDENT = r"post-?doc|professor|lecturer|technician|bachelor|undergraduate|internship|research (assistant|associate|fellow)\b(?!.*(ph\.?d|doctora))|faculty position"
 OFF_TOPIC = r"cancer|tumou?r|neuro|clinical trial|surg|quantum|astro|battery|semiconductor|cyber|\blaw\b|histor|philosoph|linguist|migration|tourism|marketing|finance|geopolit|robot|aerospace|nuclear"
 CLOSED_TO_HIM = r"home (students?|fees?|applicants?) only|uk (students?|residents?|nationals?|applicants?) only|only open to (uk|home|eu|eea|us) |(us|u\.s\.) citizens? (only|and permanent)|must be (a )?(us|u\.s\.|uk|eu|canadian|australian) citizen|self-?funded"
+UK_FEES = r"(?:home|uk|uk/\w+|uk/republic of ireland|uk/roi)\W{0,3}(?:level |rate )?(?:tuition )?(?:fees?|rate|level)\b|(?:uk|home) (?:students|applicants|candidates)(?! ?(?:,|and|&) ?(?:eu|international|overseas))|cover the difference|difference between"
+OPEN_WORLD = r"international (?:students|applicants|candidates)|overseas (?:students|applicants|candidates)|(?:all|any) nationalit|worldwide|all over the world"
 FUNDED = r"fully[- ]funded|full funding|salar(y|ied)|stipend|scholarship|fellowship|assistantship|studentship|tv-?l|\be ?13\b|cao|gross (per|a|/) ?month|employment contract|paid position|tuition waiver|erasmus mundus|marie sk"
 COUNTRIES = {  # name patterns -> (country, region, flag)
     r"netherlands|wageningen|dutch|eindhoven|delft|groningen|maastricht": ("Netherlands", "Europe", "NL"), r"denmark|danish|copenhagen|aarhus|\bdtu\b|aalborg": ("Denmark", "Europe", "DK"),
     r"sweden|swedish|lund\b|uppsala|stockholm|gothenburg|chalmers|\bslu\b|\bkth\b": ("Sweden", "Europe", "SE"), r"norway|norwegian|\bnmbu\b|\bntnu\b|oslo|bergen": ("Norway", "Europe", "NO"),
     r"finland|finnish|helsinki|turku|aalto|oulu": ("Finland", "Europe", "FI"), r"germany|german\b|munich|hohenheim|berlin|bonn|dresden|max planck|fraunhofer": ("Germany", "Europe", "DE"),
-    r"austria|vienna|\bboku\b|graz": ("Austria", "Europe", "AT"), r"switzerland|swiss|zurich|\beth\b|epfl|bern\b": ("Switzerland", "Europe", "CH"), r"belgium|leuven|ghent|louvain|brussels|li[eè]ge": ("Belgium", "Europe", "BE"),
-    r"ireland|dublin|cork|teagasc|galway": ("Ireland", "Europe", "IE"), r"france|french|paris|montpellier|inrae|dijon": ("France", "Europe", "FR"), r"spain|spanish|madrid|barcelona|valencia|csic": ("Spain", "Europe", "ES"),
-    r"portugal|porto\b|lisbon|braga": ("Portugal", "Europe", "PT"), r"ital(y|ian)|milan|bologna|padova|udine|turin|parma": ("Italy", "Europe", "IT"), r"hungary|budapest|debrecen|szeged": ("Hungary", "Europe", "HU"),
+    r"austria|vienna|\bboku\b|graz": ("Austria", "Europe", "AT"), r"switzerland|swiss|zurich|\beth\b|epfl": ("Switzerland", "Europe", "CH"), r"belgium|leuven|ghent|louvain|brussels|li[eè]ge": ("Belgium", "Europe", "BE"),
+    r"ireland|dublin|university college cork|teagasc|galway": ("Ireland", "Europe", "IE"), r"france|french|paris|montpellier|inrae|dijon": ("France", "Europe", "FR"), r"spain|spanish|madrid|barcelona|valencia|csic": ("Spain", "Europe", "ES"),
+    r"portugal|porto\b|lisbon|braga": ("Portugal", "Europe", "PT"), r"ital(y|ian)|milan|bologna|padova|udine|turin|parma": ("Italy", "Europe", "IT"), r"hungar(y|ian)|budapest|debrecen|szeged": ("Hungary", "Europe", "HU"),
     r"czech|prague|brno": ("Czechia", "Europe", "CZ"), r"poland|warsaw|krakow|wroc": ("Poland", "Europe", "PL"), r"estonia|tartu": ("Estonia", "Europe", "EE"), r"greece|athens|thessaloniki": ("Greece", "Europe", "GR"),
-    r"united kingdom|\buk\b|england|scotland|wales|\breading\b|nottingham|leeds|belfast|cranfield": ("United Kingdom", "Europe", "GB"),
+    r"united kingdom|\buk\b|england|scotland|wales|university of reading|nottingham|leeds|belfast|cranfield": ("United Kingdom", "Europe", "GB"),
     r"united states|\busa\b|\bu\.s\.|purdue|cornell|texas|california|florida|minnesota|wisconsin|iowa|ohio|penn state|nebraska|hawai": ("United States", "USA", "US"),
     r"canada|canadian|alberta|mcgill|guelph|manitoba|saskatchewan|laval|dalhousie|toronto|british columbia": ("Canada", "Canada", "CA"),
     r"korea|seoul|kaist|\bust\b": ("South Korea", "South Korea", "KR"), r"japan|tokyo|kyoto|osaka|hokkaido|kyushu": ("Japan", "Japan", "JP"), r"saudi|kaust|kfupm|riyadh|jeddah": ("Saudi Arabia", "Saudi Arabia", "SA"),
@@ -51,12 +54,23 @@ COUNTRIES = {  # name patterns -> (country, region, flag)
 OUTSIDE = r"china|chinese|australia|tasmania|new zealand|malaysia|singapore|hong kong|taiwan|india\b|pakistan|russia|south africa|brazil|qatar|emirates|thailand|indonesia|israel|iran"
 TLD = {"nl": "netherlands", "dk": "denmark", "se": "sweden", "no": "norway", "fi": "finland", "de": "germany", "at": "austria", "ch": "switzerland", "be": "belgium", "ie": "ireland", "fr": "france", "es": "spain", "pt": "portugal",
        "it": "italy", "hu": "hungary", "cz": "czech", "pl": "poland", "ee": "estonia", "gr": "greece", "uk": "united kingdom", "ca": "canada", "kr": "korea", "jp": "japan", "sa": "saudi"}
+OFF_FIELD = r"biodivers|governance|landscape|policy|policies|drought|climate|ecolog|livestock|animal|veterinar|\bsoil|forest|decision[- ]making|breeding|gender|econom(?:ic|y)|urban|water management|robot|langlands"
 STOP = set("phd position positions in at the of a an and for on with fully funded doctoral student researcher candidate university research from to by project scholarship fellowship master masters ms msc new open food science".split())
 
 
 def clean(text):
     text = re.sub(r"(?is)<(script|style|noscript).*?</\1>", " ", text or "")
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"(?s)<[^>]+>", " ", text))).strip()
+
+
+def main_part(page):
+    """The advert itself, without menus, sidebars and page footers."""
+    page = re.sub(r"(?is)<(script|style|noscript|nav|footer|aside|select|svg)\b.*?</\1>", " ", page or "")
+    for tag in ("article", "main"):
+        m = re.search(rf"(?is)<{tag}\b.*</{tag}>", page)
+        if m and len(clean(m.group(0))) > 700:
+            return m.group(0)
+    return page
 
 
 def words(text):
@@ -71,7 +85,7 @@ def same(a, b):
 
 def dates(text):
     out = []
-    for m in re.finditer(r"(\d{4})[-/](\d{1,2})[-/](\d{1,2})|(\d{1,2})(?:st|nd|rd|th)?[ .\-]*([A-Za-z]{3,9})\.?,?[ .\-]*(\d{4})|([A-Za-z]{3,9})\.? (\d{1,2})(?:st|nd|rd|th)?,? (\d{4})|(\d{1,2})[./-](\d{1,2})[./-](\d{4})", text):
+    for m in re.finditer(r"(\d{4})[-/](\d{1,2})[-/](\d{1,2})|(\d{1,2})(?:st|nd|rd|th)?[ .\-]*([A-Za-z]{3,9})\.?,?[ .\-]*(\d{4})|([A-Za-z]{3,9})\.? (\d{1,2})(?:st|nd|rd|th)?,? (\d{4})|(\d{1,2})[./-](\d{1,2})[./-](\d{4}|\d{2})\b", text):
         g = m.groups()
         try:
             if g[0]:
@@ -81,29 +95,30 @@ def dates(text):
             elif g[6]:
                 d = dt.date(int(g[8]), MONTHS[g[6][:3].lower()], int(g[7]))
             else:
-                d = dt.date(int(g[11]), int(g[10]), int(g[9]))
+                d = dt.date(int(g[11]) + (2000 if len(g[11]) == 2 else 0), int(g[10]), int(g[9]))
             out.append(d)
         except (ValueError, KeyError):
             continue
     return out
 
 
+CLOSED = r"(?i)(?:position|vacancy|job|call|advert|listing|applications?)(?: is| are| has| have)?(?: now| been)* (?:closed|expired|filled)|no longer (?:available|accepting|open)|deadline (?:has )?passed"
+
+
 def deadline(text, today):
-    """Return (iso date or None, expired). Only dates that follow a deadline word count."""
-    found = []
-    for m in re.finditer(r"(?i)deadline|clos(?:es?|ing)\b|apply (?:by|before|until)|last (?:date|application)|no later than|submitted by|expires|valid until", text):
-        found += dates(text[m.end():m.end() + 70])[:1]
-    ahead = [d for d in found if d >= today and (d - today).days < 500]
-    if ahead:
-        return min(ahead).isoformat(), False
-    return None, bool(found)
+    """Return (iso date or None, expired). The first date after a deadline word is the deadline."""
+    for m in re.finditer(r"(?i)deadline|clos(?:es?|ing)\b|apply (?:by|before|until)|applications? (?:due|by|until)|last (?:date|day|application)|submitted (?:by|no later than)|expires|valid until", text):
+        near = dates(text[m.end():m.end() + 70])[:1]
+        if near and (near[0] - today).days < 500:
+            return (near[0].isoformat(), False) if near[0] >= today else (None, True)
+    return None, bool(re.search(CLOSED, text[:6000]))
 
 
 def where(title, url, text):
     host = urllib.parse.urlparse(url).netloc.lower()
     for part in (title, TLD.get(host.rsplit(".", 1)[-1], ""), text[:1500]):
-        hits = [(m.start(), c) for p, c in COUNTRIES.items() for m in [re.search(p, part.lower())] if m]
-        out = re.search(OUTSIDE, part.lower())
+        hits = [(m.start(), c) for p, c in COUNTRIES.items() for m in [re.search(rf"\b(?:{p})(?![a-z]{{3}})", part.lower())] if m]
+        out = re.search(rf"\b(?:{OUTSIDE})", part.lower())
         if hits and (not out or min(hits)[0] <= out.start()):
             return min(hits)[1]
         if out:
@@ -113,11 +128,13 @@ def where(title, url, text):
 
 def score(title, text):
     t, b = title.lower(), text.lower()[:16000]
-    total, why, fields, in_title = 34, [], [], False
+    if re.search(OFF_FIELD, t) and not any(re.search(p, t) for h, _, p, _, _ in TOPICS if h >= 36):
+        return 0, [], ["Food"]
+    total, why, fields, in_title = 34, [], [], bool(re.search(r"\bfood|\bchemistry|\bbiotech", t))
     for head, body, pat, field, reason in TOPICS:
         if re.search(pat, t):
-            pts, in_title = head, in_title or field != "AI/Data"
-        elif re.search(pat, b):
+            pts, in_title = head, in_title or head >= 24
+        elif len(re.findall(pat, b)) >= 2:
             pts = body
         else:
             continue
@@ -165,12 +182,12 @@ def extras(text):
     mail = [m for m in re.findall(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+", text) if not re.search(r"(?i)no-?reply|privacy|webmaster|example|support|info@", m)]
     start = re.search(r"(?i)(?:start(?:ing)? date|preferred start|expected start|start of employment)[^A-Za-z0-9]{0,4}((?:\w+ ){0,3}\w* ?20\d\d)", text)
     long = re.search(r"(?i)\b((?:three|four|3|4|2|two)(?:\.5)?)[- ]years?\b", text)
-    return float(ielts.group(1)) if ielts and 4 <= float(ielts.group(1)) <= 9 else None, mail[0] if mail else "", start.group(1).strip() if start else "", long.group(0) if long else ""
+    return float(ielts.group(1)) if ielts and 4 <= float(ielts.group(1)) <= 9 else None, mail[0] if mail else "", re.sub(r"(?i)^(?:(?:date|is|from|on|the|as|of|by) )+", "", start.group(1).strip()) if start else "", long.group(0) if long else ""
 
 
 def judge(item, page, today, min_fit):
     """Return a desk record, or None with the reason it was left out."""
-    title, text = item["title"], (item.get("desc", "") + " " + page).strip()
+    title, text = item["title"], " ".join((item.get("desc", ""), page, item.get("official_text", ""))).strip()
     if re.search(NOT_STUDENT, title.lower()):
         return None, "not a student place"
     if re.search(OFF_TOPIC, title.lower()):
@@ -186,9 +203,12 @@ def judge(item, page, today, min_fit):
     money = re.search(FUNDED, (title + " " + text).lower())
     if not money:
         return None, "no funding stated"
-    due, expired = deadline(text, today)
-    if expired:
+    if place[0] == "United Kingdom" and (re.search(UK_FEES, text.lower()) or not re.search(OPEN_WORLD, text.lower())):
+        return None, "UK fees or UK students only"
+    checks = [deadline(t, today) for t in (item.get("official_text", ""), page, item.get("desc", "")) if t]
+    if any(expired for _, expired in checks):
         return None, "closed"
+    due = next((d for d, _ in checks if d), None)
     ielts, mail, start, length = extras(text)
     if ielts and ielts > 7:
         return None, "asks for more than IELTS 7.0"
@@ -233,13 +253,26 @@ NOT_COURSE = r"(?i)apply|applic|admission|deadline|cookie|contact|news|log ?in|p
 CURRICULUM = r"(?i)curricul|course (list|catalog|overview|content|structure)|\bcourses\b|modules|study (plan|programme|program)\b|(programme|program) (structure|content)|syllab"
 
 
+CREDIT = r"(?i)\b\d{1,2}(?:[.,]\d)? ?(?:ects|credits?|cr\b|cp\b)|\b[A-Z]{2,5}[- ]?\d{3,5}\b"
+
+
 def courses_in(page):
+    """Course names, only from lines that also show credits or a course code. Anything else is usually a menu."""
     out = []
-    for m in re.finditer(r"(?is)<(li|td|h3|h4|h5|strong)\b[^>]*>(.*?)</\1>", page):
-        t = re.sub(r"(?i)^[A-Z]{0,5}[- ]?\d[\w.]*[ :.)-]+|\(?\b\d+(\.\d+)? ?(ects|credits?|cr|cp)\b\)?", "", clean(m.group(2))).strip(" -–:;,.")
-        if 8 <= len(t) <= 80 and 2 <= len(t.split()) <= 10 and re.search(SUBJECT, t) and not re.search(NOT_COURSE, t) and t.lower() not in {x.lower() for x in out}:
-            out.append(t)
-    return out[:14] if len(out) >= 3 else []
+    for m in re.finditer(r"(?is)<(tr|li|h3|h4|h5|p)\b[^>]*>(.*?)</\1>", page):
+        line = clean(re.sub(r"(?i)</t[dh]>", " | ", m.group(2)))
+        if len(line) > 160 or not re.search(CREDIT, line):
+            continue
+        for t in line.split(" | "):
+            t = re.sub(r"\(\s*\)", "", re.sub(CREDIT, "", t)).strip(" -–:;,.|()")
+            if 8 <= len(t) <= 80 and 2 <= len(t.split()) <= 10 and re.search(SUBJECT, t) and not re.search(NOT_COURSE, t):
+                if t.lower() not in {x.lower() for x in out}:
+                    out.append(t)
+                break
+    return out[:14] if len(out) >= 4 else []
+
+
+DULL = r"(?i)^(explore|apply|list of|start working|thank you|welcome|find|search|browse|sign|log ?in|we use)\b|cookie|apply now|javascript|top job board|browser"
 
 
 def study_details(cfg, data, old, today, fetch, allowed, log):
@@ -256,12 +289,13 @@ def study_details(cfg, data, old, today, fetch, allowed, log):
         try:
             page = fetch(url, 20) if allowed(url) else ""
             m = re.search(r'(?is)<meta[^>]+(?:name|property)=["\'](?:og:)?description["\'][^>]*content=["\'](.*?)["\']', page)
-            about = clean(m.group(1)) if m else next((p for p in (clean(x) for x in re.findall(r"(?is)<p\b[^>]*>(.*?)</p>", page)) if len(p) > 80), "")
+            page = main_part(page)
+            about = next((p for p in [clean(m.group(1)) if m else ""] + [clean(x) for x in re.findall(r"(?is)<p\b[^>]*>(.*?)</p>", page)] if len(p) > 80 and re.search(SUBJECT, p) and not re.search(DULL, p)), "")
             rec["about"] = about if len(about) <= 220 else about[:217].rsplit(" ", 1)[0] + "…"
             rec["courses"] = courses_in(page)
             near = [x["url"] for x in links(page, url, 6) if re.search(CURRICULUM, x["title"]) and urllib.parse.urlparse(x["url"]).netloc == urllib.parse.urlparse(url).netloc]
             for u in near[:3]:
-                more = courses_in(fetch(u, 20)) if allowed(u) else []
+                more = courses_in(main_part(fetch(u, 20))) if allowed(u) else []
                 if len(more) > len(rec["courses"]):
                     rec["courses"], rec["url"] = more, u
             read += 1
@@ -285,7 +319,7 @@ RESEARCH = [  # topic shown on the desk, search words (from Shadman's thesis, pa
 AREAS = ["NL|DK|SE|NO|FI|BE|DE|AT|CH", "IE|GB|FR|ES|PT|IT|PL|CZ|HU|EE|GR", "US|CA", "KR|JP|SA|TR"]
 
 
-def professors(state, old, today, fetch, log, per_run=2):
+def professors(state, old, today, fetch, log, per_run=4):
     """Find senior authors with several recent papers on your topics (OpenAlex, a free research database)."""
     jobs = [(t, q, a) for t, q in RESEARCH for a in AREAS]
     pos, known = state.get("prof_pos", 0) % len(jobs), {p["id"]: p for p in old if (today - dt.date.fromisoformat(p["seen"])).days <= 120}
@@ -293,7 +327,7 @@ def professors(state, old, today, fetch, log, per_run=2):
         topic, query, area = jobs[pos]
         url = "https://api.openalex.org/works?" + urllib.parse.urlencode({
             "search": query, "filter": f"from_publication_date:{today.year - 2}-01-01,type:article,authorships.countries:{area}",
-            "per_page": 60, "select": "title,doi,publication_year,authorships",
+            "per_page": 100, "select": "title,doi,publication_year,authorships",
             **({"api_key": os.environ["OPENALEX_KEY"]} if os.environ.get("OPENALEX_KEY") else {})})
         try:
             works = json.loads(fetch(url, 40)).get("results", [])
@@ -379,7 +413,9 @@ def run(cfg, state, curated, old, details, today, fetch, parse_feed, log):
             if s.get("match"):
                 got = [g for g in got if re.search(s["match"], g["url"])]
             items += [{**g, "source": s["name"], "country": s.get("country", "")} for g in got]
-            health.append({"name": s["name"], "ok": True, "items": len(got)})
+            if not got:
+                log("nothing readable:", s["name"], len(raw), "characters,", [x["url"] for x in links(raw, s["url"], 4)][:12])
+            health.append({"name": s["name"], "ok": bool(got), "items": len(got), **({} if got else {"note": "the site opened, but shows no openings to a robot"})})
         except Exception as e:
             health.append({"name": s["name"], "ok": False, "items": 0, "note": str(e)[:90]})
     alerts = linkedin_alerts(log)
@@ -405,12 +441,12 @@ def run(cfg, state, curated, old, details, today, fetch, parse_feed, log):
             opened += 1
             try:
                 raw = fetch(it["url"], 20) if allowed(it["url"]) else ""
-                page = clean(raw)[:9000]
+                page = clean(main_part(raw))[:9000]
                 if raw and re.search(AGGREGATORS, urllib.parse.urlparse(it["url"]).netloc):
                     own = original_advert(raw, it["url"])     # go one step deeper, to the university's own page
                     if own and allowed(own):
                         it = {**it, "official": own}
-                        page += " " + clean(fetch(own, 20))[:14000]
+                        it["official_text"] = clean(main_part(fetch(own, 20)))[:14000]
             except Exception:
                 pass
         elif re.search(r"(?i)ph\.?d|doctora", it["title"]):

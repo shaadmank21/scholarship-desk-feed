@@ -248,6 +248,42 @@
    "match": "/jobs/\\d+"
   },
   {
+   "name": "EURAXESS (food engineering)",
+   "type": "html",
+   "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=food%20engineering",
+   "match": "/jobs/\\d+"
+  },
+  {
+   "name": "EURAXESS (functional food)",
+   "type": "html",
+   "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=functional%20food",
+   "match": "/jobs/\\d+"
+  },
+  {
+   "name": "EURAXESS (by-product valorisation)",
+   "type": "html",
+   "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=by-product%20valorisation",
+   "match": "/jobs/\\d+"
+  },
+  {
+   "name": "EURAXESS (mass spectrometry)",
+   "type": "html",
+   "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=mass%20spectrometry",
+   "match": "/jobs/\\d+"
+  },
+  {
+   "name": "EURAXESS (fermentation food)",
+   "type": "html",
+   "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=fermentation%20food",
+   "match": "/jobs/\\d+"
+  },
+  {
+   "name": "EURAXESS (nutrition PhD)",
+   "type": "html",
+   "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=nutrition%20PhD",
+   "match": "/jobs/\\d+"
+  },
+  {
    "name": "PhDScanner (food)",
    "type": "html",
    "url": "https://www.phdscanner.com/phd-vacancies/standard/discipline/Food-Sciences-and-Technology",
@@ -295,18 +331,6 @@
    "country": "Sweden"
   },
   {
-   "name": "Academic Positions (food)",
-   "type": "html",
-   "url": "https://academicpositions.com/jobs/position/phd/field/food-science",
-   "match": "/ad/"
-  },
-  {
-   "name": "Academic Positions (chemistry)",
-   "type": "html",
-   "url": "https://academicpositions.com/jobs/position/phd/field/chemistry",
-   "match": "/ad/"
-  },
-  {
    "name": "PhDScanner (Wageningen)",
    "type": "html",
    "url": "https://www.phdscanner.com/phd-vacancies/standard/Netherlands/Wageningen-University-and-Research",
@@ -319,20 +343,6 @@
    "url": "https://www.phdscanner.com/phd-vacancies/standard/Denmark",
    "match": "/opportunities/",
    "country": "Denmark"
-  },
-  {
-   "name": "ApplyKite (USA professors)",
-   "type": "html",
-   "url": "https://www.applykite.com/search/positions/all/united-states/nutrition",
-   "match": "/positions/",
-   "country": "USA"
-  },
-  {
-   "name": "ApplyKite (Germany)",
-   "type": "html",
-   "url": "https://www.applykite.com/search/positions/all/germany/nutrition",
-   "match": "/positions/",
-   "country": "Germany"
   },
   {
    "name": "AcademicTransfer (Netherlands)",

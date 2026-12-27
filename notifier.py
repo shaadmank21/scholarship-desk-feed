@@ -115,6 +115,7 @@ def matches(title, desc=""):
 
 def parse_feed(xml_text):
     items = []
+    xml_text = re.sub(r"&(?!amp;|lt;|gt;|quot;|apos;|#)\w+;", lambda m: html.unescape(m.group(0)).replace("&", "&amp;"), xml_text)  # e.g. &nbsp;
     root = ET.fromstring(xml_text.encode("utf-8", errors="replace"))
     for it in root.iter():
         tag = it.tag.split("}")[-1]
