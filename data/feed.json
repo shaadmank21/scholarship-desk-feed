@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T12:03:44Z",
+ "generated": "2026-12-27T12:11:49Z",
  "records": [
   {
    "level": "Central",
@@ -572,7 +572,11 @@
     "sop": "Analytical detection of contaminants in Bangladeshi food chains, extended to environment and One Health."
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "go to TOXICOSPHERE share news, initiatives, readings, forums to protect planet's health planet",
+   "courses": [],
+   "curriculum": "https://www.ectplus.eu/",
+   "robot": true
   },
   {
    "level": "Central",
@@ -674,7 +678,11 @@
     "sop": "Insects as upcyclers of agro-waste into protein-rich food ingredients."
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "Insects as Solutions for a Sustainable Future (ISSF) is a brand-new Erasmus Mundus Joint Master programme, exploring how insects play a pivotal role in environmental sustainability, agriculture, technology , and…",
+   "courses": [],
+   "curriculum": "https://issf-master.eu/",
+   "robot": true
   },
   {
    "level": "Central",
@@ -6597,7 +6605,11 @@
     "sop": "Leader for food security and youth innovation in Bangladesh."
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://www.chevening.org/scholarship/bangladesh/",
+   "robot": true
   },
   {
    "level": "Central",
@@ -6879,7 +6891,11 @@
     "sop": "—"
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "Are you curious about the level of competition for the scholarship? View the application and selection statistics by country here: Applications by country SI Scholarships 2026",
+   "courses": [],
+   "curriculum": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+   "robot": true
   },
   {
    "level": "Central",
@@ -6976,7 +6992,11 @@
    "degree": "MS",
    "opens": "2027-01-10",
    "result": "Early August 2027",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://turkiyeburslari.gov.tr/takvim",
+   "robot": true
   },
   {
    "level": "Central",
@@ -7071,7 +7091,11 @@
     "sop": "—"
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://bd.usembassy.gov/",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -7374,7 +7398,11 @@
     "sop": "Name the lab and a concrete thesis idea."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "Demand for food scientists with graduate degrees is high. Graduates are employed in the food industry in research and development, food process development, food safety, quality assurance, analytical sciences, and…",
+   "courses": [],
+   "curriculum": "https://sfs.wsu.edu/current-students/graduate/",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -8076,7 +8104,11 @@
     "sop": "Name the lab and a concrete thesis idea."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "The Department of Food Science and Technology supports graduate students through scholarships assistantships, fellowships, and travel and research grants.",
+   "courses": [],
+   "curriculum": "https://foodscience.tamu.edu/graduate-funding-opportunities/",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -8175,7 +8207,11 @@
     "sop": "Name the lab and a concrete thesis idea."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "The Food Science and Human Nutrition Department (FSHN) is one of the world’s largest combined academic programs where food science, nutritional sciences, and dietetics are all studied within one department.",
+   "courses": [],
+   "curriculum": "https://fshn.ifas.ufl.edu/prospective-students/graduate-admissions",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -8612,7 +8648,11 @@
     "sop": "Analytical chemistry for food quality and authenticity (your FTIR–chemometrics paper)."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "The Department of Chemistry provides generous funding for qualified students, which is provided in the form of teaching assistantships, graduate assistantships, and a fellowship from the School of Graduate Studies.…",
+   "courses": [],
+   "curriculum": "https://www.mun.ca/chem/Future_Students/Future_Graduate_Students/Financial_Support/index.php",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -9756,7 +9796,11 @@
     "sop": "Analytical chemistry + chemometrics for complex natural matrices such as your plant-waste extracts."
    },
    "degree": "Both",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://miamioh.edu/cas/graduate-programs/chemistry-biochemistry",
+   "robot": true
   },
   {
    "level": "University",
@@ -10941,7 +10985,11 @@
    "topics": [],
    "opens": "Open now",
    "result": "By 17 March 2027",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://admissions.kaust.edu.sa/fees-funding",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -11045,7 +11093,11 @@
    ],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "Industrial PhD: Development of functional and sustainable foods using ingredients extracted from microalgae: consumer acceptance and the effect of consumption on the microbiota in healthy aging.",
+   "courses": [],
+   "curriculum": "https://euraxess.ec.europa.eu/jobs/488344",
+   "robot": true
   },
   {
    "level": "Central",
@@ -11904,7 +11956,11 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": false
+   "prof": false,
+   "about": "Pursuing graduate work in chemistry at TCU combines the best of both worlds. You can work on problems of contemporary interest — from medicine to materials science — in a setting that allows for intimate mentorship…",
+   "courses": [],
+   "curriculum": "https://cse.tcu.edu/chemistry/graduate-programs/index.php",
+   "robot": true
   },
   {
    "level": "University",
@@ -12003,7 +12059,11 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": false
+   "prof": false,
+   "about": "Department Requirements: A Bachelor’s degree is required and your major need not be chemistry, though a significant background in chemistry is expected. Admission to our graduate program requires an undergraduate GPA…",
+   "courses": [],
+   "curriculum": "https://www.chem.colostate.edu/graduate-students/apply-to-csu/",
+   "robot": true
   },
   {
    "level": "University",
@@ -12104,7 +12164,11 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://gradprogram.chem.byu.edu/graduate-program/frequently-asked-questions",
+   "robot": true
   },
   {
    "level": "University",
@@ -12204,7 +12268,11 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": false
+   "prof": false,
+   "about": "Can I receive a waiver of the application fee? Georgia Tech is committed to excellence and diversity within the PhD applicant pool. The School of Chemistry and Biochemistry will consider application fee waivers for…",
+   "courses": [],
+   "curriculum": "https://chemistry.gatech.edu/graduate-program-faq",
+   "robot": true
   },
   {
    "level": "University",
@@ -12303,7 +12371,11 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": false
+   "prof": false,
+   "about": "The Ph.D. in ChemistryOur graduate program is focused on research in the chemical sciences. The goal of our program is to train graduate students to apply modern tools and techniques in chemistry, develop creative…",
+   "courses": [],
+   "curriculum": "https://www.chem.iastate.edu/admissions",
+   "robot": true
   },
   {
    "level": "University",
@@ -12404,7 +12476,11 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://chemistry.utdallas.edu/graduates/graduates-faq/",
+   "robot": true
   },
   {
    "level": "University",
@@ -12504,7 +12580,11 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": false
+   "prof": false,
+   "about": "Answers to general questions about the application process for graduate school in the Chemistry and Biochemistry department at the University of Delaware.",
+   "courses": [],
+   "curriculum": "https://www.udel.edu/academics/colleges/cas/units/departments/chem-biochem/graduate-programs/faq/",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -13018,7 +13098,11 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": false
+   "prof": false,
+   "about": "Over 95% of the graduate students in DNS receive some form of financial support for their graduate studies. Nutritional Sciences graduate students commonly are supported by one or more of the sources of funding…",
+   "courses": [],
+   "curriculum": "https://nutrsci.illinois.edu/admissions/financial-support",
+   "robot": true
   },
   {
    "level": "University",
@@ -13544,7 +13628,11 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://www.phdscanner.com/phd-vacancies/standard/discipline/Chemistry-(Organic,-Inorganic)",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -14178,7 +14266,11 @@
    "topics": [],
    "opens": "Open now",
    "result": "By mid-July 2027",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://edu.unideb.hu/page.php?id=453",
+   "robot": true
   },
   {
    "level": "Central",
@@ -14281,7 +14373,11 @@
    "topics": [],
    "opens": "Open now",
    "result": "By mid-July 2027",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://elte.hu/en/node/318671",
+   "robot": true
   },
   {
    "level": "Central",
@@ -14385,6 +14481,111 @@
    "opens": "Open now",
    "result": "By mid-July 2027",
    "prof": false
+  },
+  {
+   "id": "auto-c31f388d92",
+   "auto": true,
+   "found": "2026-12-27",
+   "degree": "MS",
+   "prof": false,
+   "level": "University",
+   "type": "Found automatically",
+   "name": "Portugal – Master Position in Plant-Based Food Biotechnology at UCP",
+   "short": "Portugal – Master Position in Plant-Based Food Biotechnology at UCP",
+   "region": "Europe",
+   "country": "Portugal",
+   "flags": [
+    "PT"
+   ],
+   "hosts": "With Prof. Doutora Manuela Pintado · Source: PhDFinder (food)",
+   "duration": "See the advert",
+   "intake": "01 February 2027",
+   "deadline": "2027-01-10",
+   "dateStatus": "confirmed",
+   "deadlineTime": "",
+   "fields": [
+    "Biotech",
+    "Nutrition",
+    "Agriculture"
+   ],
+   "funding": {
+    "level": "Full",
+    "tuition": "Confirm on the advert",
+    "stip": {
+     "amt": null,
+     "cur": "EUR",
+     "per": "month",
+     "note": "Advert mentions: €1,359.64 per month"
+    },
+    "travel": "Not stated",
+    "housing": "Not stated",
+    "insurance": "Not stated",
+    "total": "Advert mentions: €1,359.64 per month. Confirm that tuition and living costs are both covered."
+   },
+   "english": {
+    "text": "See the advert",
+    "ielts": null,
+    "moi": null
+   },
+   "fee": {
+    "free": null,
+    "text": "See the advert"
+   },
+   "bd": {
+    "eligible": null,
+    "note": "Confirm on the advert"
+   },
+   "second": {
+    "ok": null,
+    "note": "Confirm on the advert"
+   },
+   "apply": "https://coff.ee/phdfinder",
+   "official": "https://coff.ee/phdfinder",
+   "listing": "https://phdfinder.com/2026/12/25/portugal-master-position-in-plant-based-food-biotechnology-at-ucp/",
+   "src": [
+    {
+     "t": "University advert",
+     "u": "https://coff.ee/phdfinder"
+    },
+    {
+     "t": "PhDFinder (food)",
+     "u": "https://phdfinder.com/2026/12/25/portugal-master-position-in-plant-based-food-biotechnology-at-ucp/"
+    }
+   ],
+   "verify": {
+    "level": "Candidate (found automatically)",
+    "checked": "2026-12-27",
+    "note": "Found by the automatic finder. No person has checked it yet, so read the advert first."
+   },
+   "cautions": [
+    "Found automatically: confirm funding, deadline and eligibility on the advert."
+   ],
+   "docs": [
+    "CV + publication list",
+    "Motivation letter for this project",
+    "Transcripts and degree certificates",
+    "2 referee contacts",
+    "IELTS report"
+   ],
+   "fit": {
+    "score": 97,
+    "comp": "High",
+    "why": [
+     "Protein extraction and ingredients, close to your lab work",
+     "Related to your chemistry and food background",
+     "Extraction, enzymes or fermentation, close to your lab work"
+    ],
+    "gaps": [],
+    "plan": [
+     "Read the full advert.",
+     "Email the professor with a short, specific question."
+    ],
+    "sop": "—"
+   },
+   "about": "",
+   "courses": [],
+   "curriculum": "https://coff.ee/phdfinder",
+   "robot": true
   },
   {
    "id": "auto-624fd880dd",
@@ -14527,51 +14728,47 @@
   {
    "name": "EURAXESS (food)",
    "ok": true,
-   "items": 20
+   "items": 10
   },
   {
    "name": "EURAXESS (food chemistry)",
    "ok": true,
-   "items": 20
+   "items": 10
   },
   {
    "name": "EURAXESS (analytical chemistry)",
    "ok": true,
-   "items": 20
+   "items": 10
   },
   {
    "name": "EURAXESS (food engineering)",
    "ok": true,
-   "items": 20
+   "items": 10
   },
   {
    "name": "EURAXESS (functional food)",
    "ok": true,
-   "items": 20
+   "items": 10
   },
   {
    "name": "EURAXESS (by-product valorisation)",
-   "ok": false,
-   "items": 0,
-   "note": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 10
   },
   {
    "name": "EURAXESS (mass spectrometry)",
-   "ok": false,
-   "items": 0,
-   "note": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 10
   },
   {
    "name": "EURAXESS (fermentation food)",
-   "ok": false,
-   "items": 0,
-   "note": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 10
   },
   {
    "name": "EURAXESS (nutrition PhD)",
-   "ok": false,
-   "items": 0,
-   "note": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 10
   },
   {
    "name": "Aarhus University",
@@ -14880,6 +15077,11 @@
   }
  ],
  "changed_pages": [
+  {
+   "name": "KAIST (MS or PhD)",
+   "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
+   "hint": "closed from 12 PM ~ 1PM) | Korean Standard Time (UTC+09:00) Address : #110, E 16-1 (YANG Boon S"
+  },
   {
    "name": "PhD · Teagasc Walsh Scholars",
    "url": "https://teagasc.ie/about/research-innovation/the-walsh-scholars-programme/",

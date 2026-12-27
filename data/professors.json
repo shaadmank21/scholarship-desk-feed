@@ -119,6 +119,33 @@
   "cc": "GR"
  },
  {
+  "id": "A5001868970",
+  "topics": [
+   "LC-MS and food analysis"
+  ],
+  "papers": [
+   {
+    "t": "Combined SPME—GC × GC–MS Volatilomics and UHPLC–HRMS Metabolomics Data Fusion Provides a Multidimensional Fingerprinting and Discrimination of White Garlic From the Piacenza Region",
+    "u": "https://doi.org/10.1111/1750-3841.70601",
+    "y": 2025
+   },
+   {
+    "t": "Metabolomics and chemometrics: The next-generation analytical toolkit for the evaluation of food quality and authenticity",
+    "u": "https://doi.org/10.1016/j.tifs.2024.104481",
+    "y": 2024
+   },
+   {
+    "t": "Exploring the bioaccessibility of polyphenols and glucosinolates from Brassicaceae microgreens by combining metabolomics profiling and computational chemometrics",
+    "u": "https://doi.org/10.1016/j.foodchem.2024.139565",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Luigi Lucini",
+  "inst": "Università Cattolica del Sacro Cuore",
+  "cc": "IT"
+ },
+ {
   "id": "A5033066083",
   "topics": [
    "By-product valorisation"
@@ -601,5 +628,159 @@
   "name": "Stephan Seifert",
   "inst": "Universität Hamburg",
   "cc": "DE"
+ },
+ {
+  "id": "A5001384764",
+  "topics": [
+   "LC-MS and food analysis"
+  ],
+  "papers": [
+   {
+    "t": "SPME-GC–MS and chemometrics for coffee characterization, classification and authentication",
+    "u": "https://doi.org/10.1016/j.microc.2025.113771",
+    "y": 2025
+   },
+   {
+    "t": "An FIA-MS Method for Rapid Coffee Adulteration Detection: A Comparative Study with a Non-Targeted LC-MS Approach",
+    "u": "https://doi.org/10.3390/foods14172931",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Óscar Núñez",
+  "inst": "Generalitat de Catalunya",
+  "cc": "ES"
+ },
+ {
+  "id": "A5048393080",
+  "topics": [
+   "LC-MS and food analysis"
+  ],
+  "papers": [
+   {
+    "t": "Rapid determination of alprazolam in gin tonic cocktails based on the coupling of IR spectroscopy and chemometrics: A feasibility study",
+    "u": "https://doi.org/10.1016/j.vibspec.2024.103651",
+    "y": 2024
+   },
+   {
+    "t": "A novel and simple method based on the chemometric treatment of UV–visible spectra of acetonitrile extracts to detect plant-derived adulterants in saffron (Crocus sativus L.)",
+    "u": "https://doi.org/10.1016/j.jfca.2024.106973",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Angelo Antonio D’Archivio",
+  "inst": "University of L'Aquila",
+  "cc": "IT"
+ },
+ {
+  "id": "A5059684811",
+  "topics": [
+   "LC-MS and food analysis"
+  ],
+  "papers": [
+   {
+    "t": "Rapid Classification and Differentiation of Sepsis-Related Pathogens Using FT-IR Spectroscopy",
+    "u": "https://doi.org/10.3390/microorganisms12071415",
+    "y": 2024
+   },
+   {
+    "t": "Mind your Ps and Qs – Caveats in metabolomics data analysis",
+    "u": "https://doi.org/10.1016/j.trac.2024.118064",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Royston Goodacre",
+  "inst": "University of Liverpool",
+  "cc": "GB"
+ },
+ {
+  "id": "A5024014610",
+  "topics": [
+   "LC-MS and food analysis"
+  ],
+  "papers": [
+   {
+    "t": "Transforming food authenticity testing by the exploitation of a machine learning – Data fusion approach: a tea case study",
+    "u": "https://doi.org/10.1016/j.foodchem.2026.148302",
+    "y": 2026
+   },
+   {
+    "t": "A combined elementomics, metabolomics, and chemometrics approach as tools to identify the geographic origins of black pepper",
+    "u": "https://doi.org/10.1016/j.foodchem.2025.145420",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Christopher Trevor Elliott",
+  "inst": "Queen's University Belfast",
+  "cc": "GB"
+ },
+ {
+  "id": "A5064116956",
+  "topics": [
+   "LC-MS and food analysis"
+  ],
+  "papers": [
+   {
+    "t": "Artificial intelligence decision making tools in food metabolomics: Data fusion unravels synergies within the hazelnut (Corylus avellana L.) metabolome and improves quality prediction",
+    "u": "https://doi.org/10.1016/j.foodres.2024.114873",
+    "y": 2024
+   },
+   {
+    "t": "Boosting comprehensive two-dimensional chromatography with artificial intelligence: Application to food-omics",
+    "u": "https://doi.org/10.1016/j.trac.2024.117669",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Chiara Emilia Irma Cordero",
+  "inst": "University of Turin",
+  "cc": "IT"
+ },
+ {
+  "id": "A5049082763",
+  "topics": [
+   "LC-MS and food analysis"
+  ],
+  "papers": [
+   {
+    "t": "Characterization, differentiation, and adulteration detection of peppermint essential oil: An NMR approach",
+    "u": "https://doi.org/10.1016/j.jpba.2025.116941",
+    "y": 2025
+   },
+   {
+    "t": "Microscopy, HPTLC, and LC-DAD-Q-ToF validation of nut-based weight-loss dietary supplements, Aleurites moluccanus (candlenut) and Bertholletia excelsa (Brazil nut)",
+    "u": "https://doi.org/10.1080/19440049.2024.2334309",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Ikhlas Ahmed Khan",
+  "inst": "University of Mississippi",
+  "cc": "US"
+ },
+ {
+  "id": "A5019076569",
+  "topics": [
+   "LC-MS and food analysis"
+  ],
+  "papers": [
+   {
+    "t": "Exposure to Structurally Related Organophosphate Esters Elicits Distinct Metabolomic Perturbations in Daphnia magna",
+    "u": "https://doi.org/10.1002/tox.70169",
+    "y": 2026
+   },
+   {
+    "t": "Metabolomic-Based Comparison of Daphnia magna and Japanese Medaka Responses After Exposure to Acetaminophen, Diclofenac, and Ibuprofen",
+    "u": "https://doi.org/10.1002/etc.5876",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Myrna J. Simpson",
+  "inst": "University of Toronto",
+  "cc": "CA"
  }
 ]

@@ -1,5 +1,106 @@
 [
  {
+  "id": "auto-c31f388d92",
+  "auto": true,
+  "found": "2026-12-27",
+  "degree": "MS",
+  "prof": false,
+  "level": "University",
+  "type": "Found automatically",
+  "name": "Portugal – Master Position in Plant-Based Food Biotechnology at UCP",
+  "short": "Portugal – Master Position in Plant-Based Food Biotechnology at UCP",
+  "region": "Europe",
+  "country": "Portugal",
+  "flags": [
+   "PT"
+  ],
+  "hosts": "With Prof. Doutora Manuela Pintado · Source: PhDFinder (food)",
+  "duration": "See the advert",
+  "intake": "01 February 2027",
+  "deadline": "2027-01-10",
+  "dateStatus": "confirmed",
+  "deadlineTime": "",
+  "fields": [
+   "Biotech",
+   "Nutrition",
+   "Agriculture"
+  ],
+  "funding": {
+   "level": "Full",
+   "tuition": "Confirm on the advert",
+   "stip": {
+    "amt": null,
+    "cur": "EUR",
+    "per": "month",
+    "note": "Advert mentions: €1,359.64 per month"
+   },
+   "travel": "Not stated",
+   "housing": "Not stated",
+   "insurance": "Not stated",
+   "total": "Advert mentions: €1,359.64 per month. Confirm that tuition and living costs are both covered."
+  },
+  "english": {
+   "text": "See the advert",
+   "ielts": null,
+   "moi": null
+  },
+  "fee": {
+   "free": null,
+   "text": "See the advert"
+  },
+  "bd": {
+   "eligible": null,
+   "note": "Confirm on the advert"
+  },
+  "second": {
+   "ok": null,
+   "note": "Confirm on the advert"
+  },
+  "apply": "https://coff.ee/phdfinder",
+  "official": "https://coff.ee/phdfinder",
+  "listing": "https://phdfinder.com/2026/12/25/portugal-master-position-in-plant-based-food-biotechnology-at-ucp/",
+  "src": [
+   {
+    "t": "University advert",
+    "u": "https://coff.ee/phdfinder"
+   },
+   {
+    "t": "PhDFinder (food)",
+    "u": "https://phdfinder.com/2026/12/25/portugal-master-position-in-plant-based-food-biotechnology-at-ucp/"
+   }
+  ],
+  "verify": {
+   "level": "Candidate (found automatically)",
+   "checked": "2026-12-27",
+   "note": "Found by the automatic finder. No person has checked it yet, so read the advert first."
+  },
+  "cautions": [
+   "Found automatically: confirm funding, deadline and eligibility on the advert."
+  ],
+  "docs": [
+   "CV + publication list",
+   "Motivation letter for this project",
+   "Transcripts and degree certificates",
+   "2 referee contacts",
+   "IELTS report"
+  ],
+  "fit": {
+   "score": 97,
+   "comp": "High",
+   "why": [
+    "Protein extraction and ingredients, close to your lab work",
+    "Related to your chemistry and food background",
+    "Extraction, enzymes or fermentation, close to your lab work"
+   ],
+   "gaps": [],
+   "plan": [
+    "Read the full advert.",
+    "Email the professor with a short, specific question."
+   ],
+   "sop": "—"
+  }
+ },
+ {
   "id": "auto-624fd880dd",
   "auto": true,
   "found": "2026-12-27",
