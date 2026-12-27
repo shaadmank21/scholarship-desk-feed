@@ -13,6 +13,9 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: desk-update
+
 jobs:
   build:
     runs-on: ubuntu-latest
