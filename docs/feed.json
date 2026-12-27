@@ -14539,14 +14539,10 @@
     "ok": null,
     "note": "Confirm on the advert"
    },
-   "apply": "https://coff.ee/phdfinder",
-   "official": "https://coff.ee/phdfinder",
+   "apply": "https://phdfinder.com/2026/12/25/portugal-master-position-in-plant-based-food-biotechnology-at-ucp/",
+   "official": "https://phdfinder.com/2026/12/25/portugal-master-position-in-plant-based-food-biotechnology-at-ucp/",
    "listing": "https://phdfinder.com/2026/12/25/portugal-master-position-in-plant-based-food-biotechnology-at-ucp/",
    "src": [
-    {
-     "t": "University advert",
-     "u": "https://coff.ee/phdfinder"
-    },
     {
      "t": "PhDFinder (food)",
      "u": "https://phdfinder.com/2026/12/25/portugal-master-position-in-plant-based-food-biotechnology-at-ucp/"
@@ -14581,11 +14577,7 @@
      "Email the professor with a short, specific question."
     ],
     "sop": "—"
-   },
-   "about": "",
-   "courses": [],
-   "curriculum": "https://coff.ee/phdfinder",
-   "robot": true
+   }
   },
   {
    "id": "auto-624fd880dd",

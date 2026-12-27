@@ -161,7 +161,7 @@ def degree(title, text):
 
 
 AGGREGATORS = r"phdfinder|agristok|researchersjob|opportunitiesforyouth|scholaridea|vacancyedu|opportunitiescorners|scholars4dev|opportunitydesk|phdscanner|applykite|euraxess"
-NOT_ADVERT = r"facebook|twitter|x\.com|linkedin|instagram|youtube|t\.me|telegram|whatsapp|google|pinterest|wordpress|gravatar|doubleclick|w3\.org|schema\.org|cloudflare|partner\.|affiliat|fintiba|expatrio|mawista|coracle|amazon|amzn|grammarly|wise\.com|preply|udemy|coursera|patreon|paypal|buymeacoffee"   # adverts and shops, never the university
+NOT_ADVERT = r"facebook|twitter|x\.com|linkedin|instagram|youtube|t\.me|telegram|whatsapp|google|pinterest|wordpress|gravatar|doubleclick|w3\.org|schema\.org|cloudflare|partner\.|affiliat|fintiba|expatrio|mawista|coracle|amazon|amzn|grammarly|wise\.com|preply|udemy|coursera|patreon|paypal|buymeacoffee|coff\.ee|ko-fi"   # adverts and shops, never the university
 
 
 def original_advert(page, url):
@@ -169,11 +169,12 @@ def original_advert(page, url):
     here, best = urllib.parse.urlparse(url).netloc.replace("www.", ""), None
     for x in links(page, url, 3):
         host = urllib.parse.urlparse(x["url"]).netloc.lower()
-        if here in host or re.search(NOT_ADVERT + "|" + AGGREGATORS, host) or len(urllib.parse.urlparse(x["url"]).path) < 4:
+        if here.split(".")[0] in x["url"].lower() or re.search(NOT_ADVERT + "|" + AGGREGATORS, host) or len(urllib.parse.urlparse(x["url"]).path) < 4:
             continue
         if re.search(r"(?i)original|official|apply|advert|vacancy|application|position|more information", x["title"] + " " + x["url"]):
             return x["url"]
-        best = best or x["url"]
+        if re.search(r"uni|\.edu|\.ac\.|jobs?\b|career|recruit|varbi|reachmee|jobbnorge|hr-manager|academictransfer", host):
+            best = best or x["url"]
     return best
 
 
