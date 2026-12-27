@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T11:29:10Z",
+ "generated": "2026-12-27T11:38:07Z",
  "records": [
   {
    "level": "Central",
@@ -106,7 +106,10 @@
     "sop": "Frame the second master's as moving from lab-scale valorisation research to industrial product design and launch."
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://www.fipdes.eu/?Scholarships-160"
   },
   {
    "level": "Central",
@@ -210,7 +213,10 @@
     "sop": "Agricultural by-product valorisation in Bangladesh → scalable bio-based processes in Europe."
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "Partner of AgroParisTech From October 1 to December 31, 2026. Apply to PlantHealth (in English)",
+   "courses": [],
+   "curriculum": "https://agroparistech.fr/en/news/erasmus-mundus-masters-programs-applications-are-now-open"
   },
   {
    "level": "Central",
@@ -314,7 +320,10 @@
     "sop": "From chemometric food authentication and ML process models to AI-driven molecular design of functional food bioactives."
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "Applications are open until March 15, 2027 ! https://masterchemoinfo.u-strasbg.f...",
+   "courses": [],
+   "curriculum": "https://masterchemoinfo.u-strasbg.fr/en/news"
   },
   {
    "level": "Central",
@@ -421,7 +430,10 @@
     "sop": "Sustainable food chains: from Bangladeshi agro-waste to Central European food technology."
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "Joint Master degree study \"Sustainability in Agriculture, Food Production and Food Technology in the Danube Region\" (Danube AgriFood Master – DAFM) focuses on sustainable development as competent...",
+   "courses": [],
+   "curriculum": "https://agrifoodmaster.eu/index.html"
   },
   {
    "level": "Central",
@@ -1658,7 +1670,10 @@
     "sop": "Rapid, validated analytical methods for food authenticity in emerging economies."
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "2. Be prepared to take an online calculation test at the beginning of February. The problems in the test include the following: calculations of moles and percentages based on molecular formula and weighing data,…",
+   "courses": [],
+   "curriculum": "https://ut.ee/en/curriculum/excellence-analytical-chemistry"
   },
   {
    "level": "Central",
@@ -1869,7 +1884,10 @@
    "degree": "MS",
    "opens": "Open now",
    "result": "By mid-July 2027",
-   "prof": false
+   "prof": false,
+   "about": "The aim of the training is the education of food safety and quality engineers obtaining a master degree, who can apply their microbiological, molecular biological, toxicological and analytical chemical knowledge to…",
+   "courses": [],
+   "curriculum": "https://foodscience.uni-mate.hu/msc-in-food-safety-and-quality-engineering"
   },
   {
    "level": "Central",
@@ -2089,7 +2107,10 @@
    "degree": "MS",
    "opens": "Open now",
    "result": "By mid-July 2027",
-   "prof": false
+   "prof": false,
+   "about": "University of Szeged, MSc, Food Science and Technology Engineering, Szeged, Master of Science, 4 semesters, English",
+   "courses": [],
+   "curriculum": "https://apply.stipendiumhungaricum.hu/courses/course/1734"
   },
   {
    "level": "Central",
@@ -5810,7 +5831,10 @@
     "sop": "Research plan continuing sweet-potato-leaf fibre bioactivity with Japanese functional-food (FOSHU) science."
    },
    "degree": "Both",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://www.bd.emb-japan.go.jp/itpr_ja/00_000706.html"
   },
   {
    "level": "University",
@@ -5918,7 +5942,10 @@
     "sop": "Digital agriculture tools for postharvest quality in South Asia."
    },
    "degree": "Both",
-   "prof": false
+   "prof": false,
+   "about": "The Shikoku Education Consortium (SISEC), has been established under an integrated concept shared by the three graduate schools of agriculture of Ehime, Kagawa and Kochi Universities, in Shikoku, Japan. The SISEC…",
+   "courses": [],
+   "curriculum": "https://www.agr.ehime-u.ac.jp/en/graduate/special"
   },
   {
    "level": "University",
@@ -8577,7 +8604,10 @@
     "sop": "Bioactive recovery from agricultural by-products and its health effects."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "Our graduate program provides an advanced education with the goal of preparing students for a career in research or other STEM disciplines. We offer MSc and PhD programs, and many of our MSc students successfully…",
+   "courses": [],
+   "curriculum": "https://mun.ca/become/graduate/programs-and-courses/biochemistry/"
   },
   {
    "level": "Professor/Lab",
@@ -9816,7 +9846,10 @@
    ],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "Do you care about the sustainability of our food system? Do you want to contribute to sustainable processing of food side streams into nutritious and functional protein ingredients?",
+   "courses": [],
+   "curriculum": "https://www.wur.nl/en/vacancy/phd-sustainable-protein-fractionation"
   },
   {
    "level": "Professor/Lab",
@@ -9928,7 +9961,10 @@
    ],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "During your application, you will only share the personal data necessary to assess your suitability and for us to contact you. We feel it is important that you are aware of what we will be doing with your personal…",
+   "courses": [],
+   "curriculum": "https://www.wur.nl/en/jobs/vacancies.htm"
   },
   {
    "level": "Professor/Lab",
@@ -10032,7 +10068,10 @@
    ],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "The position is in the Fundamentals of Food Engineering group, which is a part of the Division of Food and Pharma. The group strives to combine theory, modelling and experimental techniques to understand food…",
+   "courses": [],
+   "curriculum": "https://euraxess.ec.europa.eu/jobs/487487"
   },
   {
    "level": "Professor/Lab",
@@ -10137,7 +10176,10 @@
    ],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://phd.tech.au.dk/for-applicants/apply-here"
   },
   {
    "level": "Professor/Lab",
@@ -10244,7 +10286,10 @@
    ],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://su.varbi.com/"
   },
   {
    "level": "Professor/Lab",
@@ -10446,7 +10491,10 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://teagasc.ie/about/research-innovation/the-walsh-scholars-programme/"
   },
   {
    "level": "Central",
@@ -11067,7 +11115,10 @@
    ],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "Yes. Most students are offered admission into the Food Science Graduate Program with a research assistantship or fellowship.",
+   "courses": [],
+   "curriculum": "https://ag.purdue.edu/department/foodsci/grad-faq.html"
   },
   {
    "level": "Professor/Lab",
@@ -11495,7 +11546,10 @@
    ],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://manoa.hawaii.edu/ctahr/nutritionPhD/faculty/name/zhi-yang"
   },
   {
    "level": "University",
@@ -12396,7 +12450,10 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://www.applykite.com/positions/funded-phd-positions-in-protein-chemistry-and-food-science-at-purdue-university-vh1e0jf2jn"
   },
   {
    "level": "Professor/Lab",
@@ -12495,7 +12552,10 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://www.applykite.com/positions/phd-in-food-science-and-food-processing-at-washington-state-university-grnk7twgdr"
   },
   {
    "level": "Professor/Lab",
@@ -12594,7 +12654,10 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://www.applykite.com/positions/fully-funded-phd-in-food-science-food-chemistry-and-protein-chemistry-tlxzcnpwjr"
   },
   {
    "level": "University",
@@ -13382,7 +13445,10 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://www.phdscanner.com/opportunities/phd-vacancies-wageningen-university-and-research-netherlands-phd-on-fungal-transformation-of-oilseed-press-cakes-into-consumer-foods-b1cf709c-39f3-4048-9357-2a7bebcec56e"
   },
   {
    "level": "Professor/Lab",
@@ -13681,7 +13747,10 @@
    "topics": [],
    "opens": "Open now",
    "result": "By mid-July 2027",
-   "prof": false
+   "prof": false,
+   "about": "Hungarian University of Agriculture and Life Sciences (MATE), PHD, Doctoral School of Agricultural and Food Sciences [Agricultural Science] (Food sciences) (Budapest), Budapest, Doctoral (PhD), 8 s...",
+   "courses": [],
+   "curriculum": "https://apply.stipendiumhungaricum.hu/courses/course/891-phd-doctoral-school-food-sciences"
   },
   {
    "level": "Central",
@@ -13785,7 +13854,10 @@
    "topics": [],
    "opens": "Open now",
    "result": "By mid-July 2027",
-   "prof": false
+   "prof": false,
+   "about": "Faculty: Agricultural and Food Sciences and Environmental Management Starting date: September / February Duration: 8 semesters Language requirements: English language proficiency (TOEFL 547 /IELTS 6.0 /oral…",
+   "courses": [],
+   "curriculum": "https://edu.unideb.hu/p/doctoral-school-of-nutrition-and-food-sciences"
   },
   {
    "level": "Central",
@@ -14191,7 +14263,10 @@
      "Email hanne.kristensen@food.au.dk with a short, specific question."
     ],
     "sop": "—"
-   }
+   },
+   "about": "Applicants are invited for a PhD fellowship/scholarship at Graduate School of Technical Sciences, Aarhus University, Denmark, within the Food Science programme. The position is available from 1 February 2027 or…",
+   "courses": [],
+   "curriculum": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/valorizing-insect-frass-as-biobased-inputs-in-vegetable-production"
   }
  ],
  "sources": [
@@ -14204,13 +14279,13 @@
    "name": "PhDFinder (food)",
    "ok": false,
    "items": 0,
-   "note": "undefined entity: line 35, column 0"
+   "note": "not well-formed (invalid token): line 113, column 51"
   },
   {
    "name": "PhDFinder (analytical chemistry)",
    "ok": false,
    "items": 0,
-   "note": "undefined entity: line 35, column 0"
+   "note": "not well-formed (invalid token): line 113, column 51"
   },
   {
    "name": "Agristok",
@@ -14258,19 +14333,52 @@
    "items": 10
   },
   {
-   "name": "PhDScanner (food)",
+   "name": "EURAXESS (food engineering)",
    "ok": true,
-   "items": 0
+   "items": 10
+  },
+  {
+   "name": "EURAXESS (functional food)",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "EURAXESS (by-product valorisation)",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "EURAXESS (mass spectrometry)",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "EURAXESS (fermentation food)",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "EURAXESS (nutrition PhD)",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "PhDScanner (food)",
+   "ok": false,
+   "items": 0,
+   "note": "the site opened, but shows no openings to a robot"
   },
   {
    "name": "PhDScanner (chemistry)",
-   "ok": true,
-   "items": 0
+   "ok": false,
+   "items": 0,
+   "note": "the site opened, but shows no openings to a robot"
   },
   {
    "name": "Wageningen University",
-   "ok": true,
-   "items": 0
+   "ok": false,
+   "items": 0,
+   "note": "the site opened, but shows no openings to a robot"
   },
   {
    "name": "Aarhus University",
@@ -14279,8 +14387,9 @@
   },
   {
    "name": "University of Copenhagen",
-   "ok": true,
-   "items": 0
+   "ok": false,
+   "items": 0,
+   "note": "the site opened, but shows no openings to a robot"
   },
   {
    "name": "Lund University",
@@ -14293,43 +14402,22 @@
    "items": 37
   },
   {
-   "name": "Academic Positions (food)",
-   "ok": false,
-   "items": 0,
-   "note": "HTTP Error 403: Forbidden"
-  },
-  {
-   "name": "Academic Positions (chemistry)",
-   "ok": false,
-   "items": 0,
-   "note": "HTTP Error 403: Forbidden"
-  },
-  {
    "name": "PhDScanner (Wageningen)",
-   "ok": true,
-   "items": 0
+   "ok": false,
+   "items": 0,
+   "note": "the site opened, but shows no openings to a robot"
   },
   {
    "name": "PhDScanner (Denmark)",
-   "ok": true,
-   "items": 0
-  },
-  {
-   "name": "ApplyKite (USA professors)",
    "ok": false,
    "items": 0,
-   "note": "HTTP Error 403: Forbidden"
-  },
-  {
-   "name": "ApplyKite (Germany)",
-   "ok": false,
-   "items": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "note": "the site opened, but shows no openings to a robot"
   },
   {
    "name": "AcademicTransfer (Netherlands)",
-   "ok": true,
-   "items": 0
+   "ok": false,
+   "items": 0,
+   "note": "the site opened, but shows no openings to a robot"
   },
   {
    "name": "Nature Careers",
@@ -14550,14 +14638,14 @@
  ],
  "changed_pages": [
   {
-   "name": "GKS Embassy Track",
-   "url": "https://www.studyinkorea.go.kr/",
-   "hint": "close Why Korea More / Less The Appeal of Korea High-Quality Education Various Scholarship Oppo"
-  },
-  {
    "name": "KAIST (MS or PhD)",
    "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
    "hint": "closed from 12 PM ~ 1PM) | Korean Standard Time (UTC+09:00) Address : #110, E 16-1 (YANG Boon S"
+  },
+  {
+   "name": "PhD · Teagasc Walsh Scholars",
+   "url": "https://teagasc.ie/about/research-innovation/the-walsh-scholars-programme/",
+   "hint": ""
   }
  ],
  "link_status": {

@@ -1,5 +1,91 @@
 [
  {
+  "id": "A5056818722",
+  "topics": [
+   "Functional foods and bioactives"
+  ],
+  "papers": [
+   {
+    "t": "Arugula leaf nanovesicles as sustainable food ingredient: processing, stability, and bioavailability",
+    "u": "https://doi.org/10.1186/s43014-025-00353-w",
+    "y": 2026
+   },
+   {
+    "t": "Investigation of soluble and immobilized enzymatic caseinate hydrolysates: focus on peptidomic profile and bio-functional analysis",
+    "u": "https://doi.org/10.1016/j.foodchem.2026.152510",
+    "y": 2026
+   },
+   {
+    "t": "Multifunctional Biological Activity Assessment of Plant-Derived Nanovesicles from Arugula Leaves: In Vitro and In Vivo Studies",
+    "u": "https://doi.org/10.3390/antiox14121421",
+    "y": 2025
+   },
+   {
+    "t": "Olive (Olea europaea L.) Seed as New Source of Cholesterol-Lowering Bioactive Peptides: Elucidation of Their Mechanism of Action in HepG2 Cells and Their Trans-Epithelial Transport in Differentiated C",
+    "u": "https://doi.org/10.3390/nu16030371",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Carmen Lammi",
+  "inst": "University of Milan",
+  "cc": "IT"
+ },
+ {
+  "id": "A5028879715",
+  "topics": [
+   "Functional foods and bioactives"
+  ],
+  "papers": [
+   {
+    "t": "Nutraceutical potential of quinoa: Biological activities, mechanisms and evidence for functional food development",
+    "u": "https://doi.org/10.1016/j.frintr.2026.100050",
+    "y": 2026
+   },
+   {
+    "t": "Winged bean: From underutilized legume to multi-utility crop- nutritional, phytochemical, industrial, and functional perspectives for global food security and sustainability",
+    "u": "https://doi.org/10.1016/j.afres.2025.101417",
+    "y": 2025
+   },
+   {
+    "t": "Bioactive landscape and therapeutic potential of Job’s Tears (Coix lachryma-jobi L.) seeds: A comprehensive review of phytochemistry, pharmacology, and industrial applications",
+    "u": "https://doi.org/10.1016/j.afres.2025.101108",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Amritbir Singh Riar",
+  "inst": "Forschungsinstitut für Biologischen Landbau",
+  "cc": "CH"
+ },
+ {
+  "id": "A5087731825",
+  "topics": [
+   "Functional foods and bioactives"
+  ],
+  "papers": [
+   {
+    "t": "Rosa rubiginosa L. Extract Rich in Bioactive Phenolics Possess Potent Anti‐Inflammatory, Antioxidant, Photoprotective, and Antimicrobial Biofunctional Activities",
+    "u": "https://doi.org/10.1002/cbdv.71418",
+    "y": 2026
+   },
+   {
+    "t": "In Vitro Antioxidant, Anti-Platelet and Anti-Inflammatory Natural Extracts of Amphiphilic Bioactives from Organic Watermelon Juice and Its By-Products",
+    "u": "https://doi.org/10.3390/metabo16010081",
+    "y": 2026
+   },
+   {
+    "t": "In Vitro Antioxidant, Antithrombotic and Anti-Inflammatory Activities of the Amphiphilic Bioactives Extracted from Avocado and Its By-Products",
+    "u": "https://doi.org/10.3390/antiox14020146",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Αλέξανδρος Τσούπρας",
+  "inst": "Democritus University of Thrace",
+  "cc": "GR"
+ },
+ {
   "id": "A5033066083",
   "topics": [
    "By-product valorisation"
@@ -86,5 +172,269 @@
   "name": "Ana Barros",
   "inst": "University of Trás-os-Montes and Alto Douro",
   "cc": "PT"
+ },
+ {
+  "id": "A5038795533",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Valorization of red beet peel through green extraction and carrier-driven microencapsulation for improved betalain stability",
+    "u": "https://doi.org/10.1016/j.foodchem.2025.147230",
+    "y": 2025
+   },
+   {
+    "t": "Comparative Evaluation of Ultrasonic, High Pressure, and Pulsed Electric Field Processing on the Extraction and Storage Stability of Betalains From Red Beet By‐Products",
+    "u": "https://doi.org/10.1111/1750-3841.70572",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Valérie Orsat",
+  "inst": "McGill University",
+  "cc": "CA"
+ },
+ {
+  "id": "A5026509039",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Upcycling for a sustainable food future: turning waste into high-value products for nutrition and health",
+    "u": "https://doi.org/10.26599/jfb.2026.95033434",
+    "y": 2026
+   },
+   {
+    "t": "Valorization of Camelina Seed Meal: Ethanolic Ammonium Hydroxide Extraction Coupled With Enzymatic Hydrolysis Enhances Protein Functionality",
+    "u": "https://doi.org/10.1111/1750-3841.71406",
+    "y": 2026
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Fereidoon Shahidi",
+  "inst": "Memorial University of Newfoundland",
+  "cc": "CA"
+ },
+ {
+  "id": "A5028306116",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "A Study on the Characteristics of By-Product Generation during Food Manufacturing and Processing: Apples, Pears, Korean Cabbage, and Radishes",
+    "u": "https://doi.org/10.3746/jkfn.2026.55.7.626",
+    "y": 2026
+   },
+   {
+    "t": "Evaluation of the Resource Utilization Value of Vegetable By-Products: Focus on Korean Cabbage and Radish",
+    "u": "https://doi.org/10.3746/jkfn.2025.54.8.647",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Ae‐Jin Choi",
+  "inst": "Rural Development Administration",
+  "cc": "KR"
+ },
+ {
+  "id": "A5019121848",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Green Extraction of Antioxidants from Hazelnut By-products Using Microwave-Assisted Extraction, Ultrasound-Assisted Extraction, and Pressurized Liquid Extraction",
+    "u": "https://doi.org/10.1007/s11947-025-03775-z",
+    "y": 2025
+   },
+   {
+    "t": "Microwave-assisted extraction of valuable phenolics from sunflower pomace with natural deep eutectic solvents and food applications of the extracts",
+    "u": "https://doi.org/10.1007/s13399-024-05942-2",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Reşat Apak",
+  "inst": "Istanbul University-Cerrahpaşa",
+  "cc": "TR"
+ },
+ {
+  "id": "A5054789801",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Valorization of legume by-products in functional formulations: phytochemicals and their simulated gastrointestinal fate",
+    "u": "https://doi.org/10.1039/d5fb00273g",
+    "y": 2025
+   },
+   {
+    "t": "From carotene-rich waste-to-food: Extraction, food applications, challenges and opportunities",
+    "u": "https://doi.org/10.1016/j.tifs.2024.104756",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Esra Çapanoğlu",
+  "inst": "Turkish Academy of Sciences",
+  "cc": "TR"
+ },
+ {
+  "id": "A5065680403",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Coffee by-products as functional food ingredients: bioactive compounds and health effects",
+    "u": "https://doi.org/10.25186/.v21i.2472",
+    "y": 2026
+   },
+   {
+    "t": "Plant‐derived food processing by-products as functional protein and fiber enrichers",
+    "u": "https://doi.org/10.24263/2304-974x-2026-15-3-6",
+    "y": 2026
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Ki Han Kwon",
+  "inst": "Kookmin University",
+  "cc": "KR"
+ },
+ {
+  "id": "A5076080892",
+  "topics": [
+   "Functional foods and bioactives"
+  ],
+  "papers": [
+   {
+    "t": "Enhancing the functional value of Andean food plants: Enzymatic production of γ-aminobutyric acid from tarwi, cañihua and quinoa real seeds’ proteins",
+    "u": "https://doi.org/10.1016/j.lwt.2025.117564",
+    "y": 2025
+   },
+   {
+    "t": "Functional characterisation of traditional Andean freeze-sun dried potato derivatives, Chuño and Tunta: Resistant starch, probiotic fermentation, and production of SCFA and GABA as bioactive metabolit",
+    "u": "https://doi.org/10.1016/j.foodchem.2025.147760",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Javier A. Linares‐Pastén",
+  "inst": "Lund University",
+  "cc": "SE"
+ },
+ {
+  "id": "A5082078587",
+  "topics": [
+   "Functional foods and bioactives"
+  ],
+  "papers": [
+   {
+    "t": "Plant extracts identified by in vitro high-content screening improve epithelial barrier function and attenuate oxidative and inflammatory stress",
+    "u": "https://doi.org/10.1016/j.prenap.2025.100226",
+    "y": 2025
+   },
+   {
+    "t": "Insulin-Mimetic Activity of Herbal Extracts Identified with Large-Scale Total Internal Reflection Fluorescence Microscopy",
+    "u": "https://doi.org/10.3390/nu16142182",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Julian Weghuber",
+  "inst": "University of Applied Sciences Upper Austria",
+  "cc": "AT"
+ },
+ {
+  "id": "A5061155886",
+  "topics": [
+   "Functional foods and bioactives"
+  ],
+  "papers": [
+   {
+    "t": "Mapping the global digital discourse on nutraceuticals: a two-year hashtag analysis of the X platform (formerly T witter)",
+    "u": "https://doi.org/10.2478/aspr-2026-0010",
+    "y": 2026
+   },
+   {
+    "t": "Exploring the innovation landscape of ginger: Insights from patent documentation analysis",
+    "u": "https://doi.org/10.1016/j.crbiot.2025.100299",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Atanas G. Atanasov",
+  "inst": "Danube Private University",
+  "cc": "AT"
+ },
+ {
+  "id": "A5015598652",
+  "topics": [
+   "Functional foods and bioactives"
+  ],
+  "papers": [
+   {
+    "t": "Microwave-assisted extraction of raspberry pomace phenolic compounds, and their bioaccessibility and bioactivity",
+    "u": "https://doi.org/10.1016/j.foodchem.2025.143641",
+    "y": 2025
+   },
+   {
+    "t": "Development of Cytisus Flower Extracts with Antioxidant and Anti-Inflammatory Properties for Nutraceutical and Food Uses",
+    "u": "https://doi.org/10.3390/ijms26157100",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Pedro Ferreira‐Santos",
+  "inst": "Universidade de Vigo",
+  "cc": "ES"
+ },
+ {
+  "id": "A5035142978",
+  "topics": [
+   "Functional foods and bioactives"
+  ],
+  "papers": [
+   {
+    "t": "Safety, Bioactivity, and Application Potential of Chlorella vulgaris and Tetradesmus obliquus Hydrolysates",
+    "u": "https://doi.org/10.3390/md24110409",
+    "y": 2026
+   },
+   {
+    "t": "Comparative Analysis of Polysaccharide and Nutritional Composition of Biological and Industrial-Scale Cultivated Pleurotus ostreatus Mushrooms for Functional Food and Nutraceutical Applications",
+    "u": "https://doi.org/10.3390/polysaccharides6030062",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Manuela Pintado",
+  "inst": "Universidade Católica Portuguesa",
+  "cc": "PT"
+ },
+ {
+  "id": "A5051147546",
+  "topics": [
+   "Functional foods and bioactives"
+  ],
+  "papers": [
+   {
+    "t": "Comprehensive profiling of sulfated phenolic compounds in edible and infesting seaweeds by a dedicated software-assisted platform",
+    "u": "https://doi.org/10.1007/s00216-025-06027-3",
+    "y": 2025
+   },
+   {
+    "t": "Seaweed (G. gracilis) Protein Hydrolyzates: A Valuable Source of Short- and Medium-Chain Peptides with Multifunctional Properties",
+    "u": "https://doi.org/10.1021/acs.jafc.5c03547",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Anna Laura Capriotti",
+  "inst": "Sapienza University of Rome",
+  "cc": "IT"
  }
 ]
