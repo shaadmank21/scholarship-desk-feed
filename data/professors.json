@@ -146,6 +146,33 @@
   "cc": "IT"
  },
  {
+  "id": "A5072842988",
+  "topics": [
+   "LC-MS and food analysis"
+  ],
+  "papers": [
+   {
+    "t": "Label-Free Detection of Adulteration in Extra Virgin Olive Oils from the Mut (Mersin) Region Using ATR–MIR Spectroscopy Integrated with Chemometric Approaches",
+    "u": "https://doi.org/10.1007/s12161-026-03146-0",
+    "y": 2026
+   },
+   {
+    "t": "Biospectroscopy screening and molecular fingerprinting of gastric cancer cases from biofluids by vibrational spectroscopy allied with chemometrics",
+    "u": "https://doi.org/10.1038/s41598-025-09912-0",
+    "y": 2025
+   },
+   {
+    "t": "Development of a UV−Vis Spectroscopy Method Allied with Chemometrics for Simultaneous Analysis of Dexketoprofen Trometamol and Thiocolchicoside in Commercial Tablets",
+    "u": "https://doi.org/10.5152/trendspharm.2025.25021",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Fatma Nur Arslan",
+  "inst": "Karamanoğlu Mehmetbey University",
+  "cc": "TR"
+ },
+ {
   "id": "A5033066083",
   "topics": [
    "By-product valorisation"
@@ -782,5 +809,159 @@
   "name": "Myrna J. Simpson",
   "inst": "University of Toronto",
   "cc": "CA"
+ },
+ {
+  "id": "A5016167981",
+  "topics": [
+   "LC-MS and food analysis"
+  ],
+  "papers": [
+   {
+    "t": "An Interpretable Kolmogorov–Arnold Network for FTIR Detection and Quantification of Adulteration Across Diverse Food Matrices",
+    "u": "https://doi.org/10.3390/foods15172949",
+    "y": 2026
+   },
+   {
+    "t": "Use of chromatography, spectroscopy and chemometrics for evaluation of cold-pressed oils",
+    "u": "https://doi.org/10.1016/j.jfca.2024.106735",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Osman Sağdıç",
+  "inst": "Yıldız Technical University",
+  "cc": "TR"
+ },
+ {
+  "id": "A5046522347",
+  "topics": [
+   "LC-MS and food analysis"
+  ],
+  "papers": [
+   {
+    "t": "Utilizing NMR and UHPLC–timsTOF–MS based metabolomics approaches for the detection of adulterated tallow",
+    "u": "https://doi.org/10.1016/j.lwt.2025.118454",
+    "y": 2025
+   },
+   {
+    "t": "Comprehensive Metabolomics Profiling and Bioactivity Study of Lycium shawii (Awsaj) Extracts with Particular Emphasis on Potential Anti-Malarial Properties",
+    "u": "https://doi.org/10.3390/metabo15020084",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Abdul-Hamid M. Emwas",
+  "inst": "King Abdullah University of Science and Technology",
+  "cc": "SA"
+ },
+ {
+  "id": "A5007465641",
+  "topics": [
+   "LC-MS and food analysis"
+  ],
+  "papers": [
+   {
+    "t": "Multi-Omics and Chemometric Analysis of Aroma Profiles in Plant-Based Milk Alternatives and Cow Milk",
+    "u": "https://doi.org/10.3390/app16083708",
+    "y": 2026
+   },
+   {
+    "t": "Chemometric Approach for Discriminating the Volatile Profile of Cooked Glutinous and Normal-Amylose Rice Cultivars from Representative Japanese Production Areas Using GC × GC-TOFMS",
+    "u": "https://doi.org/10.3390/foods14152751",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Tetsuya Araki",
+  "inst": "The University of Tokyo",
+  "cc": "JP"
+ },
+ {
+  "id": "A5075479532",
+  "topics": [
+   "LC-MS and food analysis"
+  ],
+  "papers": [
+   {
+    "t": "Unraveling volatile metabolites in pigmented onion (Allium cepa L.) bulbs through HS-SPME/GC–MS-based metabolomics and machine learning",
+    "u": "https://doi.org/10.3389/fnut.2025.1582576",
+    "y": 2025
+   },
+   {
+    "t": "Differentiation of volatile organic compounds in chili powders of different spiciness levels via E-nose, HS-GC–IMS, and chemometrics",
+    "u": "https://doi.org/10.3389/fnut.2025.1629925",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "A.M. Abd El‐Aty",
+  "inst": "Atatürk University",
+  "cc": "TR"
+ },
+ {
+  "id": "A5023035657",
+  "topics": [
+   "LC-MS and food analysis"
+  ],
+  "papers": [
+   {
+    "t": "Comparative Evaluation of Machine Learning Models for Discriminating Honey Geographic Origin Based on Altitude-Dependent Mineral Profiles",
+    "u": "https://doi.org/10.3390/app152211859",
+    "y": 2025
+   },
+   {
+    "t": "Chemometric Differentiation of Organic Honeys from Southeastern Türkiye Based on Free Amino Acid and Phenolic Profiles",
+    "u": "https://doi.org/10.3390/foods14173105",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Şeyda Kıvrak",
+  "inst": "Muğla University",
+  "cc": "TR"
+ },
+ {
+  "id": "A5091162926",
+  "topics": [
+   "Machine learning in food"
+  ],
+  "papers": [
+   {
+    "t": "Machine Learning and Generative AI in Food Image Analysis: A Systematic Review on Applications for Reducing Food Waste and Enhancing Dietary Quality",
+    "u": "https://doi.org/10.1016/j.cdnut.2025.106516",
+    "y": 2025
+   },
+   {
+    "t": "Integrating Machine Learning Into Nutritional Assessment and Food Waste Monitoring in Food Services: A Step Toward Sustainability",
+    "u": "https://doi.org/10.1016/j.cdnut.2025.106680",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Giulia Lorenzoni",
+  "inst": "University of Padua",
+  "cc": "IT"
+ },
+ {
+  "id": "A5047824689",
+  "topics": [
+   "Machine learning in food"
+  ],
+  "papers": [
+   {
+    "t": "Smart detection of juice adulteration: An approach based on ion mobility spectrometry and machine learning",
+    "u": "https://doi.org/10.1002/jsfa.70781",
+    "y": 2026
+   },
+   {
+    "t": "Development of a Novel HS-GC/MS Method Using the Total Ion Spectra Combined with Machine Learning for the Intelligent and Automatic Evaluation of Food-Grade Paraffin Wax Odor Level",
+    "u": "https://doi.org/10.3390/foods13091352",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-28",
+  "name": "Miguel Palma",
+  "inst": "Universidad de Cádiz",
+  "cc": "ES"
  }
 ]

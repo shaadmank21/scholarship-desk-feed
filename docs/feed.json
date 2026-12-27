@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T12:11:49Z",
+ "generated": "2026-12-27T19:07:00Z",
  "records": [
   {
    "level": "Central",
@@ -788,7 +788,11 @@
     "sop": "AI sensing for crop quality in South Asian smallholder farms."
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "Check the key dates of the registration process for the Erasmus Mundus SUSTAGRI Master’s degree.",
+   "courses": [],
+   "curriculum": "https://www.unavarra.es/sites/sustagri-em/application-and-selection/calendar.html",
+   "robot": true
   },
   {
    "level": "Central",
@@ -2481,7 +2485,11 @@
    "degree": "MS",
    "opens": "Open now",
    "result": "By mid-July 2027",
-   "prof": false
+   "prof": false,
+   "about": "University of Debrecen, MSc, Chemistry, Debrecen, Master of Science, 4 semesters, English",
+   "courses": [],
+   "curriculum": "https://apply.stipendiumhungaricum.hu/courses/course/1029",
+   "robot": true
   },
   {
    "level": "Central",
@@ -2584,7 +2592,11 @@
    "degree": "MS",
    "opens": "Open now",
    "result": "By mid-July 2027",
-   "prof": false
+   "prof": false,
+   "about": "The goal of this program is to give an advanced level knowledge in the major fields of analytical, inorganic, organic and physical chemistry. The program involves obligatory lectures and laboratory practices in all…",
+   "courses": [],
+   "curriculum": "https://www.elte.hu/en/chemistry-msc",
+   "robot": true
   },
   {
    "level": "Central",
@@ -2688,7 +2700,11 @@
    "degree": "MS",
    "opens": "Open now",
    "result": "By mid-July 2027",
-   "prof": false
+   "prof": false,
+   "about": "University of Pécs, MSc, Chemistry, Pécs, Master of Science, 4 semesters, English",
+   "courses": [],
+   "curriculum": "https://apply.stipendiumhungaricum.hu/courses/course/1707",
+   "robot": true
   },
   {
    "level": "Central",
@@ -2894,7 +2910,11 @@
    "degree": "MS",
    "opens": "Open now",
    "result": "By mid-July 2027",
-   "prof": false
+   "prof": false,
+   "about": "Title of the programme : Chemistry Degree: Master of Science Program (MSc) Starting dates: from September 1, each year - full time Course status : HAC accredited Master degree course in English since 2015.",
+   "courses": [],
+   "curriculum": "https://sci.u-szeged.hu/english/graduate-programs/chemistry-msc",
+   "robot": true
   },
   {
    "level": "Central",
@@ -5026,7 +5046,11 @@
    "degree": "Both",
    "opens": "2027-01-07",
    "result": "",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
+   "robot": true
   },
   {
    "level": "University",
@@ -5121,7 +5145,11 @@
     "sop": "Name the professor/lab and your matching project."
    },
    "degree": "Both",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://adm-g.postech.ac.kr/ENG/graduate-info/support-policy/",
+   "robot": true
   },
   {
    "level": "University",
@@ -5216,7 +5244,11 @@
     "sop": "Name the professor/lab and your matching project."
    },
    "degree": "Both",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://cia.unist.ac.kr/quick-links/scholarship/",
+   "robot": true
   },
   {
    "level": "University",
@@ -5312,7 +5344,11 @@
     "sop": "Name the professor/lab and your matching project."
    },
    "degree": "Both",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://admis.gist.ac.kr/e_overview",
+   "robot": true
   },
   {
    "level": "University",
@@ -6703,7 +6739,11 @@
     "sop": "Development-impact plan for Bangladesh food systems."
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "The Commonwealth Scholarship Commission in the UK (CSC) provides the UK government scholarship scheme led by international development objectives. It operates within the framework of the Commonwealth Scholarship and…",
+   "courses": [],
+   "curriculum": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships",
+   "robot": true
   },
   {
    "level": "Central",
@@ -6796,7 +6836,11 @@
     "sop": "—"
    },
    "degree": "MS",
-   "prof": false
+   "prof": false,
+   "about": "The Commonwealth Scholarship Commission in the UK (CSC) provides the UK government scholarship scheme led by international development objectives. It operates within the framework of the Commonwealth Scholarship and…",
+   "courses": [],
+   "curriculum": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+   "robot": true
   },
   {
    "level": "Central",
@@ -7500,7 +7544,11 @@
     "sop": "Name the lab and a concrete thesis idea."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "The Department of Food Science offers advanced degrees in different areas of specialization. Our faculty attracts more than $2 million annually through external grants from state, federal and industry sources to…",
+   "courses": [],
+   "curriculum": "https://food-science.uark.edu/programs/graduate.php",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -7598,7 +7646,11 @@
     "sop": "Name the lab and a concrete thesis idea."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://canr.msu.edu/fshn/graduate_programs/graduate_program_financial_assistance",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -7696,7 +7748,26 @@
     "sop": "Name the lab and a concrete thesis idea."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "As a graduate student in our program, you will work closely with internationally recognized faculty. Our research areas are dedicated to solving real problems within the food system, from harvest to food processing…",
+   "courses": [
+    "Food Quality Assurance",
+    "Food Microbiology",
+    "Food Microbiology Laboratory",
+    "Food Mycology",
+    "Food Safety Risk Analysis",
+    "Food Safety Microbiology",
+    "Food Toxicology",
+    "Food Safety Auditor",
+    "Dairy Products Technology",
+    "Sensory Evaluation",
+    "My Gut, My Health, My Food",
+    "Food Chemistry",
+    "Food Chemistry Laboratory",
+    "Physical Chemistry of Foods"
+   ],
+   "curriculum": "https://catalog.unl.edu/graduate-professional/programs/fdst-ms/",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -8546,7 +8617,11 @@
     "sop": "Connect your cholesterol/glucose results in HFD mice to a metabolic-biochemistry lab's questions."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "Stipend Policy It is the rule of the Faculty of Medicine and Health Sciences that every graduate student must be paid an adequate stipend. This is a prerequisite for acceptance into the M.Sc. and Ph.D. programs in…",
+   "courses": [],
+   "curriculum": "https://www.mcgill.ca/biochemistry/graduate-studies/current-students/fundingopportunities",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -9686,7 +9761,11 @@
     "sop": "Tie your by-product valorisation work to the professor's funded project."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "Admissions Information on admissions requirements to the Graduate School at Oregon State University can be found on the OSU home page. Graduate Record Examination (GRE) scores are required by the Department of Food…",
+   "courses": [],
+   "curriculum": "https://foodsci.oregonstate.edu/foodsci/graduate-program-admissions-and-financial-information",
+   "robot": true
   },
   {
    "level": "University",
@@ -9908,7 +9987,11 @@
     "sop": "Analytical method development for bioactive compounds."
    },
    "degree": "Both",
-   "prof": false
+   "prof": false,
+   "about": "The Department of Chemistry and Biochemistry awards each entering graduate student enrolled in the research-based M.S. or Ph.D. programs an assistantship that includes a base stipend with complete waiver of tuition.",
+   "courses": [],
+   "curriculum": "https://www.utoledo.edu/nsm/chemistry/grad/assistantships.html",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -10569,7 +10652,11 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "Admission to the MPGC program through the graduate center’s internal selection process",
+   "courses": [],
+   "curriculum": "https://www.mpgc-mainz.de/10002/Admission",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -11203,7 +11290,11 @@
    "topics": [],
    "opens": "2027-01-10",
    "result": "Early August 2027",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://turkiyeburslari.gov.tr/takvim",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -11527,7 +11618,11 @@
    "topics": [],
    "opens": "Open now",
    "result": "13 May 2027",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-incoming-call",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -11856,7 +11951,11 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": false
+   "prof": false,
+   "about": "The Graduate College supports students through the graduate assistantship process.Learn about assistantship types, benefits, eligibility, application steps, and key dates.",
+   "courses": [],
+   "curriculum": "https://kennesaw.edu/graduate/graduate-assistantships/students",
+   "robot": true
   },
   {
    "level": "University",
@@ -13201,7 +13300,11 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": false
+   "prof": false,
+   "about": "Our graduate student handbook outlines the basic stipend package that each PhD graduate student receives.",
+   "courses": [],
+   "curriculum": "https://pharmacy.wsu.edu/grad-programs/tuition-finances/",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -13947,7 +14050,11 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://www.cranfield.ac.uk/research/phd/foodbiosystems",
+   "robot": true
   },
   {
    "level": "Central",
@@ -14480,7 +14587,11 @@
    "topics": [],
    "opens": "Open now",
    "result": "By mid-July 2027",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://u-szeged.hu/prospective-students/printed-publications/250313-szte-stipendium",
+   "robot": true
   },
   {
    "id": "auto-c31f388d92",
@@ -14577,7 +14688,11 @@
      "Email the professor with a short, specific question."
     ],
     "sop": "—"
-   }
+   },
+   "about": "A research fellowship is open at the CBQF – Centre for Biotechnology and Fine Chemistry, Faculty of Biotechnology, at Universidade Católica Portuguesa in Porto, Portugal. The fellow will work on developing…",
+   "courses": [],
+   "curriculum": "https://phdfinder.com/2026/12/25/portugal-master-position-in-plant-based-food-biotechnology-at-ucp/",
+   "robot": true
   },
   {
    "id": "auto-624fd880dd",
@@ -15070,9 +15185,24 @@
  ],
  "changed_pages": [
   {
+   "name": "ChEMoinformatics+",
+   "url": "https://masterchemoinfo.u-strasbg.fr/en/news",
+   "hint": "until March 15, 2027 ! https://masterchemoinfo"
+  },
+  {
+   "name": "GKS Embassy Track",
+   "url": "https://www.studyinkorea.go.kr/",
+   "hint": "close Why Korea More / Less The Appeal of Korea High-Quality Education Various Scholarship Oppo"
+  },
+  {
    "name": "KAIST (MS or PhD)",
    "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
    "hint": "closed from 12 PM ~ 1PM) | Korean Standard Time (UTC+09:00) Address : #110, E 16-1 (YANG Boon S"
+  },
+  {
+   "name": "UST-KFRI · AI Food Biotech",
+   "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/AB/view.do?majorNo=36",
+   "hint": ""
   },
   {
    "name": "PhD · Teagasc Walsh Scholars",
@@ -15083,27 +15213,27 @@
  "link_status": {
   "fipdes": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "bioceb": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "chemoinfo": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "dafm": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "ectplus": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "issf": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "sustagri": {
    "bad": false,
@@ -15111,159 +15241,159 @@
   },
   "tccm": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "biopham": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "serp": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "sucat": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "cne": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "imsoglo": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "acesstar": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "jmpmb": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "each": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "sh-ud-fsqe": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "sh-mate-fsqe": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "sh-szte-fste": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "sh-mate-agbio-g": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "sh-mate-agbio-b": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "sh-ud-chem": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "sh-elte-chem": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "sh-pte-chem": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "sh-pannon-chem": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "sh-szte-chem": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-embassy": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-ut-snu": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-ut-ku": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-ut-yonsei": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-ut-khu": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-ut-konkuk": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-ut-cau": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-ut-sejong": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-ut-knu": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-ut-jnu": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-ut-cnu": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-ut-kangwon": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-ut-jbnu": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-ut-gnu": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-ut-pnu": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-ut-cbnu": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-ut-skku": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-ut-dongguk": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gks-ut-hanyang": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "kaist": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "postech": {
    "bad": false,
@@ -15271,43 +15401,43 @@
   },
   "unist": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "gist": {
-   "bad": false,
-   "checked": "2026-12-21"
+   "bad": true,
+   "checked": "2026-12-28"
   },
   "dgist": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "snu-gsfs": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "ust-kfri": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "ust-krict": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "kr-prof": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "mext-bd": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "aap-shikoku": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "kobe-mext": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "tsukuba-mext": {
    "bad": false,
@@ -15319,155 +15449,327 @@
   },
   "kaust": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "kfupm": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "ksu": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "studyinsaudi": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "chevening": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "csc-masters": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "csc-shared": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "si-sisgp": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "turkiye": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "fulbright": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "purdue-fs": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "udel-fs": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "wsu-fs": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "uark-fs": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "msu-fshn": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "unl-fdst": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "uga-fst": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "ncsu-fs": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "psu-fs": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "tamu-fst": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "uf-fshn": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "vt-fst": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "uiuc-fshn": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "mcgill-biochem": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "mun-chem": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "mun-foodsci": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "teagasc-walsh": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "ust-kbsi": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "ust-kist": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "kau": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "qassim": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "kfu": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "sh-mate-fste": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "uw-fs": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "osu-fst": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "orst-fst": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "miami-chem": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
   },
   "utoledo-chem": {
    "bad": false,
-   "checked": "2026-12-21"
+   "checked": "2026-12-28"
+  },
+  "phd-wur-protein": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-wur-fungal": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-lund-food": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-aarhus-flavour": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-su-hrms": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-mpgc": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-teagasc": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-sh": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-gks": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-kaust": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-algemy": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-turkiye": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-purdue-ciftci": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-boku-ohmic": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-inphinit": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "umn-foodsafety": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "hawaii-foodgel": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "ksu-chem": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-chem-tcu": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-chem-csu": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-chem-byu": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-chem-gatech": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-chem-isu": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-chem-utd": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-chem-udel": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-purdue-chen": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-wsu-ganjyal": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-umass-grossmann": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-umd-nfsc": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-uiuc-nutr": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-wsu-pharm": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-muenster-food": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-orebro-pfas1": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-orebro-pfas2": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-aarhus-dom": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-wur-oilseed": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-bayreuth": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-foodbiosystems": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-sh-mate": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-sh-ud-food": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-sh-ud-chem": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-sh-elte-chem": {
+   "bad": false,
+   "checked": "2026-12-28"
+  },
+  "phd-sh-szte-chem": {
+   "bad": false,
+   "checked": "2026-12-28"
   }
  }
 }
