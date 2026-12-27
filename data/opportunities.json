@@ -104,7 +104,23 @@
    "sop": "Frame the second master's as moving from lab-scale valorisation research to industrial product design and launch."
   },
   "degree": "MS",
-  "prof": false
+  "prof": false,
+  "curriculum": "https://www.fipdes.eu/?First-year-11",
+  "courses": [
+   "Food Science and Technology",
+   "Transversal Innovation Project I and II",
+   "Culinary Innovation",
+   "Sustainability",
+   "R&D Project Management",
+   "Senior Project in Food and Packaging Innovation (Lund)",
+   "Packaging Material Science (Lund)"
+  ],
+  "topics": [
+   "Food Design and Engineering (AgroParisTech)",
+   "Food Packaging Design and Logistics (Lund)",
+   "Healthy Food Design (Naples)"
+  ],
+  "coursesNote": "Some names come from 2021–2024 course documents, so check the current page before you use them."
  },
  {
   "level": "Central",
@@ -208,7 +224,16 @@
    "sop": "Agricultural by-product valorisation in Bangladesh → scalable bio-based processes in Europe."
   },
   "degree": "MS",
-  "prof": false
+  "prof": false,
+  "curriculum": "https://www.universite-paris-saclay.fr/en/education/master/integrative-biology-and-physiology/m1-biomass-engineering-bioeconomy",
+  "courses": [
+   "Sustainable and cleaner production"
+  ],
+  "topics": [
+   "green chemistry (TalTech)",
+   "biomass engineering (AgroParisTech)",
+   "life cycle analysis"
+  ]
  },
  {
   "level": "Central",
@@ -1656,7 +1681,18 @@
    "sop": "Rapid, validated analytical methods for food authenticity in emerging economies."
   },
   "degree": "MS",
-  "prof": false
+  "prof": false,
+  "curriculum": "https://each.ut.ee/EACH/the-study-program/",
+  "courses": [
+   "Practical Chemical Analysis",
+   "Modern Metrology",
+   "Advanced Mass Spectrometry (Uppsala)",
+   "Practical Works in Chemical Analysis and Metrology",
+   "Measuring and Instrumentation",
+   "Structural Analysis I",
+   "Industrial analytical chemistry module (Lyon)"
+  ],
+  "about": "A two-year master's in analytical chemistry. Year 1 is in Tartu, then you move to Uppsala, Åbo or Lyon for a specialisation."
  },
  {
   "level": "Central",
@@ -1694,7 +1730,7 @@
    },
    {
     "t": "SH 2027/28 call announcement (official)",
-    "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
+    "u": "https://stipendiumhungaricum.hu/"
    }
   ],
   "verify": {
@@ -1800,7 +1836,7 @@
    },
    {
     "t": "SH 2027/28 call announcement (official)",
-    "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
+    "u": "https://stipendiumhungaricum.hu/"
    }
   ],
   "verify": {
@@ -1867,7 +1903,13 @@
   "degree": "MS",
   "opens": "Open now",
   "result": "By mid-July 2027",
-  "prof": false
+  "prof": false,
+  "topics": [
+   "modern test methods for food safety and quality",
+   "food safety risk analysis",
+   "food chain and operation",
+   "economic and human knowledge"
+  ]
  },
  {
   "level": "Central",
@@ -1910,7 +1952,7 @@
    },
    {
     "t": "SH 2027/28 call announcement (official)",
-    "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
+    "u": "https://stipendiumhungaricum.hu/"
    }
   ],
   "verify": {
@@ -2019,7 +2061,7 @@
    },
    {
     "t": "SH 2027/28 call announcement (official)",
-    "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
+    "u": "https://stipendiumhungaricum.hu/"
    }
   ],
   "verify": {
@@ -2124,7 +2166,7 @@
    },
    {
     "t": "SH 2027/28 call announcement (official)",
-    "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
+    "u": "https://stipendiumhungaricum.hu/"
    }
   ],
   "verify": {
@@ -2228,7 +2270,7 @@
    },
    {
     "t": "SH 2027/28 call announcement (official)",
-    "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
+    "u": "https://stipendiumhungaricum.hu/"
    }
   ],
   "verify": {
@@ -2332,7 +2374,7 @@
    },
    {
     "t": "SH 2027/28 call announcement (official)",
-    "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
+    "u": "https://stipendiumhungaricum.hu/"
    }
   ],
   "verify": {
@@ -2436,7 +2478,7 @@
    },
    {
     "t": "SH 2027/28 call announcement (official)",
-    "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
+    "u": "https://stipendiumhungaricum.hu/"
    }
   ],
   "verify": {
@@ -2540,7 +2582,7 @@
    },
    {
     "t": "SH 2027/28 call announcement (official)",
-    "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
+    "u": "https://stipendiumhungaricum.hu/"
    }
   ],
   "verify": {
@@ -2643,7 +2685,7 @@
    },
    {
     "t": "SH 2027/28 call announcement (official)",
-    "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
+    "u": "https://stipendiumhungaricum.hu/"
    }
   ],
   "verify": {
@@ -2746,7 +2788,7 @@
    },
    {
     "t": "SH 2027/28 call announcement (official)",
-    "u": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
+    "u": "https://stipendiumhungaricum.hu/"
    }
   ],
   "verify": {
@@ -9819,7 +9861,7 @@
  {
   "level": "Professor/Lab",
   "type": "Professor-funded",
-  "duration": "Set by the project",
+  "duration": "18 months, then extended if your work is good",
   "intake": "2027",
   "dateStatus": "confirmed",
   "deadlineTime": "",
@@ -9840,22 +9882,14 @@
   ],
   "src": [
    {
-    "t": "Position listing (PhDScanner)",
-    "u": "https://www.phdscanner.com/opportunities/phd-vacancies-wageningen-university-and-research-netherlands-phd-valorising-agricultural-crop-side-streams-into-consumer-foods-43268f43-c381-42c0-a2a2-06b2a2f6bfcc"
-   },
-   {
-    "t": "Position listing (PhDFinder)",
-    "u": "https://phdfinder.com/2026/12/11/netherlands-phd-position-in-plant-protein-extraction-at-wageningen-university/"
-   },
-   {
-    "t": "WUR jobs (official)",
-    "u": "https://www.wur.nl/en/jobs/vacancies.htm"
+    "t": "WUR vacancy (official)",
+    "u": "https://www.wur.nl/en/vacancy/phd-valorising-agricultural-crop-side-streams-consumer-foods"
    }
   ],
   "verify": {
-   "level": "Secondary",
+   "level": "Official",
    "checked": "2026-12-27",
-   "note": "Two listings give 18 and 19 January; 18 January is used to be safe. Confirm on the WUR jobs page."
+   "note": "Read on the official vacancy: pay, contract, degree and English. Text says 18 January, the table says 19. Use 18."
   },
   "id": "phd-wur-fungal",
   "name": "PhD: Valorising agricultural crop side streams into consumer foods – Wageningen University & Research (VASCO project)",
@@ -9869,17 +9903,16 @@
   "deadline": "2027-01-18",
   "funding": {
    "level": "Full",
-   "tuition": "No tuition stated – confirm on the call",
+   "tuition": "No tuition: this is a salaried job",
    "stip": {
-    "amt": null,
+    "amt": 3204,
     "cur": "EUR",
-    "per": "month",
-    "note": "Salary by Dutch university scale; amount not shown"
+    "per": "month"
    },
    "travel": "Not stated",
    "housing": "From salary",
    "insurance": "Check with the employer",
-   "total": "Fully funded PhD job; the exact salary is not shown in the listing"
+   "total": "Salaried PhD job: €3,204 gross a month at the start, rising to €4,051, plus 8.3% year-end bonus"
   },
   "english": {
    "text": "English at C1 level. Your IELTS 6.5 is B2, so ask first if they accept it",
@@ -9892,14 +9925,14 @@
   },
   "bd": {
    "eligible": true,
-   "note": "Open job advert; no nationality limit was found. You would need a work or residence permit."
+   "note": "No nationality limit in the advert. The university helps with the visa."
   },
   "second": {
    "ok": true,
    "note": "A master's degree is what this PhD asks for – your MS (2026) is an advantage."
   },
-  "apply": "https://www.wur.nl/en/jobs/vacancies.htm",
-  "official": "https://www.wur.nl/en/jobs/vacancies.htm",
+  "apply": "https://www.wur.nl/en/vacancy/phd-valorising-agricultural-crop-side-streams-consumer-foods",
+  "official": "https://www.wur.nl/en/vacancy/phd-valorising-agricultural-crop-side-streams-consumer-foods",
   "fit": {
    "score": 95,
    "comp": "Very high",
@@ -9925,14 +9958,19 @@
    "food chemistry analysis"
   ],
   "opens": "",
-  "result": "",
-  "prof": true
+  "result": "First interviews in the second half of January",
+  "prof": true,
+  "contact": {
+   "n": "Mirjam Kabel",
+   "ti": "Dr",
+   "e": "mirjam.kabel@wur.nl"
+  }
  },
  {
   "level": "Professor/Lab",
   "type": "Professor-funded",
   "duration": "4 years",
-  "intake": "As soon as possible",
+  "intake": "1 March 2027 or as agreed",
   "dateStatus": "confirmed",
   "deadlineTime": "22:59 UTC",
   "fields": [
@@ -9940,9 +9978,7 @@
    "AI/Data",
    "Nutrition"
   ],
-  "cautions": [
-   "EURAXESS shows an 'expired' label although the date has not passed – check the Lund form first."
-  ],
+  "cautions": [],
   "docs": [
    "CV + publication list",
    "Motivation letter for this exact project",
@@ -9954,14 +9990,18 @@
   ],
   "src": [
    {
+    "t": "Lund application form (official)",
+    "u": "https://lu.varbi.com/en/what:job/jobID:999230/type:job/where:39/apply:1"
+   },
+   {
     "t": "EURAXESS advert",
     "u": "https://euraxess.ec.europa.eu/jobs/487487"
    }
   ],
   "verify": {
-   "level": "Secondary",
+   "level": "Official",
    "checked": "2026-12-27",
-   "note": "EURAXESS gives 10 January 2027, 22:59 UTC (11 January, 04:59 in Dhaka) but also shows an 'expired' label. Check that the Lund form is still open."
+   "note": "The Lund form is open. Closes 10 January 2027, 22:59 UTC (11 January, 04:59 in Dhaka)."
   },
   "id": "phd-lund-food",
   "name": "Doctoral student in Food and Formulation Engineering – Lund University",
@@ -9998,14 +10038,14 @@
   },
   "bd": {
    "eligible": true,
-   "note": "Open job advert; no nationality limit was found. You would need a work or residence permit."
+   "note": "The advert does not mention nationality. You would need a residence permit."
   },
   "second": {
    "ok": true,
    "note": "A master's degree is what this PhD asks for – your MS (2026) is an advantage."
   },
   "apply": "https://lu.varbi.com/en/what:job/jobID:999230/type:job/where:39/apply:1",
-  "official": "https://euraxess.ec.europa.eu/jobs/487487",
+  "official": "https://lu.varbi.com/en/what:job/jobID:999230/",
   "fit": {
    "score": 88,
    "comp": "High",
@@ -10030,7 +10070,12 @@
   ],
   "opens": "",
   "result": "",
-  "prof": true
+  "prof": true,
+  "contact": {
+   "n": "Andreas Håkansson",
+   "ti": "",
+   "e": "andreas.hakansson@food.lth.se"
+  }
  },
  {
   "level": "Professor/Lab",
@@ -10161,18 +10206,14 @@
   ],
   "src": [
    {
-    "t": "Stockholm University jobs (official)",
-    "u": "https://su.varbi.com/"
-   },
-   {
-    "t": "Position listing (PhDScanner)",
-    "u": "https://www.phdscanner.com/phd-vacancies/standard/discipline/Chemistry-(Organic,-Inorganic)"
+    "t": "Stockholm University advert (official)",
+    "u": "https://su.varbi.com/se/what:job/jobID:998874/"
    }
   ],
   "verify": {
-   "level": "Secondary",
+   "level": "Official",
    "checked": "2026-12-27",
-   "note": "The official job list, as seen in search results, gives 22 January 2027; the full advert was not opened."
+   "note": "Read on the official advert. The salary is fixed but the amount is not shown."
   },
   "id": "phd-su-hrms",
   "name": "PhD student in Analytical Chemistry within high resolution mass spectrometry – Stockholm University",
@@ -10199,7 +10240,7 @@
    "total": "Paid doctoral employment at Stockholm University; amount not shown"
   },
   "english": {
-   "text": "Not checked – read the advert",
+   "text": "Good spoken and written English; no test score stated",
    "ielts": null,
    "moi": null
   },
@@ -10215,8 +10256,8 @@
    "ok": true,
    "note": "A master's degree is what this PhD asks for – your MS (2026) is an advantage."
   },
-  "apply": "https://su.varbi.com/",
-  "official": "https://su.varbi.com/",
+  "apply": "https://su.varbi.com/se/what:job/jobID:998874/",
+  "official": "https://su.varbi.com/se/what:job/jobID:998874/",
   "fit": {
    "score": 90,
    "comp": "Very high",
@@ -10226,11 +10267,11 @@
    ],
    "gaps": [
     "Also involves organic synthesis.",
-    "An earlier advert for the same subject needed 90 credits of chemistry and 15 advanced credits in analytical chemistry; check your transcript."
+    "Needs 240 credits, 60 of them advanced, with a thesis of at least 30 credits. Check your transcript."
    ],
    "plan": [
-    "Find the advert on the Stockholm University jobs page.",
-    "Lead with chemometrics and ML results."
+    "Upload a personal letter and your CV in the online form.",
+    "Lead with chemometrics and machine learning results."
    ],
    "sop": "—"
   },
@@ -10242,7 +10283,12 @@
   ],
   "opens": "",
   "result": "",
-  "prof": true
+  "prof": true,
+  "contact": {
+   "n": "Anneli Kruve",
+   "ti": "Professor",
+   "e": "anneli.kruve@su.se"
+  }
  },
  {
   "level": "Professor/Lab",
@@ -10306,7 +10352,7 @@
    "total": "Fully funded; about €3,150 gross a month including social benefits"
   },
   "english": {
-   "text": "Working language is English; proof may be asked for. No score found.",
+   "text": "Proof of English is needed. The site gives TOEFL iBT 60 or another test",
    "ielts": null,
    "moi": null
   },
@@ -10520,7 +10566,7 @@
    "note": "A master's degree is what this PhD asks for – your MS (2026) is an advantage."
   },
   "apply": "https://apply.stipendiumhungaricum.hu/",
-  "official": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/",
+  "official": "https://stipendiumhungaricum.hu/",
   "fit": {
    "score": 82,
    "comp": "Medium-high",
@@ -10683,7 +10729,7 @@
   "verify": {
    "level": "Secondary",
    "checked": "2026-12-27",
-   "note": "The deadline was read on the official timeline on 20 December; the PhD stipend comes from 2027 guides."
+   "note": "The official timeline shows 3 January 2027 for round 2 and says dates may change. The PhD stipend comes from 2027 guides."
   },
   "id": "phd-kaust",
   "name": "KAUST Fellowship – PhD (Fall 2027)",
@@ -10754,7 +10800,7 @@
  {
   "level": "Professor/Lab",
   "type": "Professor-funded",
-  "duration": "Set by the contract",
+  "duration": "Full-time temporary contract, 40 hours a week",
   "intake": "2027",
   "dateStatus": "confirmed",
   "deadlineTime": "",
@@ -10777,14 +10823,14 @@
   ],
   "src": [
    {
-    "t": "Position listing (PhDFinder)",
-    "u": "https://phdfinder.com/2026/12/18/spain-phd-position-in-microalgae-functional-foods-at-algemy-ingredients/"
+    "t": "Company advert on EURAXESS",
+    "u": "https://euraxess.ec.europa.eu/jobs/488344"
    }
   ],
   "verify": {
-   "level": "Secondary",
+   "level": "Official",
    "checked": "2026-12-27",
-   "note": "From one listing. The company's own advert was not opened."
+   "note": "Read on the company's own advert. The salary is not stated."
   },
   "id": "phd-algemy",
   "name": "Industrial PhD: functional and sustainable foods from microalgae – Algemy Ingredients, Spain",
@@ -10811,7 +10857,7 @@
    "total": "Industrial PhD with a full-time contract; confirm the salary and who pays the university fees"
   },
   "english": {
-   "text": "Not checked – read the advert",
+   "text": "Good English; no test score stated",
    "ielts": null,
    "moi": null
   },
@@ -10827,8 +10873,8 @@
    "ok": true,
    "note": "A master's degree is what this PhD asks for – your MS (2026) is an advantage."
   },
-  "apply": "https://phdfinder.com/2026/12/18/spain-phd-position-in-microalgae-functional-foods-at-algemy-ingredients/",
-  "official": "https://phdfinder.com/2026/12/18/spain-phd-position-in-microalgae-functional-foods-at-algemy-ingredients/",
+  "apply": "https://euraxess.ec.europa.eu/jobs/488344",
+  "official": "https://euraxess.ec.europa.eu/jobs/488344",
   "fit": {
    "score": 80,
    "comp": "High",
@@ -10837,7 +10883,8 @@
     "A company project, so your product development experience counts."
    ],
    "gaps": [
-    "Microalgae would be a new raw material for you."
+    "Microalgae would be a new raw material for you.",
+    "Asks for an average mark of at least 6.5 out of 10."
    ],
    "plan": [
     "Ask which university gives the degree and who pays the fees.",
@@ -12995,8 +13042,8 @@
  {
   "level": "Professor/Lab",
   "type": "Professor-funded",
-  "duration": "Licentiate first, then doctorate if funding continues",
-  "intake": "2027",
+  "duration": "Ends with a doctoral degree, by the listing",
+  "intake": "Spring 2027",
   "dateStatus": "confirmed",
   "deadlineTime": "",
   "fields": [
@@ -13016,14 +13063,18 @@
   ],
   "src": [
    {
-    "t": "Position listing (PhDScanner)",
-    "u": "https://www.phdscanner.com/phd-vacancies/standard/discipline/Chemistry-(Organic,-Inorganic)"
+    "t": "Örebro vacancies (official)",
+    "u": "https://www.oru.se/english/career/available-positions/"
+   },
+   {
+    "t": "Listing with pay",
+    "u": "https://www.academicjobs.com/university-jobs/doctoral-student-in-chemistry-orebro-county/1048217"
    }
   ],
   "verify": {
    "level": "Secondary",
    "checked": "2026-12-27",
-   "note": "Read on a live job list on 27 December 2026. Confirm on Örebro University's vacancy page."
+   "note": "Pay and degree come from an academicjobs.com listing that seems to be this position. Confirm on the Örebro page."
   },
   "id": "phd-orebro-pfas1",
   "name": "Doctoral student in Chemistry: PFAS destruction, incineration and heat treatment – Örebro University",
@@ -13039,15 +13090,14 @@
    "level": "Full",
    "tuition": "No tuition stated – confirm on the call",
    "stip": {
-    "amt": null,
+    "amt": 33300,
     "cur": "SEK",
-    "per": "month",
-    "note": "Salaried doctoral job; amount not shown"
+    "per": "month"
    },
    "travel": "Not stated",
    "housing": "From salary",
    "insurance": "Check with the employer",
-   "total": "Paid doctoral employment, funded with NG Nordic; starts in spring 2027"
+   "total": "Paid doctoral job, about SEK 33,300 a month by the listing"
   },
   "english": {
    "text": "Not stated in the listing. Ask before applying.",
@@ -13067,7 +13117,7 @@
    "note": "A master's degree is what this PhD asks for – your MS (2026) is an advantage."
   },
   "apply": "https://www.phdscanner.com/phd-vacancies/standard/discipline/Chemistry-(Organic,-Inorganic)",
-  "official": "https://www.phdscanner.com/phd-vacancies/standard/discipline/Chemistry-(Organic,-Inorganic)",
+  "official": "https://www.oru.se/english/career/available-positions/",
   "fit": {
    "score": 84,
    "comp": "High",
@@ -13085,16 +13135,25 @@
    "sop": "—"
   },
   "degree": "PhD",
-  "topics": [],
+  "topics": [
+   "heat treatment of PFAS waste",
+   "LC– and GC–MS/MS analysis",
+   "multivariate statistics"
+  ],
   "opens": "",
   "result": "",
-  "prof": true
+  "prof": true,
+  "contact": {
+   "n": "Leo Yeung",
+   "ti": "Professor",
+   "e": "Leo.Yeung@oru.se"
+  }
  },
  {
   "level": "Professor/Lab",
   "type": "Professor-funded",
   "duration": "Licentiate first, then doctorate if funding continues",
-  "intake": "2027",
+  "intake": "Spring 2027",
   "dateStatus": "confirmed",
   "deadlineTime": "",
   "fields": [
@@ -13102,7 +13161,10 @@
    "Analytical",
    "AI/Data"
   ],
-  "cautions": [],
+  "cautions": [
+   "It starts as a licentiate (half a PhD). The full doctorate follows only if the money allows.",
+   "Certificates need an authorised translation if they are not in English or Swedish."
+  ],
   "docs": [
    "CV + publication list",
    "Motivation letter for this exact project",
@@ -13114,14 +13176,14 @@
   ],
   "src": [
    {
-    "t": "Position listing (PhDScanner)",
-    "u": "https://www.phdscanner.com/phd-vacancies/standard/discipline/Chemistry-(Organic,-Inorganic)"
+    "t": "Örebro University advert (official)",
+    "u": "https://web103.reachmee.com/ext/I003/354/main?site=12&validator=fe5113edcdf298b951d93f1ee85f632e&lang=UK&rmpage=job&rmjob=13137"
    }
   ],
   "verify": {
-   "level": "Secondary",
+   "level": "Official",
    "checked": "2026-12-27",
-   "note": "Read on a live job list on 27 December 2026. Confirm on Örebro University's vacancy page."
+   "note": "Read on the official advert. The salary is not stated."
   },
   "id": "phd-orebro-pfas2",
   "name": "Doctoral student in Chemistry: PFAS destruction, new treatment technologies – Örebro University",
@@ -13148,7 +13210,7 @@
    "total": "Paid doctoral employment, funded with NG Nordic; starts in spring 2027"
   },
   "english": {
-   "text": "Not stated in the listing. Ask before applying.",
+   "text": "You can apply in English; no test score stated",
    "ielts": null,
    "moi": null
   },
@@ -13164,8 +13226,8 @@
    "ok": true,
    "note": "A master's degree is what this PhD asks for – your MS (2026) is an advantage."
   },
-  "apply": "https://www.phdscanner.com/phd-vacancies/standard/discipline/Chemistry-(Organic,-Inorganic)",
-  "official": "https://www.phdscanner.com/phd-vacancies/standard/discipline/Chemistry-(Organic,-Inorganic)",
+  "apply": "https://web103.reachmee.com/ext/I003/354/main?site=12&validator=fe5113edcdf298b951d93f1ee85f632e&lang=UK&rmpage=job&rmjob=13137",
+  "official": "https://web103.reachmee.com/ext/I003/354/main?site=12&validator=fe5113edcdf298b951d93f1ee85f632e&lang=UK&rmpage=job&rmjob=13137",
   "fit": {
    "score": 84,
    "comp": "High",
@@ -13183,10 +13245,19 @@
    "sop": "—"
   },
   "degree": "PhD",
-  "topics": [],
+  "topics": [
+   "new ways to destroy PFAS",
+   "LC– and GC–MS/MS analysis",
+   "multivariate statistics"
+  ],
   "opens": "",
   "result": "",
-  "prof": true
+  "prof": true,
+  "contact": {
+   "n": "Leo Yeung",
+   "ti": "Professor",
+   "e": "Leo.Yeung@oru.se"
+  }
  },
  {
   "level": "Professor/Lab",
@@ -13288,7 +13359,7 @@
  {
   "level": "Professor/Lab",
   "type": "Professor-funded",
-  "duration": "Set by the project",
+  "duration": "18 months, then extended if your work is good",
   "intake": "2027",
   "dateStatus": "confirmed",
   "deadlineTime": "",
@@ -13309,14 +13380,14 @@
   ],
   "src": [
    {
-    "t": "Position listing (PhDScanner)",
-    "u": "https://www.phdscanner.com/opportunities/phd-vacancies-wageningen-university-and-research-netherlands-phd-on-fungal-transformation-of-oilseed-press-cakes-into-consumer-foods-b1cf709c-39f3-4048-9357-2a7bebcec56e"
+    "t": "WUR vacancy (official)",
+    "u": "https://www.wur.nl/en/vacancy/phd-fungal-transformation-oilseed-press-cakes-consumer-foods"
    }
   ],
   "verify": {
-   "level": "Secondary",
+   "level": "Official",
    "checked": "2026-12-27",
-   "note": "The listing gives 19 January. Use 18 January to be safe, and confirm on the WUR jobs page."
+   "note": "Read on the official vacancy: pay, contract, degree and English."
   },
   "id": "phd-wur-oilseed",
   "name": "PhD: fungal transformation of oilseed press cakes into foods – Wageningen University & Research (VASCO project)",
@@ -13330,17 +13401,16 @@
   "deadline": "2027-01-18",
   "funding": {
    "level": "Full",
-   "tuition": "No tuition stated – confirm on the call",
+   "tuition": "No tuition: this is a salaried job",
    "stip": {
-    "amt": null,
+    "amt": 3204,
     "cur": "EUR",
-    "per": "month",
-    "note": "Salary by Dutch university scale; amount not shown"
+    "per": "month"
    },
    "travel": "Not stated",
    "housing": "From salary",
    "insurance": "Check with the employer",
-   "total": "Paid PhD job; amount not shown in the listing"
+   "total": "Salaried PhD job: €3,204 gross a month at the start, rising to €4,051, plus 8.3% year-end bonus"
   },
   "english": {
    "text": "English at C1 level. Your IELTS 6.5 is B2, so ask first if they accept it",
@@ -13353,14 +13423,14 @@
   },
   "bd": {
    "eligible": true,
-   "note": "Open job advert; no nationality limit was found. You would need a work or residence permit."
+   "note": "No nationality limit in the advert. The university helps with the visa."
   },
   "second": {
    "ok": true,
    "note": "A master's degree is what this PhD asks for – your MS (2026) is an advantage."
   },
-  "apply": "https://www.phdscanner.com/opportunities/phd-vacancies-wageningen-university-and-research-netherlands-phd-on-fungal-transformation-of-oilseed-press-cakes-into-consumer-foods-b1cf709c-39f3-4048-9357-2a7bebcec56e",
-  "official": "https://www.phdscanner.com/opportunities/phd-vacancies-wageningen-university-and-research-netherlands-phd-on-fungal-transformation-of-oilseed-press-cakes-into-consumer-foods-b1cf709c-39f3-4048-9357-2a7bebcec56e",
+  "apply": "https://www.wur.nl/en/vacancy/phd-fungal-transformation-oilseed-press-cakes-consumer-foods",
+  "official": "https://www.wur.nl/en/vacancy/phd-fungal-transformation-oilseed-press-cakes-consumer-foods",
   "fit": {
    "score": 88,
    "comp": "High",
@@ -13369,7 +13439,8 @@
     "Part of a group of seven PhD projects."
    ],
    "gaps": [
-    "Mostly fermentation and microbiology."
+    "Mostly fermentation and microbiology.",
+    "Asks for an excellent study record."
    ],
    "plan": [
     "Apply to this and the crop side-streams PhD with two different letters."
@@ -13377,10 +13448,19 @@
    "sop": "—"
   },
   "degree": "PhD",
-  "topics": [],
+  "topics": [
+   "fungal fermentation of press cakes",
+   "consumer foods from oilseed by-products",
+   "food microbiology"
+  ],
   "opens": "",
-  "result": "",
-  "prof": true
+  "result": "Interviews in early February",
+  "prof": true,
+  "contact": {
+   "n": "Oscar van Mastrigt",
+   "ti": "Dr",
+   "e": "oscar.vanmastrigt@wur.nl"
+  }
  },
  {
   "level": "Professor/Lab",
@@ -13484,7 +13564,7 @@
   "level": "Professor/Lab",
   "type": "Professor-funded",
   "duration": "4 years",
-  "intake": "2027",
+  "intake": "6 September 2027",
   "dateStatus": "confirmed",
   "deadlineTime": "",
   "fields": [
@@ -13493,7 +13573,8 @@
    "Biotech"
   ],
   "cautions": [
-   "Apply only if they confirm full overseas tuition."
+   "At most 30% of the places can go to international students.",
+   "Do not choose Reading as your main university unless you can pay the fee difference."
   ],
   "docs": [
    "CV + publication list",
@@ -13506,14 +13587,18 @@
   ],
   "src": [
    {
-    "t": "Position listing (PhDScanner)",
-    "u": "https://www.phdscanner.com/opportunities/phd-vacancies-cranfield-university-united-kingdom-foodbiosystems-doctoral-training-programme-bff182ab-d1d2-4e90-85d8-00f14c29d2ea"
+    "t": "Cranfield page (official)",
+    "u": "https://www.cranfield.ac.uk/research/phd/foodbiosystems"
+   },
+   {
+    "t": "Programme website",
+    "u": "https://research.reading.ac.uk/foodbiosystems/"
    }
   ],
   "verify": {
-   "level": "Secondary",
+   "level": "Official",
    "checked": "2026-12-27",
-   "note": "Date and stipend come from one listing."
+   "note": "Cranfield gives 25 January 2027; 24 January is used to be safe. The stipend is from a listing."
   },
   "id": "phd-foodbiosystems",
   "name": "FoodBioSystems Doctoral Training Programme – Cranfield University and partners",
@@ -13527,7 +13612,7 @@
   "deadline": "2027-01-24",
   "funding": {
    "level": "Full",
-   "tuition": "Ask if full overseas tuition is paid",
+   "tuition": "Most partners charge funded international students the UK rate. Reading does not, so you would pay the difference there.",
    "stip": {
     "amt": 21805,
     "cur": "GBP",
@@ -13539,7 +13624,7 @@
    "total": "Stipend of £21,805 a year; ask if the full international tuition is covered"
   },
   "english": {
-   "text": "Not stated in the listing. Ask before applying.",
+   "text": "Set by each partner. Brunel's page mentions IELTS 7.0",
    "ielts": null,
    "moi": null
   },
@@ -13549,14 +13634,14 @@
   },
   "bd": {
    "eligible": true,
-   "note": "Open job advert; no nationality limit was found. You would need a work or residence permit."
+   "note": "International applicants can apply, up to 30% of places."
   },
   "second": {
    "ok": true,
    "note": "A master's degree is what this PhD asks for – your MS (2026) is an advantage."
   },
-  "apply": "https://www.phdscanner.com/opportunities/phd-vacancies-cranfield-university-united-kingdom-foodbiosystems-doctoral-training-programme-bff182ab-d1d2-4e90-85d8-00f14c29d2ea",
-  "official": "https://www.phdscanner.com/opportunities/phd-vacancies-cranfield-university-united-kingdom-foodbiosystems-doctoral-training-programme-bff182ab-d1d2-4e90-85d8-00f14c29d2ea",
+  "apply": "https://www.cranfield.ac.uk/research/phd/foodbiosystems",
+  "official": "https://www.cranfield.ac.uk/research/phd/foodbiosystems",
   "fit": {
    "score": 76,
    "comp": "Very high",
@@ -13567,7 +13652,8 @@
     "Few places for international students."
    ],
    "plan": [
-    "Ask study@cranfield.ac.uk first: is the full overseas tuition paid?"
+    "Choose a project outside Reading.",
+    "Ask that university: is my whole fee covered?"
    ],
    "sop": "—"
   },

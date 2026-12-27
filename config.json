@@ -187,18 +187,6 @@
    "url": "https://phdfinder.com/feed/"
   },
   {
-   "name": "PhDFinder (food)",
-   "type": "rss",
-   "url": "https://phdfinder.com/?s=food&feed=rss2",
-   "pages": 3
-  },
-  {
-   "name": "PhDFinder (analytical chemistry)",
-   "type": "rss",
-   "url": "https://phdfinder.com/?s=analytical+chemistry&feed=rss2",
-   "pages": 2
-  },
-  {
    "name": "Agristok",
    "type": "rss",
    "url": "https://agristok.net/feed/"
@@ -233,87 +221,79 @@
    "name": "EURAXESS (food)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=food%20science",
-   "match": "/jobs/\\d+"
+   "match": "/jobs/\\d+",
+   "pages": 2,
+   "paging": "&page={m}"
   },
   {
    "name": "EURAXESS (food chemistry)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=food%20chemistry",
-   "match": "/jobs/\\d+"
+   "match": "/jobs/\\d+",
+   "pages": 2,
+   "paging": "&page={m}"
   },
   {
    "name": "EURAXESS (analytical chemistry)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=analytical%20chemistry",
-   "match": "/jobs/\\d+"
+   "match": "/jobs/\\d+",
+   "pages": 2,
+   "paging": "&page={m}"
   },
   {
    "name": "EURAXESS (food engineering)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=food%20engineering",
-   "match": "/jobs/\\d+"
+   "match": "/jobs/\\d+",
+   "pages": 2,
+   "paging": "&page={m}"
   },
   {
    "name": "EURAXESS (functional food)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=functional%20food",
-   "match": "/jobs/\\d+"
+   "match": "/jobs/\\d+",
+   "pages": 2,
+   "paging": "&page={m}"
   },
   {
    "name": "EURAXESS (by-product valorisation)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=by-product%20valorisation",
-   "match": "/jobs/\\d+"
+   "match": "/jobs/\\d+",
+   "pages": 2,
+   "paging": "&page={m}"
   },
   {
    "name": "EURAXESS (mass spectrometry)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=mass%20spectrometry",
-   "match": "/jobs/\\d+"
+   "match": "/jobs/\\d+",
+   "pages": 2,
+   "paging": "&page={m}"
   },
   {
    "name": "EURAXESS (fermentation food)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=fermentation%20food",
-   "match": "/jobs/\\d+"
+   "match": "/jobs/\\d+",
+   "pages": 2,
+   "paging": "&page={m}"
   },
   {
    "name": "EURAXESS (nutrition PhD)",
    "type": "html",
    "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=nutrition%20PhD",
-   "match": "/jobs/\\d+"
-  },
-  {
-   "name": "PhDScanner (food)",
-   "type": "html",
-   "url": "https://www.phdscanner.com/phd-vacancies/standard/discipline/Food-Sciences-and-Technology",
-   "match": "/opportunities/"
-  },
-  {
-   "name": "PhDScanner (chemistry)",
-   "type": "html",
-   "url": "https://www.phdscanner.com/phd-vacancies/standard/discipline/Chemistry-(Organic,-Inorganic)",
-   "match": "/opportunities/"
-  },
-  {
-   "name": "Wageningen University",
-   "type": "html",
-   "url": "https://www.wur.nl/en/jobs/vacancies.htm",
-   "match": "/vacancy/",
-   "country": "Netherlands"
+   "match": "/jobs/\\d+",
+   "pages": 2,
+   "paging": "&page={m}"
   },
   {
    "name": "Aarhus University",
    "type": "html",
    "url": "https://phd.tech.au.dk/for-applicants/apply-here",
    "match": "saeropslag",
-   "country": "Denmark"
-  },
-  {
-   "name": "University of Copenhagen",
-   "type": "html",
-   "url": "https://employment.ku.dk/phd/",
-   "match": "show=",
    "country": "Denmark"
   },
   {
@@ -329,27 +309,6 @@
    "url": "https://su.varbi.com/en/",
    "match": "jobID",
    "country": "Sweden"
-  },
-  {
-   "name": "PhDScanner (Wageningen)",
-   "type": "html",
-   "url": "https://www.phdscanner.com/phd-vacancies/standard/Netherlands/Wageningen-University-and-Research",
-   "match": "/opportunities/",
-   "country": "Netherlands"
-  },
-  {
-   "name": "PhDScanner (Denmark)",
-   "type": "html",
-   "url": "https://www.phdscanner.com/phd-vacancies/standard/Denmark",
-   "match": "/opportunities/",
-   "country": "Denmark"
-  },
-  {
-   "name": "AcademicTransfer (Netherlands)",
-   "type": "html",
-   "url": "https://www.academictransfer.com/en/jobs/?q=food",
-   "match": "/jobs/",
-   "country": "Netherlands"
   },
   {
    "name": "Nature Careers",
@@ -401,6 +360,91 @@
    "name": "jobs.ac.uk",
    "type": "html",
    "url": "https://www.jobs.ac.uk/search/?keywords=food+science+phd",
+   "match": "/job/"
+  },
+  {
+   "name": "PhDFinder (food)",
+   "type": "rss",
+   "url": "https://phdfinder.com/?s=food&feed=rss2",
+   "match": "/20\\d\\d/\\d\\d/\\d\\d/",
+   "pages": 2
+  },
+  {
+   "name": "PhDFinder (analytical chemistry)",
+   "type": "rss",
+   "url": "https://phdfinder.com/?s=analytical+chemistry&feed=rss2",
+   "match": "/20\\d\\d/\\d\\d/\\d\\d/",
+   "pages": 2
+  },
+  {
+   "name": "Wageningen University",
+   "type": "html",
+   "url": "https://www.wur.nl/en/jobs/vacancies.htm",
+   "match": "/en/vacancy/",
+   "country": "Netherlands"
+  },
+  {
+   "name": "AcademicTransfer (Netherlands)",
+   "type": "html",
+   "url": "https://www.academictransfer.com/en/jobs/?q=food",
+   "match": "/jobs/\\d+/",
+   "country": "Netherlands"
+  },
+  {
+   "name": "EURAXESS (Netherlands food)",
+   "type": "html",
+   "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=Wageningen",
+   "match": "/jobs/\\d+"
+  },
+  {
+   "name": "EURAXESS (Copenhagen)",
+   "type": "html",
+   "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=University%20of%20Copenhagen%20PhD",
+   "match": "/jobs/\\d+"
+  },
+  {
+   "name": "EURAXESS (Denmark food)",
+   "type": "html",
+   "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=Denmark%20food%20PhD",
+   "match": "/jobs/\\d+"
+  },
+  {
+   "name": "EURAXESS (chemometrics)",
+   "type": "html",
+   "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=chemometrics",
+   "match": "/jobs/\\d+"
+  },
+  {
+   "name": "KTH",
+   "type": "html",
+   "url": "https://kth.varbi.com/en/",
+   "match": "jobID",
+   "country": "Sweden"
+  },
+  {
+   "name": "Umeå University",
+   "type": "html",
+   "url": "https://umu.varbi.com/en/",
+   "match": "jobID",
+   "country": "Sweden"
+  },
+  {
+   "name": "Örebro University",
+   "type": "html",
+   "url": "https://www.oru.se/english/career/available-positions/",
+   "match": "rmjob|/job/",
+   "country": "Sweden"
+  },
+  {
+   "name": "jobs.ac.uk (analytical chemistry)",
+   "type": "html",
+   "url": "https://www.jobs.ac.uk/search/?keywords=analytical+chemistry+phd",
+   "match": "/job/"
+  },
+  {
+   "name": "Nature Careers (food)",
+   "type": "html",
+   "url": "https://www.nature.com/naturecareers/jobs/food-science/phd-position/",
    "match": "/job/"
   }
  ]

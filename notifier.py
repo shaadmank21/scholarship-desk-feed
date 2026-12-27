@@ -113,10 +113,21 @@ def matches(title, desc=""):
             and any(w in t for w in k["level"]) and not any(w in t for w in k["exclude"]))
 
 
+def loose_feed(text):
+    """For feeds with broken XML: read each item with patterns instead."""
+    part = lambda tag, block: re.sub(r"^\s*<!\[CDATA\[|\]\]>\s*$", "", (re.search(rf"(?is)<{tag}\b[^>]*>(.*?)</{tag}>", block) or [0, ""])[1])
+    return [{"title": strip_html(part("title", b)), "url": strip_html(part("link", b)), "desc": strip_html(html.unescape(part("description", b)))[:400]}
+            for b in re.findall(r"(?is)<item\b.*?</item>", text)]
+
+
 def parse_feed(xml_text):
     items = []
+    xml_text = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", xml_text)
     xml_text = re.sub(r"&(?!amp;|lt;|gt;|quot;|apos;|#)\w+;", lambda m: html.unescape(m.group(0)).replace("&", "&amp;"), xml_text)  # e.g. &nbsp;
-    root = ET.fromstring(xml_text.encode("utf-8", errors="replace"))
+    try:
+        root = ET.fromstring(re.sub(r"&(?!#?\w+;)", "&amp;", xml_text).encode("utf-8", errors="replace"))
+    except ET.ParseError:
+        return loose_feed(xml_text)
     for it in root.iter():
         tag = it.tag.split("}")[-1]
         if tag not in ("item", "entry"):

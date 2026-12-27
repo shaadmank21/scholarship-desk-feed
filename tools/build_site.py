@@ -20,7 +20,13 @@ def main():
     auto = json.loads(auto_path.read_text(encoding="utf-8")) if auto_path.exists() else []
     det_path = ROOT / "data/details.json"     # overview and course names, also from finder.py
     det = json.loads(det_path.read_text(encoding="utf-8")) if det_path.exists() else {}
-    full = [{**d, "about": x["about"], "courses": x["courses"], "curriculum": x["url"]} if (x := det.get(d["id"])) else d for d in data + auto]
+    def merge(d):       # names entered by hand always win over what the robot collected
+        x = det.get(d["id"])
+        if not x:
+            return d
+        own = bool(d.get("courses"))
+        return {**d, "about": d.get("about") or x["about"], "courses": d["courses"] if own else x["courses"], "curriculum": d.get("curriculum") or x["url"], "robot": not own}
+    full = [merge(d) for d in data + auto]
     checked = max((d.get("verify", {}).get("checked") or "") for d in data)
     built = dt.date.fromisoformat(checked).strftime("%-d %b %Y") if checked else "recently"
     enc = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

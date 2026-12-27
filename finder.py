@@ -248,6 +248,28 @@ def links(page, base, shortest=18):
     return out
 
 
+def raw_links(page, base, match):
+    """Openings that a page keeps in its scripts, not in normal links. The title is taken from the address."""
+    out, seen = [], set()
+    for u in re.findall(r"(?:https?:/)?/[\w./?=&;%:,-]{8,240}", page.replace("\\u002F", "/").replace("\\/", "/")):
+        url = urllib.parse.urljoin(base, html.unescape(u))
+        slug = re.sub(r"[-_]+", " ", max(urllib.parse.urlparse(url).path.split("/"), key=len))
+        if re.search(match, url) and url not in seen and len(re.findall(r"[a-z]{3,}", slug.lower())) >= 3:
+            seen.add(url)
+            out.append({"title": slug[:1].upper() + slug[1:], "url": url, "desc": ""})
+    return out
+
+
+def read_source(s, fetch, parse_feed):
+    got, raw = [], ""
+    for n in range(1, s.get("pages", 1) + 1):   # deeper pages of the same search
+        raw = fetch(s["url"] + (s.get("paging", "&paged={n}").format(n=n, m=n - 1) if n > 1 else ""), 25)
+        got += (parse_feed(raw) if s["type"] == "rss" else []) or links(raw, s["url"])
+    if s.get("match"):
+        got = [g for g in got if re.search(s["match"], g["url"])] or raw_links(raw, s["url"], s["match"])
+    return got, raw
+
+
 SUBJECT = r"(?i)food|chem|analy|nutri|bio|process|safety|statist|engineer|product|sensory|ferment|quality|data|thesis|internship|enzym|toxic|packag|agri|crop|plant|protein|molecul|spectr|research method|innovation|sustainab|physic|dairy|material|environment|machine learning"
 NOT_COURSE = r"(?i)apply|applic|admission|deadline|cookie|contact|news|log ?in|privacy|scholarship|\bfees?\b|visa|alumni|@|https?:|read more|download|faculty of|department of|university|event|vacanc|job|library|campus|linkedin|student life"
 CURRICULUM = r"(?i)curricul|course (list|catalog|overview|content|structure)|\bcourses\b|modules|study (plan|programme|program)\b|(programme|program) (structure|content)|syllab"
@@ -281,11 +303,11 @@ def study_details(cfg, data, old, today, fetch, allowed, log):
     for d in data:
         shared[d.get("official")] = shared.get(d.get("official"), 0) + 1
     age = lambda d: old.get(d["id"], {}).get("checked", "")
-    todo = [d for d in data if d.get("official") and shared[d["official"]] <= 2 and (not age(d) or (today - dt.date.fromisoformat(age(d))).days > 30)]
+    todo = [d for d in data if d.get("official") and not d.get("courses") and shared[d["official"]] <= 2 and (not age(d) or (today - dt.date.fromisoformat(age(d))).days > 30)]
     todo.sort(key=lambda d: (age(d), -d["fit"]["score"]))
     read = 0
     for d in todo[: cfg.get("details_per_run", 25)]:
-        rec, url = {"checked": today.isoformat(), "about": "", "courses": [], "url": d["official"]}, d["official"]
+        rec, url = {"checked": today.isoformat(), "about": "", "courses": [], "url": d.get("curriculum") or d["official"]}, d.get("curriculum") or d["official"]
         try:
             page = fetch(url, 20) if allowed(url) else ""
             m = re.search(r'(?is)<meta[^>]+(?:name|property)=["\'](?:og:)?description["\'][^>]*content=["\'](.*?)["\']', page)
@@ -406,12 +428,7 @@ def run(cfg, state, curated, old, details, today, fetch, parse_feed, log):
         try:
             if not allowed(s["url"]):
                 raise PermissionError("the site asks robots not to read this page")
-            got = []
-            for n in range(1, s.get("pages", 1) + 1):   # deeper pages of the same search
-                raw = fetch(s["url"] + (f"&paged={n}" if n > 1 else ""), 25)
-                got += parse_feed(raw) if s["type"] == "rss" else links(raw, s["url"])
-            if s.get("match"):
-                got = [g for g in got if re.search(s["match"], g["url"])]
+            got, raw = read_source(s, fetch, parse_feed)
             items += [{**g, "source": s["name"], "country": s.get("country", "")} for g in got]
             if not got:
                 log("nothing readable:", s["name"], len(raw), "characters,", [x["url"] for x in links(raw, s["url"], 4)][:12])
