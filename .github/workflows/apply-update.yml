@@ -1,0 +1,50 @@
+name: Apply desk update (one time)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: desk-update
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Apply and check
+        run: |
+          cat > /tmp/fix.py <<'END'
+          import json, re
+          s = open("finder.py", encoding="utf-8").read()
+          for a, b in [
+              ("|paypal|buymeacoffee\"", "|paypal|buymeacoffee|coff\\.ee|ko-fi\""),
+              ("        if here in host or re.search(", "        if here.split(\".\")[0] in x[\"url\"].lower() or re.search("),      # also skips the site's own sponsor links
+              ("        best = best or x[\"url\"]\n", "        if re.search(r\"uni|\\.edu|\\.ac\\.|jobs?\\b|career|recruit|varbi|reachmee|jobbnorge|hr-manager|academictransfer\", host):\n            best = best or x[\"url\"]\n")]:
+              assert s.count(a) == 1, a
+              s = s.replace(a, b)
+          open("finder.py", "w", encoding="utf-8").write(s)
+          A = json.load(open("data/auto.json", encoding="utf-8"))
+          for d in A:
+              if "coff.ee" in d["apply"]:       # no university link was found, so use the listing
+                  d["apply"] = d["official"] = d["listing"]; d["src"] = d["src"][-1:]
+          json.dump(A, open("data/auto.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          T = json.load(open("data/details.json", encoding="utf-8"))
+          T = {k: v for k, v in T.items() if not re.search(r"coff\.ee|fintiba", v["url"])}
+          json.dump(T, open("data/details.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          END
+          python /tmp/fix.py
+          echo "3fbb44e34f7abb7896be4e3368a60553d97876a07dff1faf9097c808a08f544e  finder.py" | sha256sum -c
+          python tools/build_site.py
+      - name: Save
+        run: |
+          git config user.name "scholarship-bot"
+          git config user.email "scholarship-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "Finder: use the listing when no university link is found"
+          git push
