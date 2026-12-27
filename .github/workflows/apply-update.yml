@@ -19,268 +19,42 @@ jobs:
           python-version: "3.12"
       - name: Apply and check
         run: |
-          cat > /tmp/new.js <<'JSEND'
-          /* ---------- your chance, SOP checker, interview practice ---------- */
-          const flat=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase(),weakOf=d=>((d.fit||{}).gaps||[]).find(x=>!/compet|places|seats|slot|stipend|fee|quota|cap of|closes|advert|deadline|expect|listing|confirm|dates|nominat|language|extra year|contact|email|qualify|admission|automatic|round|visib|ielts|english|arabic|turkish|main call|covers it|very selective|generic|1-year|fewer|statement|advisor|^choose/i.test(x));
-          function profOf(d){const c=d.contact,n=((d.hosts||"").match(/(?:Prof\.?|Dr\.?) (?:[A-ZÀ-Ý][\wÀ-ÿ.'’-]+ ?(?:van |de |der |den )?){2,4}/)||[])[0];
-           return c||n?{ti:c&&c.ti!=null?c.ti:/^Dr/.test(n)?"Dr":"Professor",name:c&&c.n||n.replace(/^(Prof|Dr)\.? /,"").trim(),mail:c&&c.e||"",inst:(d.name.split(" – ").pop()||"").replace(/\(.*\)/,"").trim(),cc:(d.flags||[])[0],open:d,topics:[],papers:[]}:null}
-          const evOf=d=>TEV[{"AI/Data":"Machine learning in food",Analytical:"LC-MS and food analysis",Nutrition:"Dietary fibre and health","Food safety":"Food safety"}[(d.fields||[])[0]]]||TEV["By-product valorisation"];
-          const CHC={},CHN=["","Low","Medium","Strong"];
-          function chance(d){if(CHC[d.id])return CHC[d.id];const p=pm(d),m=match(d),c=((d.fit||{}).comp||"").toLowerCase(),up=[],down=[],to=[],w=weakOf(d);let s=p.total-({"very high":20,high:14,"medium-high":8,medium:3}[c]??12);
-           if(p.research>=86)up.push("The work is very close to your thesis and papers");else if(p.research<75)down.push("The research is not very close to yours");
-           if(p.subject>=94)up.push("Your chemistry and food degrees are what they ask for");
-           if(isProf(d)&&p.research>=80){s+=4;up.push("A supervisor decides, so a good email can help you");to.push("Email the supervisor before you apply.")}
-           if(/^(very )?high$/.test(c))down.push(c==="high"?"Many strong applicants":"Very few places and many strong applicants");
-           if((d.english||{}).ielts>=7){s-=10;down.push("It asks for IELTS 7.0 or C1 English and you have 6.5");to.push("Ask if they accept 6.5, or take IELTS again.")}
-           if(/Government/.test(d.type||"")){s-=4;down.push("A government call: grades and complete papers decide, not a professor")}
-           if(m.tier===3){s-=12;down.push("Funding or eligibility is not confirmed yet")}
-           if(w){down.push(w.replace(/\.$/,""));to.push("Answer your weak point in one honest sentence in the letter.")}
-           const n=left(d);if(n!=null&&n>=0&&n<8){s-=5;down.push("Only "+n+" day"+(n===1?"":"s")+" left to prepare")}
-           return CHC[d.id]={s,b:s>=82?3:s>=70?2:1,up,down,to}}
-          const chTag=d=>{const b=chance(d).b;return `<span class="ch c${b}" title="An estimate, not a promise">${CHN[b]} chance</span>`};
-          function toolBlock(d){const c=chance(d),p=profOf(d),B=(k,t,g)=>`<button class="btn ${g||""}" data-act="${k}" data-id="${d.id}">${t}</button>`;
-           return `<div class="block"><h3>Your chance</h3><div class="callout ${c.b>1?"good":"care"}">${chTag(d)}<ul class="list" style="list-style:none;padding-left:0">${c.up.map(x=>`<li>✓ ${esc(x)}</li>`).join("")}${c.down.map(x=>`<li>! ${esc(x)}</li>`).join("")}</ul>${c.to.length?`<b>To improve it</b><ul class="list">${c.to.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}<p class="note" style="margin-bottom:0">This is an estimate from fit, competition, English and time. Nobody can promise a result.</p></div></div>
-           <div class="block"><h3>Tools for this application</h3><div class="row">${p?B("demail","Email "+esc((p.ti==="Professor"?"Prof. ":p.ti?"Dr ":"")+p.name),"go"):""}${B("letter","Draft my letter")}${B("sopchk","Check my SOP")}${B("iv","Practise the interview")}</div></div>`}
-
-          const CLICHE=/\b(since (?:my )?childhood|ever since i|from a young age|passionate|dream(?:ed|t)? of|esteemed|prestigious|world[- ]class|renowned|cutting[- ]edge|delve|testament|pivotal|tapestry|golden opportunity|fast[- ]paced|leverage|embark|state[- ]of[- ]the[- ]art)\b/gi;
-          const PLACES="Wageningen|Lund|Stockholm|Örebro|Uppsala|Copenhagen|Aarhus|DTU|KAUST|FIPDes|EACH|Bioceb|GKS|MEXT|Chevening|Commonwealth|Leuven|BOKU|Reading|Cranfield|Ghent|Tartu|Stipendium|Debrecen|Szeged|Mainz|Algemy|Helsinki|Bologna|Naples|Erasmus|Fulbright|KFUPM|Teagasc|Cork|Dublin".split("|");
-          const NOTNAME=/^(universit|institut|department|laborator|group|food|science|chemi|engineer|technolog|master|joint|erasmus|mundus|with|prof|doctoral|position|student|programme|program|fellowship|scholarship|college|school|division|quality|safety|coord)/;
-          function sopCheck(d,t){const f=flat(t),W=(t.match(/[\p{L}\d][\p{L}\d’'–-]*/gu)||[]).length,job=isPhd(d)&&isProf(d),[lo,hi]=job?[300,600]:[450,1000],R=[],add=(ok,a,b)=>R.push([ok,a,ok===true?"":b]);
-           const has=x=>{const w=(flat(x).match(/[a-z]{4,}/g)||[]);return w.length&&w.filter(k=>f.includes(k.slice(0,7))).length>=Math.ceil(w.length/2)};
-           add(W>=lo&&W<=hi?true:null,`Length: ${W} words`,`Most letters like this have ${lo}–${hi} words. The official limit always wins.`);
-           const nm=(flat(d.short.replace(/^PhD · /,"")+" "+(d.name.split(" – ").pop()||"")).match(/[a-z]{4,}/g)||[]).filter(x=>!NOTNAME.test(x));add(nm.some(x=>f.includes(x)),"Names this "+(isPhd(d)?"place":"programme"),"Write its name: "+d.short.replace(/^PhD · /,"")+".");
-           const p=profOf(d);if(p)add(f.includes(flat(p.name.split(" ").pop())),"Names the supervisor","Mention "+p.name+" and one thing you read from the group.");
-           const T=[...(d.courses||[]),...(d.topics||[])];if(T.length){const hit=T.filter(has),need=Math.min(2,T.length);add(hit.length>=need?true:hit.length?null:false,`Uses its own topics or courses (${hit.length} found)`,"Add from: "+T.filter(x=>!hit.includes(x)).slice(0,4).join("; ")+".")}
-           else add(null,"Uses its own topics or courses","This page has no list yet. Take 2 names from the official page.");
-           add(/sweet[- ]?potato|thesis/i.test(t),"Uses your thesis","Say in one sentence what you did in your MS thesis.");
-           add(/ftir|adulterat|food analytical methods|manuscript|publi(shed|cation)/i.test(t),"Uses your paper","Mention your palm-oil-in-milk paper (Food Analytical Methods, 2025).");
-           add(/hplc|lc[–-]ms|gc[–-]ms|ftir|python|chemometric|neural|bayesian/i.test(t),"Names your methods","Name 2–3 methods you have really used, such as HPLC, LC–MS or Python.");
-           const nums=(t.match(/\b\d+(?:[.,]\d+)?\s?(?:%|\p{L}+)?/gu)||[]).filter(x=>!/^(19|20)\d\d\b/.test(x)).length;add(nums>=2?true:null,"Shows results with numbers","Add 2 real numbers from your own work.");
-           if(isPhd(d))add(/question|gap|unknown|do(es)? not know|unanswered|unclear|want to (find|learn|understand|study)/i.test(t),"Has a research question","Write the one question you want to answer.");
-           else add(/first master|second master|my ms|previous master|did not (teach|cover)|new skill/i.test(t),"Explains why another master's","Say what your first MS did not teach and this one does.");
-           add(/bangladesh|after (the|my|this|graduat)|career|long[- ]term|in five years/i.test(t),"Says what you do after","Add one concrete plan for after the degree.");
-           if(/erasmus/i.test(d.type+d.name)){const H=(d.hosts||"").split(/[→,·+;()]/).map(x=>(flat(x).match(/[a-z]{4,}/g)||[]).filter(y=>!NOTNAME.test(y))).filter(x=>x.length);add(H.filter(x=>x.some(y=>f.includes(y))).length>=2,"Gives a reason for each university on the route","Name at least 2 of its universities or cities, with a reason for each.")}
-           const own=flat(JSON.stringify([d.name,d.short,d.hosts,d.country,d.type,d.fit,d.courses,d.topics])),wrong=PLACES.filter(x=>new RegExp("(^|[^\\p{L}])"+x+"(?![\\p{L}])","u").test(t)&&!own.includes(flat(x)));add(!wrong.length,"No other programme's name","Found: "+wrong.join(", ")+". Did you copy this from another letter?");
-           const br=t.match(/\[[^\]]{2,}\]/g)||[];add(!br.length,"No empty [brackets] left","Fill in "+br.length+" part"+(br.length>1?"s":"")+" in [brackets].");
-           const cl=[...new Set((t.match(CLICHE)||[]).map(x=>x.toLowerCase()))];add(cl.length?null:true,"No worn-out phrases","Replace with facts: "+cl.join(", ")+".");
-           const lg=t.split(/(?<=[.!?])\s+/).filter(x=>x.split(/\s+/).length>35).length;add(lg?null:true,"Sentences are easy to read",lg+" sentence"+(lg>1?"s are":" is")+" longer than 35 words. Split "+(lg>1?"them":"it")+".");
-           if(/ielts[^.]{0,40}\b(7|7\.[05]|8)\b/i.test(t))add(false,"IELTS score","You said your score is 6.5, but the text shows a higher number.");
-           return R.sort((a,b)=>(a[0]===true)-(b[0]===true)||(a[0]===null)-(b[0]===null))}
-          function sopBox(id,txt){const d=byId(id);S.sop=S.sop||{};modal(`<div class="boxhead"><h3>Check my SOP for ${esc(d.short)}</h3><button class="btn sm plain" data-act="mclose" aria-label="Close">${ico("x")}</button></div><div style="padding:16px 18px"><p class="note" style="margin-top:0">Paste your statement or letter. It stays in this browser and is not sent anywhere.</p><textarea class="inp" id="letterTxt" aria-label="Your statement" style="min-height:220px">${esc(txt!=null?txt:S.sop[id]||"")}</textarea><div class="row" style="margin:10px 0"><button class="btn go" data-act="soprun" data-id="${id}">Check it</button><button class="btn" data-act="copyletter">Copy text</button></div><div id="sopOut" aria-live="polite"></div></div>`,true)}
-          function sopRun(id){const t=$("#letterTxt").value.trim();if(t.length<40){$("#sopOut").innerHTML=`<p class="note">Paste your text first.</p>`;return}S.sop=S.sop||{};S.sop[id]=t;save();const R=sopCheck(byId(id),t),ok=R.filter(r=>r[0]===true).length;
-           $("#sopOut").innerHTML=`<p><b>${ok} of ${R.length} checks passed.</b> Fix the ones at the top first.</p><div class="rules">${R.map(([v,a,b])=>`<div class="rule"><span class="${v===true?"ok":v===false?"no":"q"}">${v===true?"✓":v===false?"✕":"!"}</span><div>${esc(a)}${b?`<small>${esc(b)}</small>`:""}</div></div>`).join("")}</div><p class="note">This finds missing parts. It cannot judge if your ideas are good, so ask a teacher or a friend to read it too.</p>`;$("#sopOut").scrollIntoView({block:"nearest"})}
-
-          const NEAR=[[/machine|model|data|predict|learning|quantitative/i,"AI/Data"],[/spectro|lc|gc\b|hplc|chromat|analy|metrolog|measur/i,"Analytical"],[/ferment|enzym|hydroly|microb|protein|biolog/i,"Biotech"],[/health|nutri|digest|gut/i,"Nutrition"],[/safety|contamin|toxic|risk/i,"Food safety"],[/design|innovation|product|packag/i,"Product design"],[/waste|side stream|by-product|circular|bioeconomy|sustain|clean/i,"Bioeconomy"],[/./,"Food"]];
-          const METHODQ={Analytical:["How would you validate an LC–MS or HPLC method?",["Selectivity, linearity, detection and quantification limits","Accuracy by recovery tests, precision on the same day and on different days","Matrix effects: use an internal standard or matrix-matched calibration"]],
-           "AI/Data":["Your dataset is small. How do you know your model is not overfitted?",["Keep a test set that the model never sees","Use cross-validation and compare with a simple model first","Say honestly where the model stops being reliable"]],
-           Food:["How would you move your process from the lab to a larger scale?",["What changes: heat transfer, mixing, time and energy cost","Keep the yield and the function of the ingredient as your two targets","Test one middle step before the pilot plant"]],
-           Biotech:["How do you choose the enzyme, pH, temperature and time?",["Start from what the plant cell wall or protein is made of","Use a design of experiments, not one factor at a time","Always run a control without enzyme"]],
-           Nutrition:["What can a mouse study show, and what can it not show?",["It shows direction and a possible mechanism, not a human dose","Explain your control groups and the ethics approval","Say which human or cell test should come next"]],
-           "Food safety":["How do you make sure a test for adulteration can be trusted?",["Use real samples from different places and seasons","Report false positives and false negatives, not only accuracy","Confirm a few samples with a second method"]]};
-          function ivQs(d){const phd=isPhd(d),T=(d.topics||[]).concat(phd?[]:d.courses||[]).slice(0,3),w=weakOf(d),p=profOf(d),nx=x=>EVID[NEAR.find(m=>m[0].test(x))[1]],Q=[];
-           Q.push(["Tell us about yourself in two minutes.",["BSc in Chemistry, then MS in Food Processing and Preservation at HSTU","One project in two sentences: "+EVID.Bioeconomy,"Finish with why you want this "+(phd?"project":"programme")+", not with your hobbies"]]);
-           Q.push([phd?"Why this project, and why our group?":"Why this programme, and not one in your own country?",[...((d.fit||{}).why||[]).slice(0,2),p?"Name one recent paper from "+p.name+" and what you liked in it":"Name one course or lab that you cannot find at home"]]);
-           T.forEach(x=>Q.push([`What do you already know about “${x}”?`,["Explain it in one simple sentence first","Your nearest experience: "+nx(x),"Say what you would read or try in the first month"]]));
-           (d.fields||[]).filter(x=>METHODQ[x]).slice(0,2).forEach(x=>Q.push(METHODQ[x]));
-           Q.push(["Tell us about an experiment that failed.",["Choose a real one from your thesis","What you expected, what happened, how you found the reason","What you do differently now"]]);
-           if(w&&!/cgpa/i.test(w))Q.push([`This may not fit perfectly: “${w.split(/;|: | – |, but /)[0].replace(/\.$/,"")}”. What do you say?`,["Agree that it is true, in a few words","Give the closest thing you have done"+(w.includes(";")?":"+w.split(";")[1].replace(/\.$/,""):""),"Say how you will learn the rest, and by when"]]);
-           Q.push(["Your BSc CGPA is 3.05. Why?",["Do not blame anyone. One sentence of reason is enough","Then show the change: MS CGPA 3.516, a published paper, manuscripts under review"]]);
-           if(!phd)Q.push(["You already have a master's. Why another one?",["Name two skills your MS did not give you","Link them to one course here","Never say that you only want to go abroad"]]);
-           Q.push(["What will you do after you finish?",["One clear job or research goal","How Bangladesh gains from it","Aspire Bangladesh shows that you can organise people"]]);
-           Q.push(["Do you have any questions for us?",phd?["How often will we meet, and who else works on this project?",/18|licentiate|extended|continues/i.test(d.duration||"")?"What decides if the contract is extended to the full PhD?":"Is the salary or stipend secured for the whole PhD?","Is a visa or relocation cost covered?"]:["How do past students find thesis places and jobs?","Can I choose the track after the first semester?","Is anything not covered by the scholarship?"]]);return Q}
-          let IV={id:"",i:0,show:0,t:0};
-          function ivBox(){const d=byId(IV.id),Q=ivQs(d);IV.i=Math.max(0,Math.min(IV.i,Q.length-1));clearInterval(IV.t);const [q,P]=Q[IV.i];
-           modal(`<div class="boxhead"><h3>Interview practice: ${esc(d.short)}</h3><button class="btn sm plain" data-act="mclose" aria-label="Close">${ico("x")}</button></div><div style="padding:16px 18px"><div class="note">Question ${IV.i+1} of ${Q.length}</div><h3 style="font:700 22px/1.3 var(--display);margin:6px 0 14px">${esc(q)}</h3><p class="note">Answer out loud for up to two minutes. Then open the points and compare.</p><div class="row"><button class="btn go" data-act="ivtime"><span id="ivT">Start 2 minutes</span></button><button class="btn" data-act="ivshow">${IV.show?"Hide":"Show"} points</button></div>${IV.show?`<div class="callout good" style="margin-top:12px"><ul class="list">${P.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}<div class="row" style="margin-top:16px;justify-content:space-between"><button class="btn" data-act="ivprev" ${IV.i?"":"disabled"}>Back</button><button class="btn go" data-act="ivnext" ${IV.i<Q.length-1?"":"disabled"}>Next question</button></div><p class="note" style="margin-bottom:0">These are likely questions made from the advert and your CV. The real ones may differ. <button class="btn sm plain" data-act="ivcopy">Copy all questions</button></p></div>`)}
-          function ivTime(){clearInterval(IV.t);let n=120;const f=()=>{const e=$("#ivT");if(!e||!$("#modal").classList.contains("open"))return clearInterval(IV.t);e.textContent=n>0?Math.floor(n/60)+":"+String(n%60).padStart(2,"0"):"Time is up. Start again";if(n--<=0)clearInterval(IV.t)};f();IV.t=setInterval(f,1000)}
-
-          JSEND
           cat > /tmp/fix.py <<'END'
-          import json, re, sys, urllib.robotparser
-          sys.path.insert(0, ".")
+          import hashlib, json, re
 
           def edit(path, pairs):
               s = open(path, encoding="utf-8").read()
               for a, b in pairs:
-                  if isinstance(a, tuple):
-                      i = s.index(a[0]); s = s[:i] + b + s[s.index(a[1], i):]
-                  else:
-                      assert s.count(a) == 1, (path, s.count(a), a[:70]); s = s.replace(a, b)
+                  assert s.count(a) == 1, (path, s.count(a), a[:70]); s = s.replace(a, b)
               open(path, "w", encoding="utf-8").write(s)
 
-          # ---- 1. records checked on the adverts, 27 December 2026
-          P = "data/opportunities.json"
-          data = json.load(open(P, encoding="utf-8")); D = {d["id"]: d for d in data}
-          def up(i, **k):
-              for key, v in k.items():
-                  D[i][key] = {**D[i][key], **v} if isinstance(v, dict) and isinstance(D[i].get(key), dict) else v
-          def official(url, label, note, level="Official"):
-              return {"official": url, "apply": url, "src": [{"t": label, "u": url}], "verify": {"level": level, "checked": "2026-12-27", "note": note}}
-          wpay = {"stip": {"amt": 3204, "cur": "EUR", "per": "month"}, "tuition": "No tuition: this is a salaried job", "total": "Salaried PhD job: €3,204 gross a month at the start, rising to €4,051, plus 8.3% year-end bonus"}
-          W = "https://www.wur.nl/en/vacancy/"
-          wbd = {"note": "No nationality limit in the advert. The university helps with the visa."}
-          up("phd-wur-fungal", **official(W + "phd-valorising-agricultural-crop-side-streams-consumer-foods", "WUR vacancy (official)", "Read on the official vacancy: pay, contract, degree and English. Text says 18 January, the table says 19. Use 18."),
-             funding=wpay, bd=wbd, duration="18 months, then extended if your work is good", result="First interviews in the second half of January", contact={"n": "Mirjam Kabel", "ti": "Dr", "e": "mirjam.kabel@wur.nl"})
-          up("phd-wur-oilseed", **official(W + "phd-fungal-transformation-oilseed-press-cakes-consumer-foods", "WUR vacancy (official)", "Read on the official vacancy: pay, contract, degree and English."),
-             funding=wpay, bd=wbd, duration="18 months, then extended if your work is good", result="Interviews in early February", contact={"n": "Oscar van Mastrigt", "ti": "Dr", "e": "oscar.vanmastrigt@wur.nl"}, topics=["fungal fermentation of press cakes", "consumer foods from oilseed by-products", "food microbiology"])
-          D["phd-wur-oilseed"]["fit"]["gaps"] = ["Mostly fermentation and microbiology.", "Asks for an excellent study record."]
-          up("phd-su-hrms", **official("https://su.varbi.com/se/what:job/jobID:998874/", "Stockholm University advert (official)", "Read on the official advert. The salary is fixed but the amount is not shown."),
-             english={"text": "Good spoken and written English; no test score stated"}, contact={"n": "Anneli Kruve", "ti": "Professor", "e": "anneli.kruve@su.se"})
-          D["phd-su-hrms"]["fit"].update(gaps=["Also involves organic synthesis.", "Needs 240 credits, 60 of them advanced, with a thesis of at least 30 credits. Check your transcript."], plan=["Upload a personal letter and your CV in the online form.", "Lead with chemometrics and machine learning results."])
-          up("phd-lund-food", official="https://lu.varbi.com/en/what:job/jobID:999230/", cautions=[], intake="1 March 2027 or as agreed", contact={"n": "Andreas Håkansson", "ti": "", "e": "andreas.hakansson@food.lth.se"},
-             src=[{"t": "Lund application form (official)", "u": D["phd-lund-food"]["apply"]}, *D["phd-lund-food"]["src"]], verify={"level": "Official", "checked": "2026-12-27", "note": "The Lund form is open. Closes 10 January 2027, 22:59 UTC (11 January, 04:59 in Dhaka)."}, bd={"note": "The advert does not mention nationality. You would need a residence permit."})
-          reach = "https://web103.reachmee.com/ext/I003/354/main?site=12&validator=fe5113edcdf298b951d93f1ee85f632e&lang=UK&rmpage=job&rmjob=13137"
-          yeung = {"n": "Leo Yeung", "ti": "Professor", "e": "Leo.Yeung@oru.se"}
-          up("phd-orebro-pfas2", **official(reach, "Örebro University advert (official)", "Read on the official advert. The salary is not stated."), contact=yeung, intake="Spring 2027", topics=["new ways to destroy PFAS", "LC– and GC–MS/MS analysis", "multivariate statistics"],
-             english={"text": "You can apply in English; no test score stated"}, cautions=["It starts as a licentiate (half a PhD). The full doctorate follows only if the money allows.", "Certificates need an authorised translation if they are not in English or Swedish."])
-          up("phd-orebro-pfas1", contact=yeung, intake="Spring 2027", official="https://www.oru.se/english/career/available-positions/", duration="Ends with a doctoral degree, by the listing", topics=["heat treatment of PFAS waste", "LC– and GC–MS/MS analysis", "multivariate statistics"],
-             funding={"stip": {"amt": 33300, "cur": "SEK", "per": "month"}, "total": "Paid doctoral job, about SEK 33,300 a month by the listing"}, verify={"level": "Secondary", "checked": "2026-12-27", "note": "Pay and degree come from an academicjobs.com listing that seems to be this position. Confirm on the Örebro page."},
-             src=[{"t": "Örebro vacancies (official)", "u": "https://www.oru.se/english/career/available-positions/"}, {"t": "Listing with pay", "u": "https://www.academicjobs.com/university-jobs/doctoral-student-in-chemistry-orebro-county/1048217"}])
-          up("phd-foodbiosystems", **official("https://www.cranfield.ac.uk/research/phd/foodbiosystems", "Cranfield page (official)", "Cranfield gives 25 January 2027; 24 January is used to be safe. The stipend is from a listing."), intake="6 September 2027",
-             funding={"tuition": "Most partners charge funded international students the UK rate. Reading does not, so you would pay the difference there."}, cautions=["At most 30% of the places can go to international students.", "Do not choose Reading as your main university unless you can pay the fee difference."],
-             english={"text": "Set by each partner. Brunel's page mentions IELTS 7.0"}, bd={"note": "International applicants can apply, up to 30% of places."})
-          D["phd-foodbiosystems"]["src"].append({"t": "Programme website", "u": "https://research.reading.ac.uk/foodbiosystems/"})
-          D["phd-foodbiosystems"]["fit"]["plan"] = ["Choose a project outside Reading.", "Ask that university: is my whole fee covered?"]
-          up("phd-algemy", **official("https://euraxess.ec.europa.eu/jobs/488344", "Company advert on EURAXESS", "Read on the company's own advert. The salary is not stated."), english={"text": "Good English; no test score stated"}, duration="Full-time temporary contract, 40 hours a week")
-          D["phd-algemy"]["fit"]["gaps"] = ["Microalgae would be a new raw material for you.", "Asks for an average mark of at least 6.5 out of 10."]
-          D["phd-kaust"]["verify"]["note"] = "The official timeline shows 3 January 2027 for round 2 and says dates may change. The PhD stipend comes from 2027 guides."
-          up("phd-mpgc", english={"text": "Proof of English is needed. The site gives TOEFL iBT 60 or another test"})
-          for d in data:      # this news page was removed from the official site
-              for k in ("apply", "official"):
-                  if "stipendiumhungaricum.hu/news/" in (d.get(k) or ""): d[k] = "https://stipendiumhungaricum.hu/"
-              for x in d.get("src", []):
-                  if "stipendiumhungaricum.hu/news/" in x["u"]: x["u"] = "https://stipendiumhungaricum.hu/"
-
-          # ---- 2. real course names and tracks
-          up("each", curriculum="https://each.ut.ee/EACH/the-study-program/", courses=["Practical Chemical Analysis", "Modern Metrology", "Advanced Mass Spectrometry (Uppsala)", "Practical Works in Chemical Analysis and Metrology", "Measuring and Instrumentation", "Structural Analysis I", "Industrial analytical chemistry module (Lyon)"],
-             about="A two-year master's in analytical chemistry. Year 1 is in Tartu, then you move to Uppsala, Åbo or Lyon for a specialisation.")
-          up("fipdes", curriculum="https://www.fipdes.eu/?First-year-11", courses=["Food Science and Technology", "Transversal Innovation Project I and II", "Culinary Innovation", "Sustainability", "R&D Project Management", "Senior Project in Food and Packaging Innovation (Lund)", "Packaging Material Science (Lund)"],
-             topics=["Food Design and Engineering (AgroParisTech)", "Food Packaging Design and Logistics (Lund)", "Healthy Food Design (Naples)"], coursesNote="Some names come from 2021–2024 course documents, so check the current page before you use them.")
-          up("bioceb", curriculum="https://www.universite-paris-saclay.fr/en/education/master/integrative-biology-and-physiology/m1-biomass-engineering-bioeconomy", courses=["Sustainable and cleaner production"], topics=["green chemistry (TalTech)", "biomass engineering (AgroParisTech)", "life cycle analysis"])
-          up("sh-mate-fsqe", topics=["modern test methods for food safety and quality", "food safety risk analysis", "food chain and operation", "economic and human knowledge"])
-          json.dump(data, open(P, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-
-          edit("tools/build_site.py", [("""    full = [{**d, "about": x["about"], "courses": x["courses"], "curriculum": x["url"]} if (x := det.get(d["id"])) else d for d in data + auto]""",
-          """    def merge(d):       # names entered by hand always win over what the robot collected
-                  x = det.get(d["id"])
-                  if not x:
-                      return d
-                  own = bool(d.get("courses"))
-                  return {**d, "about": d.get("about") or x["about"], "courses": d["courses"] if own else x["courses"], "curriculum": d.get("curriculum") or x["url"], "robot": not own}
-              full = [merge(d) for d in data + auto]""")])
-
-          # ---- 3. sources
-          edit("notifier.py", [(("def parse_feed(xml_text):", "    for it in root.iter():"), r'''def loose_feed(text):
-              """For feeds with broken XML: read each item with patterns instead."""
-              part = lambda tag, block: re.sub(r"^\s*<!\[CDATA\[|\]\]>\s*$", "", (re.search(rf"(?is)<{tag}\b[^>]*>(.*?)</{tag}>", block) or [0, ""])[1])
-              return [{"title": strip_html(part("title", b)), "url": strip_html(part("link", b)), "desc": strip_html(html.unescape(part("description", b)))[:400]}
-                      for b in re.findall(r"(?is)<item\b.*?</item>", text)]
-
-
-          def parse_feed(xml_text):
-              items = []
-              xml_text = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", xml_text)
-              xml_text = re.sub(r"&(?!amp;|lt;|gt;|quot;|apos;|#)\w+;", lambda m: html.unescape(m.group(0)).replace("&", "&amp;"), xml_text)  # e.g. &nbsp;
-              try:
-                  root = ET.fromstring(re.sub(r"&(?!#?\w+;)", "&amp;", xml_text).encode("utf-8", errors="replace"))
-              except ET.ParseError:
-                  return loose_feed(xml_text)
-          ''')])
-          edit("finder.py", [("SUBJECT = r\"(?i)food|", r'''def raw_links(page, base, match):
-              """Openings that a page keeps in its scripts, not in normal links. The title is taken from the address."""
-              out, seen = [], set()
-              for u in re.findall(r"(?:https?:/)?/[\w./?=&;%:,-]{8,240}", page.replace("\\u002F", "/").replace("\\/", "/")):
-                  url = urllib.parse.urljoin(base, html.unescape(u))
-                  slug = re.sub(r"[-_]+", " ", max(urllib.parse.urlparse(url).path.split("/"), key=len))
-                  if re.search(match, url) and url not in seen and len(re.findall(r"[a-z]{3,}", slug.lower())) >= 3:
-                      seen.add(url)
-                      out.append({"title": slug[:1].upper() + slug[1:], "url": url, "desc": ""})
-              return out
-
-
-          def read_source(s, fetch, parse_feed):
-              got, raw = [], ""
-              for n in range(1, s.get("pages", 1) + 1):   # deeper pages of the same search
-                  raw = fetch(s["url"] + (s.get("paging", "&paged={n}").format(n=n, m=n - 1) if n > 1 else ""), 25)
-                  got += (parse_feed(raw) if s["type"] == "rss" else []) or links(raw, s["url"])
-              if s.get("match"):
-                  got = [g for g in got if re.search(s["match"], g["url"])] or raw_links(raw, s["url"], s["match"])
-              return got, raw
-
-
-          SUBJECT = r"(?i)food|'''),
-              (("            got = []\n            for n in range(1, s.get(\"pages\"", "            items += [{**g,"), "            got, raw = read_source(s, fetch, parse_feed)\n"),
-              ('todo = [d for d in data if d.get("official") and', 'todo = [d for d in data if d.get("official") and not d.get("courses") and'),
-              ('"courses": [], "url": d["official"]}, d["official"]', '"courses": [], "url": d.get("curriculum") or d["official"]}, d.get("curriculum") or d["official"]')])
-
+          edit("finder.py", [
+              ("|schema\\.org|cloudflare\"", "|schema\\.org|cloudflare|partner\\.|affiliat|fintiba|expatrio|mawista|coracle|amazon|amzn|grammarly|wise\\.com|preply|udemy|coursera|patreon|paypal|buymeacoffee\"   # adverts and shops, never the university"),
+              ("|flavou?r|ft-?ir|spectroscop\"", "|flavou?r|ft-?ir|(?:infrared|raman|nir|food) spectroscop\""),
+              ("|robot|langlands\"", "|robot|langlands|rare earth|metallurg|lithium|(?:enzyme|protein|molecular) design|synthetic biology\""),
+              ("    pay = re.search(r\"(?:€", "    pays = re.finditer(r\"(?:€"),
+              ("(?:month|year|annum))?\", text.lower())\n", "(?:month|year|annum))?\", text.lower())\n    pay = next((p for p in pays if int(\"0\" + re.sub(r\"\\D\", \"\", re.split(r\"[.,]\\d\\d?(?!\\d)\", re.search(r\"\\d[\\d., ]*\", p.group(0)).group(0))[0])) >= 400), None)   # small sums are fees\n"),
+              ("        raw = fetch(s[\"url\"] +", "        time.sleep(s.get(\"pause\", 0))\n        raw = fetch(s[\"url\"] +"),
+          ])
+          s = open("finder.py", encoding="utf-8").read()
+          if not re.search(r"(?m)^import time$", s):
+              open("finder.py", "w", encoding="utf-8").write(s.replace("import urllib.parse\n", "import time\nimport urllib.parse\n", 1))
           C = json.load(open("config.json", encoding="utf-8"))
-          keep = [s for s in C["sources"] if not s["name"].startswith(("PhDScanner", "PhDFinder (", "Wageningen", "University of Copenhagen", "AcademicTransfer"))]
-          eu = "https://euraxess.ec.europa.eu/jobs/search?keywords="
-          for s in keep:
-              if s["name"].startswith("EURAXESS"): s.update(pages=2, paging="&page={m}")
-          blog = r"/20\d\d/\d\d/\d\d/"
-          def H(name, url, match, country=None, **k): return {"name": name, "type": "html", "url": url, "match": match, **({"country": country} if country else {}), **k}
-          try_ = [{"name": f"PhDFinder ({n})", "type": "rss", "url": f"https://phdfinder.com/?s={q}&feed=rss2", "match": blog, "pages": 2} for n, q in (("food", "food"), ("analytical chemistry", "analytical+chemistry"))]
-          try_ += [H("Wageningen University", "https://www.wur.nl/en/jobs/vacancies.htm", "/en/vacancy/", "Netherlands"), H("Wageningen University", "https://www.wur.nl/en/jobs", "/en/vacancy/", "Netherlands"), H("Wageningen University", "https://www.wur.nl/sitemap.xml", "/en/vacancy/", "Netherlands"),
-            H("AcademicTransfer (Netherlands)", "https://www.academictransfer.com/en/jobs/?q=food", r"/jobs/\d+/", "Netherlands"), H("AcademicTransfer (Netherlands)", "https://www.academictransfer.com/en/jobs/", r"/jobs/\d+/", "Netherlands"), H("AcademicTransfer (Netherlands)", "https://www.academictransfer.com/sitemap.xml", r"/jobs/\d+/", "Netherlands"),
-            H("EURAXESS (Netherlands food)", eu + "Wageningen", r"/jobs/\d+"), H("EURAXESS (Copenhagen)", eu + "University%20of%20Copenhagen%20PhD", r"/jobs/\d+"), H("EURAXESS (Denmark food)", eu + "Denmark%20food%20PhD", r"/jobs/\d+"), H("EURAXESS (chemometrics)", eu + "chemometrics", r"/jobs/\d+"),
-            H("KTH", "https://kth.varbi.com/en/", "jobID", "Sweden"), H("Umeå University", "https://umu.varbi.com/en/", "jobID", "Sweden"), H("Örebro University", "https://www.oru.se/english/career/available-positions/", "rmjob|/job/", "Sweden"),
-            H("jobs.ac.uk (analytical chemistry)", "https://www.jobs.ac.uk/search/?keywords=analytical+chemistry+phd", "/job/"), H("Nature Careers (food)", "https://www.nature.com/naturecareers/jobs/food-science/phd-position/", "/job/")]
-          if "--offline" not in sys.argv:         # only sources that really answer a robot are added
-              import finder, notifier
-              have = set()
-              for s in try_:
-                  if s["name"] in have: continue
-                  try:
-                      host = "/".join(s["url"].split("/")[:3]); rp = urllib.robotparser.RobotFileParser()
-                      try: rp.parse(notifier.fetch(host + "/robots.txt", 12).splitlines())
-                      except Exception: rp.parse([])
-                      assert rp.can_fetch("ScholarshipDeskNotifier", s["url"]), "robots not allowed"
-                      got, raw = finder.read_source(s, notifier.fetch, notifier.parse_feed)
-                      print("TEST", s["name"], s["url"], len(raw), len(got), [g["title"][:60] for g in got[:3]])
-                      if len(got) >= 2: keep.append(s); have.add(s["name"])
-                  except Exception as e: print("TEST", s["name"], s["url"], "failed:", str(e)[:80])
-          C["sources"] = keep
+          for x in C["sources"]:
+              if x["name"].startswith("EURAXESS"):
+                  x["pause"] = 6; x.pop("pages", None); x.pop("paging", None)
           json.dump(C, open("config.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-
-          # ---- 4. the website
-          new = open("/tmp/new.js", encoding="utf-8").read()
-          B = lambda k, t: '<button class="btn sm" data-act="%s" data-id="${d.id}">%s</button>' % (k, t)
-          edit("site/desk_template.html", [
-            ("/* ---------- modals ---------- */", new + "/* ---------- modals ---------- */"),
-            (".sect{margin:0;", ".ch{display:inline-block;font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:99px;background:var(--soft);color:var(--muted)}.ch.c3{background:var(--field);color:var(--surface)}.ch.c2{color:var(--field)}.cov td:nth-child(2){overflow-wrap:anywhere}\n.sect{margin:0;"),
-            (("function openProfs(){", "const tracked="), "function openProfs(){return EVERY.filter(d=>isProf(d)&&(left(d)==null||left(d)>=0)).map(profOf).filter(Boolean)}\n"),
-            ('ev=TEV[tp]||(d?"my MS thesis turned sweet-potato-leaf waste into a functional food ingredient, using HPLC, LC–MS and Python models":', 'nm=(p.ti===""?"":(p.ti||"Professor")+" ")+(p.n||p.name),ev=TEV[tp]||(d?evOf(d):'),
-            ('Dear ${p.ti||"Professor"} ${p.n||p.name},', "Dear ${nm},"), ('Dear ${p.ti||"Professor"} ${p.name},', "Dear ${nm},"),
-            ("my IELTS score is 6.5.\\n\\n${d?", "my IELTS score is 6.5.${d&&(d.english||{}).ielts>=7?\" The advert asks for more than this. Would you still accept my application?\":\"\"}\\n\\n${d?"),
-            ('data-act="copyletter">Copy email</button>', 'data-act="copyletter">Copy email</button>${p.mail||p.e?`<a class="btn" href="mailto:${esc(p.mail||p.e)}">Write to ${esc(p.mail||p.e)}</a>`:""}'),
-            ('u:p.inst||"",e:""', 'u:p.inst||"",e:p.mail||""'),
-            ('["stipend","Highest stipend"]]', '["stipend","Highest stipend"],["chance","Best chance"]]'),
-            ("(fit.weak=(fit.gaps||[]).find(x=>!/compet|places|seats|stipend|fee|quota|closes|advert|deadline/i.test(x)))", "(fit.weak=weakOf(d))"),
-            ("const key={deadline:", "const key={chance:d=>-chance(d).s,deadline:"),
-            ("${pmTag(d)}<span>${matchTag(mm,d)}</span></div></div>", "${pmTag(d)}${chTag(d)}<span>${matchTag(mm,d)}</span></div></div>"),
-            ('["Eligibility",d=>matchTag(match(d),d)]', '["Your chance",d=>chTag(d)],["Eligibility",d=>matchTag(match(d),d)]'),
-            ('<button class="btn" data-act="letter" data-id="${id}">${ico("doc")}Draft my letter</button></div></div>', "</div></div>"),
-            ('${[["At a glance","Key facts"]', '${[["Your chance","Your chance"],["Tools","Tools"],["At a glance","Key facts"]'),
-            (' <div class="block"><h3>At a glance</h3>', ' ${toolBlock(d)}\n <div class="block"><h3>At a glance</h3>'),
-            ("<b>Project topics</b>", '<b>${isPhd(d)?"Project topics":"Subjects and tracks"}</b>'),
-            ('${C.length?`<p class="note">Collected automatically, so check the names before you use them.</p>`:""}', '${C.length&&(d.robot||d.coursesNote)?`<p class="note">${esc(d.coursesNote||"Collected automatically, so check the names before you use them.")}</p>`:""}'),
-            ('data-id="${d.id}">Copy this guide</button>', 'data-id="${d.id}">Copy this guide</button><button class="btn" data-act="sopchk" data-id="${d.id}">Check my SOP</button>'),
-            ('data-act="letter" data-id="${d.id}">Draft letter</button>', 'data-act="letter" data-id="${d.id}">Draft letter</button>' + B("sopchk", "Check SOP") + B("iv", "Interview")),
-            ('<button class="btn go" data-act="copyletter">Copy letter</button>', '<button class="btn go" data-act="copyletter">Copy letter</button><button class="btn" data-act="sopfrom" data-id="${id}">Check this letter</button>'),
-            ('toast("Letter copied")', 'toast("Copied")'),
-            ("  letter(){letter(d.id)},", '''  letter(){letter(d.id)},demail(){const p=profOf(byId(d.id));if(p){track(p);pmail(p)}},sopchk(){sopBox(d.id)},soprun(){sopRun(d.id)},sopfrom(){sopBox(d.id,$("#letterTxt").value)},
-            iv(){IV={id:d.id,i:0,show:0,t:IV.t};ivBox()},ivshow(){IV.show=!IV.show;ivBox()},ivnext(){IV.i++;IV.show=0;ivBox()},ivprev(){IV.i--;IV.show=0;ivBox()},ivtime:ivTime,
-            ivcopy(){navigator.clipboard.writeText(ivQs(byId(IV.id)).map(([q,P],i)=>(i+1)+". "+q+"\\n- "+P.join("\\n- ")).join("\\n\\n")).then(()=>toast("Questions copied"),()=>toast("Copy did not work in this browser"))},'''),
-            ("and how cleanly you meet the requirements (20%).</p>", "and how cleanly you meet the requirements (20%).</p>\n  <p><b>Your chance</b> starts from profile match, then goes down for strong competition, IELTS 7.0 and little time, and up when one supervisor decides. It is an estimate, not a promise.</p>")])
+          # read again the finds whose link went to an advert for a visa service
+          A = json.load(open("data/auto.json", encoding="utf-8")); S = json.load(open("state/state.json", encoding="utf-8"))
+          json.dump([d for d in A if "fintiba" not in d["apply"]], open("data/auto.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          for d in A:
+              if "fintiba" in d["apply"]: S["auto_seen"].pop(hashlib.sha1(d["listing"].encode()).hexdigest()[:16], None)
+          json.dump(S, open("state/state.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
           print("ok")
           END
           python /tmp/fix.py
-          echo "2a2c53f784009aab0a4c96d0f8a4c09ca86a8261cd4adda306785eeec1968357  finder.py" | sha256sum -c
-          echo "9f14d6b8a89cc6e0f886ef5662c85dda8037c7cdf0eb378b407932174886a674  notifier.py" | sha256sum -c
-          echo "29c2c10404947d854949180a0e5ec6b81efc7315881e169a26bbd35979a46313  tools/build_site.py" | sha256sum -c
-          echo "8c16c9a60a1da4d4b856067caf3944fba711124ada841ebb49e22f579372da11  site/desk_template.html" | sha256sum -c
-          echo "368a20060a531321ae97c3c097d93ab2775ba15d33c63a7c63b37bf87621ed8a  data/opportunities.json" | sha256sum -c
-          python -m py_compile finder.py notifier.py
+          echo "da3f78cb3b36d25f887100e24f292eb5b3523be280ddf130ae491e8302057d72  finder.py" | sha256sum -c
+          python -m py_compile finder.py
           rm -rf __pycache__
           python tools/build_site.py
       - name: Save
@@ -288,5 +62,5 @@ jobs:
           git config user.name "scholarship-bot"
           git config user.email "scholarship-bot@users.noreply.github.com"
           git add -A
-          git commit -m "Checked January PhDs, new sources, SOP checker, chance score, interview practice"
+          git commit -m "Finder: no advertising links, no small fees as funding, slower EURAXESS reading"
           git push
