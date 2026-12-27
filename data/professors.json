@@ -1,1 +1,90 @@
-[]
+[
+ {
+  "id": "A5033066083",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Enzymatic hydrolysis of lumpfish (Cyclopterus lumpus) meat: effect of enzyme selection on protein recovery and hydrolysate properties for side-stream valorization",
+    "u": "https://doi.org/10.3389/fsufs.2026.1875940",
+    "y": 2026
+   },
+   {
+    "t": "Effect of ultrasonication and use of aminopeptidase from Aeromonas proteolytica on quality parameters of fish protein hydrolysates from side streams of Atlantic mackerel (Scomber scombrus)",
+    "u": "https://doi.org/10.3389/fnut.2025.1591672",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Turid Rustad",
+  "inst": "Norwegian University of Science and Technology",
+  "cc": "NO"
+ },
+ {
+  "id": "A5073609562",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Chemical composition and opportunities for sustainable valorization of cork industry byproducts",
+    "u": "https://doi.org/10.1016/j.biombioe.2026.110511",
+    "y": 2026
+   },
+   {
+    "t": "Recovery of essential oils, polyphenols, fermentable sugars, and pectin from orange residues: Evaluation of extraction methodologies and characterization of value-added bioactive compounds",
+    "u": "https://doi.org/10.1016/j.seppur.2024.130590",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Solange Inês Mussatto",
+  "inst": "Technical University of Denmark",
+  "cc": "DK"
+ },
+ {
+  "id": "A5085927329",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Impact of ultrasound–enzyme pretreatment sequence on recovery and functionality of proteins from an oat fiber-rich side stream",
+    "u": "https://doi.org/10.1016/j.fochx.2025.103452",
+    "y": 2025
+   },
+   {
+    "t": "Environmental Sustainability Assessment of pH-Shift Technology for Recovering Proteins from Diverse Fish Solid Side Streams",
+    "u": "https://doi.org/10.3390/su17010323",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Mehdi Abdollahi",
+  "inst": "Chalmers University of Technology",
+  "cc": "SE"
+ },
+ {
+  "id": "A5016175037",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Exploring the Variability in Phenolic Compounds and Antioxidant Capacity in Olive Oil By-Products: A Path to Sustainable Valorization",
+    "u": "https://doi.org/10.3390/antiox13121470",
+    "y": 2024
+   },
+   {
+    "t": "Valorisation of Winery By-Products: Revealing the Polyphenolic Profile of Grape Stems and Their Inhibitory Effects on Skin Aging-Enzymes for Cosmetic and Pharmaceutical Applications",
+    "u": "https://doi.org/10.3390/molecules29225437",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Ana Barros",
+  "inst": "University of Trás-os-Montes and Alto Douro",
+  "cc": "PT"
+ }
+]
