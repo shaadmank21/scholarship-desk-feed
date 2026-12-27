@@ -6,6 +6,9 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: desk-update
+
 jobs:
   apply:
     runs-on: ubuntu-latest
@@ -14,17 +17,138 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Apply the two upgrade scripts in this repository and rebuild the page
+      - name: Stricter rules for the finder
         run: |
-          python upgrade1.py
-          python upgrade2.py
-          python -m py_compile notifier.py finder.py
+          cat > /tmp/fix.py <<'END'
+          import json, re
+
+          def edit(path, pairs):
+              s = open(path, encoding="utf-8").read()
+              for old, new in pairs:
+                  if isinstance(old, tuple):      # replace a whole block, from one marker up to the next
+                      a = s.index(old[0]); s = s[:a] + new + s[s.index(old[1], a):]
+                  else:
+                      assert s.count(old) == 1, (path, s.count(old), old[:60])
+                      s = s.replace(old, new)
+              open(path, "w", encoding="utf-8").write(s)
+
+          edit("finder.py", [
+              (r'|wales|\breading\b|', "|wales|university of reading|"), ("|dublin|cork|", "|dublin|university college cork|"), (r"|epfl|bern\b", "|epfl"), ('r"hungary|', 'r"hungar(y|ian)|'),
+              ('for m in [re.search(p, part.lower())] if m]', r'for m in [re.search(rf"\b(?:{p})(?![a-z]{{3}})", part.lower())] if m]'),
+              ("out = re.search(OUTSIDE, part.lower())", r'out = re.search(rf"\b(?:{OUTSIDE})", part.lower())'),
+              (r'''    (26, 12, r"protein (extract|fraction|ingredient)\w*|plant[- ](based|protein)|alternative protein|ferment|enzym|ultraso", "Biotech",''',
+               r'''    (38, 14, r"protein (extract|fraction|ingredient)\w*|plant[- ](based|protein)|alternative protein", "Biotech", "Protein extraction and ingredients, close to your lab work"),
+              (26, 12, r"ferment|enzym|ultraso|extraction", "Biotech",'''),
+              ("def words(text):", r'''def main_part(page):
+              """The advert itself, without menus, sidebars and page footers."""
+              page = re.sub(r"(?is)<(script|style|noscript|nav|footer|aside|select|svg)\b.*?</\1>", " ", page or "")
+              for tag in ("article", "main"):
+                  m = re.search(rf"(?is)<{tag}\b.*</{tag}>", page)
+                  if m and len(clean(m.group(0))) > 700:
+                      return m.group(0)
+              return page
+
+
+          def words(text):'''),
+              (r'(\d{1,2})[./-](\d{1,2})[./-](\d{4})", text):', r'(\d{1,2})[./-](\d{1,2})[./-](\d{4}|\d{2})\b", text):'),
+              ("d = dt.date(int(g[11]), int(g[10]), int(g[9]))", "d = dt.date(int(g[11]) + (2000 if len(g[11]) == 2 else 0), int(g[10]), int(g[9]))"),
+              (("def deadline(text, today):", "def where("), r'''CLOSED = r"(?i)(?:position|vacancy|job|call|advert|listing|applications?)(?: is| are| has| have)?(?: now| been)* (?:closed|expired|filled)|no longer (?:available|accepting|open)|deadline (?:has )?passed"
+
+
+          def deadline(text, today):
+              """Return (iso date or None, expired). The first date after a deadline word is the deadline."""
+              for m in re.finditer(r"(?i)deadline|clos(?:es?|ing)\b|apply (?:by|before|until)|applications? (?:due|by|until)|last (?:date|day|application)|submitted (?:by|no later than)|expires|valid until", text):
+                  near = dates(text[m.end():m.end() + 70])[:1]
+                  if near and (near[0] - today).days < 500:
+                      return (near[0].isoformat(), False) if near[0] >= today else (None, True)
+              return None, bool(re.search(CLOSED, text[:6000]))
+
+
+          '''),
+              ('FUNDED = r"', r'''UK_FEES = r"(?:home|uk|uk/\w+|uk/republic of ireland|uk/roi)\W{0,3}(?:level |rate )?(?:tuition )?(?:fees?|rate|level)\b|(?:uk|home) (?:students|applicants|candidates)(?! ?(?:,|and|&) ?(?:eu|international|overseas))|cover the difference|difference between"
+          OPEN_WORLD = r"international (?:students|applicants|candidates)|overseas (?:students|applicants|candidates)|(?:all|any) nationalit|worldwide|all over the world"
+          FUNDED = r"'''),
+              (("    due, expired = deadline(text, today)", "    ielts, mail"), '''    if place[0] == "United Kingdom" and (re.search(UK_FEES, text.lower()) or not re.search(OPEN_WORLD, text.lower())):
+                  return None, "UK fees or UK students only"
+              checks = [deadline(t, today) for t in (item.get("official_text", ""), page, item.get("desc", "")) if t]
+              if any(expired for _, expired in checks):
+                  return None, "closed"
+              due = next((d for d, _ in checks if d), None)
+          '''),
+              ("STOP = set(", r'''OFF_FIELD = r"biodivers|governance|landscape|policy|policies|drought|climate|ecolog|livestock|animal|veterinar|\bsoil|forest|decision[- ]making|breeding|gender|econom(?:ic|y)|urban|water management|robot|langlands"
+          STOP = set('''),
+              ("    total, why, fields, in_title = 34, [], [], False", r'''    if re.search(OFF_FIELD, t) and not any(re.search(p, t) for h, _, p, _, _ in TOPICS if h >= 36):
+                  return 0, [], ["Food"]
+              total, why, fields, in_title = 34, [], [], bool(re.search(r"\bfood|\bchemistry|\bbiotech", t))'''),
+              ('in_title or field != "AI/Data"', "in_title or head >= 24"), ("elif re.search(pat, b):", "elif len(re.findall(pat, b)) >= 2:"),
+              ('start.group(1).strip() if start else ""', 're.sub(r"(?i)^(?:(?:date|is|from|on|the|as|of|by) )+", "", start.group(1).strip()) if start else ""'),
+              ("page = clean(raw)[:9000]", "page = clean(main_part(raw))[:9000]"),
+              ('page += " " + clean(fetch(own, 20))[:14000]', 'it["official_text"] = clean(main_part(fetch(own, 20)))[:14000]'),
+              ('(item.get("desc", "") + " " + page).strip()', '" ".join((item.get("desc", ""), page, item.get("official_text", ""))).strip()'),
+              (("def courses_in(page):", "def study_details("), r'''CREDIT = r"(?i)\b\d{1,2}(?:[.,]\d)? ?(?:ects|credits?|cr\b|cp\b)|\b[A-Z]{2,5}[- ]?\d{3,5}\b"
+
+
+          def courses_in(page):
+              """Course names, only from lines that also show credits or a course code. Anything else is usually a menu."""
+              out = []
+              for m in re.finditer(r"(?is)<(tr|li|h3|h4|h5|p)\b[^>]*>(.*?)</\1>", page):
+                  line = clean(re.sub(r"(?i)</t[dh]>", " | ", m.group(2)))
+                  if len(line) > 160 or not re.search(CREDIT, line):
+                      continue
+                  for t in line.split(" | "):
+                      t = re.sub(r"\(\s*\)", "", re.sub(CREDIT, "", t)).strip(" -–:;,.|()")
+                      if 8 <= len(t) <= 80 and 2 <= len(t.split()) <= 10 and re.search(SUBJECT, t) and not re.search(NOT_COURSE, t):
+                          if t.lower() not in {x.lower() for x in out}:
+                              out.append(t)
+                          break
+              return out[:14] if len(out) >= 4 else []
+
+
+          DULL = r"(?i)^(explore|apply|list of|start working|thank you|welcome|find|search|browse|sign|log ?in|we use)\b|cookie|apply now|javascript|top job board|browser"
+
+
+          '''),
+              (("            about = clean(m.group(1)) if m else", '            rec["about"]'), r'''            page = main_part(page)
+                      about = next((p for p in [clean(m.group(1)) if m else ""] + [clean(x) for x in re.findall(r"(?is)<p\b[^>]*>(.*?)</p>", page)] if len(p) > 80 and re.search(SUBJECT, p) and not re.search(DULL, p)), "")
+          '''),
+              ("more = courses_in(fetch(u, 20))", "more = courses_in(main_part(fetch(u, 20)))"), ("log, per_run=2):", "log, per_run=4):"), ('"per_page": 60', '"per_page": 100'),
+              ('            health.append({"name": s["name"], "ok": True, "items": len(got)})', '''            if not got:
+                          log("nothing readable:", s["name"], len(raw), "characters,", [x["url"] for x in links(raw, s["url"], 4)][:12])
+                      health.append({"name": s["name"], "ok": bool(got), "items": len(got), **({} if got else {"note": "the site opened, but shows no openings to a robot"})})'''),
+          ])
+          edit("notifier.py", [('    root = ET.fromstring(xml_text.encode(', r'''    xml_text = re.sub(r"&(?!amp;|lt;|gt;|quot;|apos;|#)\w+;", lambda m: html.unescape(m.group(0)).replace("&", "&amp;"), xml_text)  # e.g. &nbsp;
+              root = ET.fromstring(xml_text.encode(''')])
+
+          save = lambda path, x: open(path, "w", encoding="utf-8").write(json.dumps(x, ensure_ascii=False, indent=1))
+          c = json.load(open("config.json", encoding="utf-8"))
+          src = [s for s in c["sources"] if not s["name"].startswith(("Academic Positions", "ApplyKite"))]     # these sites refuse robots
+          at = 1 + [s["name"] for s in src].index("EURAXESS (analytical chemistry)")
+          src[at:at] = [{"name": f"EURAXESS ({q})", "type": "html", "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=" + q.replace(" ", "%20"), "match": "/jobs/\\d+"}
+                        for q in ("food engineering", "functional food", "by-product valorisation", "mass spectrometry", "fermentation food", "nutrition PhD")]
+          c["sources"] = src
+          save("config.json", c)
+
+          # read every advert again with the new rules; keep the one opening that passed a check by hand
+          auto = [d for d in json.load(open("data/auto.json", encoding="utf-8")) if "insect-frass" in d["apply"]]
+          for d in auto:
+              d["intake"] = "1 February 2027"
+          save("data/auto.json", auto)
+          save("data/details.json", {})
+          st = json.load(open("state/state.json", encoding="utf-8"))
+          st["auto_seen"] = {}
+          save("state/state.json", st)
+          END
+          python /tmp/fix.py
+          echo "c3ded974604db01a203e92503cee0b10a65588e947007157cc8cf0997391fcaa  finder.py" | sha256sum -c
+          echo "455f3b9ffcfa3c47b1eab2dec8795e72d9543e10b6cbff1099bb5032c116a27d  notifier.py" | sha256sum -c
+          echo "d29083f64e426f68add586aba8e3eccdfafe2f53caf1cb8301fa427b18ac65ac  config.json" | sha256sum -c
+          python -m py_compile finder.py notifier.py
+          rm -rf __pycache__
           python tools/build_site.py
-      - name: Save, and remove the one-time scripts
+      - name: Save
         run: |
           git config user.name "scholarship-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git rm -q upgrade1.py upgrade2.py
           git add -A
-          git commit -m "Desk update: PhD openings, professors page, automatic finder"
+          git commit -m "Finder: strict deadline, UK-fee, country and subject checks; no menu items as courses"
           git push
