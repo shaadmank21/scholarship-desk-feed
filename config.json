@@ -22,7 +22,17 @@
   "gks-embassy",
   "aap-shikoku",
   "ust-kfri",
-  "mext-bd"
+  "mext-bd",
+  "phd-wur-protein",
+  "phd-wur-fungal",
+  "phd-boku-ohmic",
+  "phd-inphinit",
+  "phd-lund-food",
+  "phd-aarhus-flavour",
+  "phd-su-hrms",
+  "phd-sh",
+  "phd-gks",
+  "phd-teagasc"
  ],
  "min_fit": 75,
  "max_pages": 40,
@@ -35,7 +45,13 @@
   "https://www.scholars4dev.com/feed/",
   "https://opportunitydesk.org/feed/",
   "https://www.mastere.tn/en/feed/",
-  "https://erasmusscholarship.com/feed/"
+  "https://erasmusscholarship.com/feed/",
+  "https://news.google.com/rss/search?q=PhD+position+%22food+science%22+funded+2027&hl=en",
+  "https://news.google.com/rss/search?q=PhD+position+%22analytical+chemistry%22+OR+%22food+chemistry%22+funded+2027&hl=en",
+  "https://phdfinder.com/feed/",
+  "https://agristok.net/feed/",
+  "https://researchersjob.com/feed/",
+  "https://opportunitiesforyouth.org/feed/"
  ],
  "keywords": {
   "field": [
@@ -72,19 +88,28 @@
    "erasmus mundus",
    "monthly allowance",
    "full funding",
-   "fellowship"
+   "fellowship",
+   "funded",
+   "salary",
+   "salaried",
+   "studentship",
+   "doctoral position",
+   "phd position"
   ],
   "level": [
    "master",
    "msc",
    "m.sc",
    "postgraduate",
-   "graduate"
+   "graduate",
+   "phd",
+   "ph.d",
+   "doctoral",
+   "doctorate"
   ],
   "exclude": [
    "undergraduate only",
    "bachelor's only",
-   "phd only",
    "postdoc",
    "high school"
   ],
@@ -150,5 +175,223 @@
  "link_ignore_ids": [
   "postech",
   "sustagri"
+ ],
+ "auto_min_fit": 72,
+ "max_open": 60,
+ "max_auto": 80,
+ "email_hour": 8,
+ "sources": [
+  {
+   "name": "PhDFinder",
+   "type": "rss",
+   "url": "https://phdfinder.com/feed/"
+  },
+  {
+   "name": "PhDFinder (food)",
+   "type": "rss",
+   "url": "https://phdfinder.com/?s=food&feed=rss2",
+   "pages": 3
+  },
+  {
+   "name": "PhDFinder (analytical chemistry)",
+   "type": "rss",
+   "url": "https://phdfinder.com/?s=analytical+chemistry&feed=rss2",
+   "pages": 2
+  },
+  {
+   "name": "Agristok",
+   "type": "rss",
+   "url": "https://agristok.net/feed/"
+  },
+  {
+   "name": "ResearchersJob",
+   "type": "rss",
+   "url": "https://researchersjob.com/feed/"
+  },
+  {
+   "name": "ResearchersJob (food)",
+   "type": "rss",
+   "url": "https://researchersjob.com/?s=food&feed=rss2",
+   "pages": 3
+  },
+  {
+   "name": "Opportunities for Youth",
+   "type": "rss",
+   "url": "https://opportunitiesforyouth.org/feed/"
+  },
+  {
+   "name": "Scholars4Dev",
+   "type": "rss",
+   "url": "https://www.scholars4dev.com/feed/"
+  },
+  {
+   "name": "Opportunity Desk",
+   "type": "rss",
+   "url": "https://opportunitydesk.org/feed/"
+  },
+  {
+   "name": "EURAXESS (food)",
+   "type": "html",
+   "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=food%20science",
+   "match": "/jobs/\\d+"
+  },
+  {
+   "name": "EURAXESS (food chemistry)",
+   "type": "html",
+   "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=food%20chemistry",
+   "match": "/jobs/\\d+"
+  },
+  {
+   "name": "EURAXESS (analytical chemistry)",
+   "type": "html",
+   "url": "https://euraxess.ec.europa.eu/jobs/search?keywords=analytical%20chemistry",
+   "match": "/jobs/\\d+"
+  },
+  {
+   "name": "PhDScanner (food)",
+   "type": "html",
+   "url": "https://www.phdscanner.com/phd-vacancies/standard/discipline/Food-Sciences-and-Technology",
+   "match": "/opportunities/"
+  },
+  {
+   "name": "PhDScanner (chemistry)",
+   "type": "html",
+   "url": "https://www.phdscanner.com/phd-vacancies/standard/discipline/Chemistry-(Organic,-Inorganic)",
+   "match": "/opportunities/"
+  },
+  {
+   "name": "Wageningen University",
+   "type": "html",
+   "url": "https://www.wur.nl/en/jobs/vacancies.htm",
+   "match": "/vacancy/",
+   "country": "Netherlands"
+  },
+  {
+   "name": "Aarhus University",
+   "type": "html",
+   "url": "https://phd.tech.au.dk/for-applicants/apply-here",
+   "match": "saeropslag",
+   "country": "Denmark"
+  },
+  {
+   "name": "University of Copenhagen",
+   "type": "html",
+   "url": "https://employment.ku.dk/phd/",
+   "match": "show=",
+   "country": "Denmark"
+  },
+  {
+   "name": "Lund University",
+   "type": "html",
+   "url": "https://lu.varbi.com/en/",
+   "match": "jobID",
+   "country": "Sweden"
+  },
+  {
+   "name": "Stockholm University",
+   "type": "html",
+   "url": "https://su.varbi.com/en/",
+   "match": "jobID",
+   "country": "Sweden"
+  },
+  {
+   "name": "Academic Positions (food)",
+   "type": "html",
+   "url": "https://academicpositions.com/jobs/position/phd/field/food-science",
+   "match": "/ad/"
+  },
+  {
+   "name": "Academic Positions (chemistry)",
+   "type": "html",
+   "url": "https://academicpositions.com/jobs/position/phd/field/chemistry",
+   "match": "/ad/"
+  },
+  {
+   "name": "PhDScanner (Wageningen)",
+   "type": "html",
+   "url": "https://www.phdscanner.com/phd-vacancies/standard/Netherlands/Wageningen-University-and-Research",
+   "match": "/opportunities/",
+   "country": "Netherlands"
+  },
+  {
+   "name": "PhDScanner (Denmark)",
+   "type": "html",
+   "url": "https://www.phdscanner.com/phd-vacancies/standard/Denmark",
+   "match": "/opportunities/",
+   "country": "Denmark"
+  },
+  {
+   "name": "ApplyKite (USA professors)",
+   "type": "html",
+   "url": "https://www.applykite.com/search/positions/all/united-states/nutrition",
+   "match": "/positions/",
+   "country": "USA"
+  },
+  {
+   "name": "ApplyKite (Germany)",
+   "type": "html",
+   "url": "https://www.applykite.com/search/positions/all/germany/nutrition",
+   "match": "/positions/",
+   "country": "Germany"
+  },
+  {
+   "name": "AcademicTransfer (Netherlands)",
+   "type": "html",
+   "url": "https://www.academictransfer.com/en/jobs/?q=food",
+   "match": "/jobs/",
+   "country": "Netherlands"
+  },
+  {
+   "name": "Nature Careers",
+   "type": "html",
+   "url": "https://www.nature.com/naturecareers/jobs/chemistry/phd-position/",
+   "match": "/job/"
+  },
+  {
+   "name": "KU Leuven",
+   "type": "html",
+   "url": "https://www.kuleuven.be/personeel/jobsite/jobs/phd?lang=en",
+   "match": "/jobs/",
+   "country": "Belgium"
+  },
+  {
+   "name": "Max Planck",
+   "type": "html",
+   "url": "https://www.mpg.de/jobboard",
+   "country": "Germany"
+  },
+  {
+   "name": "DTU",
+   "type": "html",
+   "url": "https://www.dtu.dk/english/about/job-and-career/vacant-positions",
+   "country": "Denmark"
+  },
+  {
+   "name": "SLU",
+   "type": "html",
+   "url": "https://www.slu.se/en/about-slu/work-at-slu/jobs-vacancies/",
+   "country": "Sweden"
+  },
+  {
+   "name": "Scholar Idea",
+   "type": "rss",
+   "url": "https://scholaridea.com/feed/"
+  },
+  {
+   "name": "VacancyEdu",
+   "type": "rss",
+   "url": "https://vacancyedu.com/feed/"
+  },
+  {
+   "name": "Opportunities Corners",
+   "type": "rss",
+   "url": "https://opportunitiescorners.com/feed/"
+  },
+  {
+   "name": "jobs.ac.uk",
+   "type": "html",
+   "url": "https://www.jobs.ac.uk/search/?keywords=food+science+phd",
+   "match": "/job/"
+  }
  ]
 }

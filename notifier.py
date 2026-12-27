@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Scholarship Desk notifier.
 
-Runs once a day (GitHub Actions) and:
+Runs every 3 hours (GitHub Actions; at most one email a day) and:
   1. emails deadline reminders for your opportunities (30/14/7/3/1/0 days before by default),
-  2. searches RSS feeds for NEW fully funded master's leads that match your fields,
+  2. searches RSS feeds for NEW fully funded master's and PhD leads that match your fields,
   3. watches official pages and tells you when one changes (re-check the deadline!),
   4. checks every apply/official link once a week and flags links that stopped working,
   5. writes data/feed.json, which your Scholarship Desk HTML reads when online.
@@ -26,10 +26,15 @@ import xml.etree.ElementTree as ET
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 
+import finder
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
 DATA_PATH = os.path.join(ROOT, "data", "opportunities.json")
 FEED_PATH = os.path.join(ROOT, "data", "feed.json")
+AUTO_PATH = os.path.join(ROOT, "data", "auto.json")
+DETAILS_PATH = os.path.join(ROOT, "data", "details.json")
+PROFS_PATH = os.path.join(ROOT, "data", "professors.json")
 STATE_PATH = os.path.join(ROOT, "state", "state.json")
 DRY = "--dry-run" in sys.argv or not (os.environ.get("GMAIL_USER") and os.environ.get("GMAIL_APP_PASSWORD"))
 UA = {"User-Agent": "Mozilla/5.0 (ScholarshipDeskNotifier; personal use)"}
@@ -143,7 +148,8 @@ def find_leads(state, known_urls):
             seen.add(it["url"])
             if matches(it["title"], it["desc"]):
                 new.append({"id": hashlib.sha1(it["url"].encode()).hexdigest()[:12], "title": it["title"],
-                            "url": it["url"], "source": host, "found": TODAY.isoformat(), "snippet": it["desc"][:240]})
+                            "url": it["url"], "source": host, "found": TODAY.isoformat(),
+                            "degree": "PhD" if re.search(r"(?i)\bph\.?d|doctora", it["title"]) else "MS", "snippet": it["desc"][:240]})
     state["seen_leads"] = list(seen)[-5000:]
     log(f"{len(new)} new leads")
     return new
@@ -309,7 +315,7 @@ def new_entries(data, state):
 
 
 # ---------------------------------------------------------------- 5. email
-def email_html(hits, upcoming, leads, changed, broken=(), picks=(), added=()):
+def email_html(hits, upcoming, leads, changed, broken=(), picks=(), added=(), found=()):
     def rows(items, cols):
         return "".join("<tr>" + "".join(f"<td style='padding:6px 10px;border-bottom:1px solid #e5e7eb'>{c(i)}</td>" for c in cols) + "</tr>" for i in items)
     link = lambda u, t: f"<a href='{html.escape(u)}'>{html.escape(t)}</a>" if u else html.escape(t)
@@ -317,6 +323,8 @@ def email_html(hits, upcoming, leads, changed, broken=(), picks=(), added=()):
              f"<p style='color:#5C6B63'>Open your desk: <a href='{SITE}'>{SITE}</a></p>"]
     if added:
         parts.append(f"<h3>🎉 New fully funded matches added ({len(added)})</h3>" + "".join(card(d, "NEW") for d in added))
+    if found:
+        parts.append(f"<h3>New matches found automatically ({len(found)})</h3><p style='color:#5C6B63'>Not checked by a person yet. Read the advert and confirm the funding first.</p>" + "".join(card(d, {"Both": "MASTER'S OR PHD", "MS": "MASTER'S"}.get(d["degree"], "PHD") + " · " + "; ".join(d["fit"]["why"][:2])) for d in found))
     if picks:
         parts.append("<h3>⭐ Your best fully funded opportunities right now</h3>" + "".join(card(d) for d in picks))
     if hits:
@@ -338,6 +346,13 @@ def send(subject, body_html):
     if DRY:
         out = os.path.join(ROOT, "state", "last_email.html")
         open(out, "w", encoding="utf-8").write(body_html)
+        if os.environ.get("GITHUB_ACTIONS"):   # no Gmail password saved: let GitHub send the email instead
+            text = re.sub(r"(?is)<a [^>]*href=['\"]([^'\"]+)[^>]*>(.*?)</a>", r"[\2](\1)", body_html)
+            text = re.sub(r"(?i)<h[23][^>]*>", "\n\n### ", text)
+            text = re.sub(r"(?i)</?(div|p|tr|table|h2|h3)[^>]*>", "\n", text)
+            text = html.unescape(re.sub(r"<[^>]+>", " ", text))
+            text = re.sub(r"\n\s*\n+", "\n\n", re.sub(r"[ \t]+", " ", text)).strip()
+            open(os.path.join(ROOT, "state", "notify.md"), "w", encoding="utf-8").write(f"@{CFG.get('github_user', 'shaadmank21')} **{subject}**\n\n{text}"[:60000])
         log(f"DRY RUN – email for {to or '(no address)'} saved to state/last_email.html: {subject}")
         return
     msg = MIMEMultipart("alternative")
@@ -361,22 +376,46 @@ def main():
     link_status, broken = check_links(data, state)
     added = new_entries(data, state)
     picks = top_picks(data)
+    auto, auto_new, sources, details = finder.run(CFG, state, data, load_json(AUTO_PATH, []), load_json(DETAILS_PATH, {}), TODAY, fetch, parse_feed, log)
+    json.dump(auto, open(AUTO_PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(details, open(DETAILS_PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    profs = finder.professors(state, load_json(PROFS_PATH, []), TODAY, fetch, log)
+    json.dump(profs, open(PROFS_PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     old = load_json(FEED_PATH, {}).get("candidates", [])
     cands = [c for c in (leads + old) if relevant_title(c.get("title", ""))][: CFG.get("keep_leads", 150)]
-    feed = {"generated": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).strftime("%Y-%m-%dT%H:%M:%SZ"), "records": data,
+    feed = {"generated": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).strftime("%Y-%m-%dT%H:%M:%SZ"), "records": data + auto, "sources": sources,
             "candidates": cands, "changed_pages": changed,
             "link_status": {k: {"bad": v.get("bad", False), "checked": v.get("checked", "")} for k, v in link_status.items()}}
     json.dump(feed, open(FEED_PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
-    digest_day = TODAY.weekday() == CFG.get("digest_weekday", 0)  # 0 = Monday
-    if added or hits or leads or changed or broken or digest_day or "--force-email" in sys.argv:
-        bits = [f"{len(added)} new fully funded match(es)" if added else "", f"{len(hits)} reminder(s)" if hits else "", f"{len(leads)} new lead(s)" if leads else "",
-                f"{len(changed)} page change(s)" if changed else "", f"{len(broken)} broken link(s)" if broken else ""]
-        subj = "Scholarships: " + (", ".join(b for b in bits if b) or "weekly summary")
-        send(subj, email_html(hits, upcoming, leads, changed, broken, picks, added))
+    # news found between emails is kept, so the page can update often while the email stays once a day
+    pend = state.setdefault("pending", {"leads": [], "changed": [], "broken": [], "added": [], "auto": []})
+    pend["auto"] = pend.get("auto", []) + [d["id"] for d in auto_new]
+    pend["leads"] += leads
+    pend["changed"] += [c for c in changed if c["url"] not in {x["url"] for x in pend["changed"]}]
+    pend["broken"] += broken
+    pend["added"] += [d["id"] for d in added]
+    hour = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=6)).hour
+    forced = "--force-email" in sys.argv
+    awake, daily = hour >= CFG.get("email_hour", 8), state.get("last_email") != TODAY.isoformat()
+    fresh = bool(pend["added"] or pend["auto"])   # a new match is emailed on the same run; everything else once a day
+    if forced or (awake and (daily or fresh)):
+        leads, changed, broken = pend["leads"], pend["changed"], pend["broken"]
+        added = [d for d in data if d["id"] in set(pend["added"]) and eligible(d)]
+        found = [d for d in auto if d["id"] in set(pend["auto"])]
+        if not (daily or forced):
+            hits, upcoming, picks = [], [], []
+        digest_day = daily and TODAY.weekday() == CFG.get("digest_weekday", 0)  # 0 = Monday
+        if added or found or hits or leads or changed or broken or digest_day or forced:
+            bits = [f"{len(found)} new match(es) found" if found else "", f"{len(added)} new fully funded match(es)" if added else "", f"{len(hits)} reminder(s)" if hits else "", f"{len(leads)} new lead(s)" if leads else "",
+                    f"{len(changed)} page change(s)" if changed else "", f"{len(broken)} broken link(s)" if broken else ""]
+            subj = "Scholarships: " + (", ".join(b for b in bits if b) or "weekly summary")
+            send(subj, email_html(hits, upcoming, leads, changed, broken, picks, added, found))
+        state["last_email"] = TODAY.isoformat()
+        state["pending"] = {"leads": [], "changed": [], "broken": [], "added": [], "auto": []}
     else:
-        log("nothing to email today")
+        log("email already handled today, or before the email hour")
     state["last_run"] = TODAY.isoformat()
     os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
     json.dump(state, open(STATE_PATH, "w", encoding="utf-8"), indent=1)

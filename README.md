@@ -4,13 +4,15 @@
 
 **Still to do (owner only):** add the three secrets `GMAIL_USER`, `GMAIL_APP_PASSWORD`, `EMAIL_TO` under Settings → Secrets and variables → Actions. Until then the daily run works but saves the email to `state/last_email.html` instead of sending it.
 
-Runs every morning at 08:00 Dhaka on GitHub's free servers and:
+Runs every 3 hours (email at most once a day, after 08:00 Dhaka) on GitHub's free servers and:
 
 1. **Emails you deadline reminders** 30, 14, 7, 3, 1 and 0 days before each tracked deadline.
-2. **Finds new leads**: reads scholarship RSS feeds and Google News, keeps only *fully funded master's* items in
+2. **Finds new leads**: reads scholarship RSS feeds and Google News, keeps only *fully funded master's and PhD* items in
    food / chemistry / agriculture / biotech, and lists them as "unverified leads".
 3. **Watches official pages** of your tracked programmes and tells you when one changes,
    so you can re-check the deadline.
+4. **Finds matching openings by itself** (`finder.py`, no AI service): reads the sites under `sources` in `config.json` and your LinkedIn alert emails,
+   scores each one against the profile, and adds the good ones to the desk as "Found automatically".
 4. **Checks every link once a week.** A link that is gone (page not found, dead website, or a redirect to a
    different site) on two checks in a row is emailed to you and marked "Link issue" in the desk.
    Sites that simply block robots are not reported as broken.
