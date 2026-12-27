@@ -1,5 +1,38 @@
 [
  {
+  "id": "A5026509039",
+  "topics": [
+   "By-product valorisation",
+   "Functional foods and bioactives"
+  ],
+  "papers": [
+   {
+    "t": "Upcycling for a sustainable food future: turning waste into high-value products for nutrition and health",
+    "u": "https://doi.org/10.26599/jfb.2026.95033434",
+    "y": 2026
+   },
+   {
+    "t": "Valorization of Camelina Seed Meal: Ethanolic Ammonium Hydroxide Extraction Coupled With Enzymatic Hydrolysis Enhances Protein Functionality",
+    "u": "https://doi.org/10.1111/1750-3841.71406",
+    "y": 2026
+   },
+   {
+    "t": "Microencapsulation Enhances the Biological Potential, Bioaccessibility, and Intracellular Oxidative Status of Guava Phenolic Extracts",
+    "u": "https://doi.org/10.3390/antiox14111334",
+    "y": 2025
+   },
+   {
+    "t": "Phenolic composition and bioactivities of sea buckthorn (Hippophae rhamnoides L.) fruit and seeds: an unconventional source of natural antioxidants in North America",
+    "u": "https://doi.org/10.1002/jsfa.13386",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Fereidoon Shahidi",
+  "inst": "Memorial University of Newfoundland",
+  "cc": "CA"
+ },
+ {
   "id": "A5056818722",
   "topics": [
    "Functional foods and bioactives"
@@ -193,28 +226,6 @@
   "seen": "2026-12-27",
   "name": "Valérie Orsat",
   "inst": "McGill University",
-  "cc": "CA"
- },
- {
-  "id": "A5026509039",
-  "topics": [
-   "By-product valorisation"
-  ],
-  "papers": [
-   {
-    "t": "Upcycling for a sustainable food future: turning waste into high-value products for nutrition and health",
-    "u": "https://doi.org/10.26599/jfb.2026.95033434",
-    "y": 2026
-   },
-   {
-    "t": "Valorization of Camelina Seed Meal: Ethanolic Ammonium Hydroxide Extraction Coupled With Enzymatic Hydrolysis Enhances Protein Functionality",
-    "u": "https://doi.org/10.1111/1750-3841.71406",
-    "y": 2026
-   }
-  ],
-  "seen": "2026-12-27",
-  "name": "Fereidoon Shahidi",
-  "inst": "Memorial University of Newfoundland",
   "cc": "CA"
  },
  {
@@ -436,5 +447,159 @@
   "name": "Anna Laura Capriotti",
   "inst": "Sapienza University of Rome",
   "cc": "IT"
+ },
+ {
+  "id": "A5090219527",
+  "topics": [
+   "Functional foods and bioactives"
+  ],
+  "papers": [
+   {
+    "t": "Optimization of Roasting Enhances Bioactive Profiles, Antioxidant Activity, and Reduces Lectin Content in Bean Flours: Implications for Functional Plant‐Based Ingredients",
+    "u": "https://doi.org/10.1111/jfpe.70838",
+    "y": 2026
+   },
+   {
+    "t": "Bioactive Recovery from Watermelon Rind Waste Using Ultrasound-Assisted Extraction",
+    "u": "https://doi.org/10.1021/acsfoodscitech.3c00601",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Ilce Gabriela Medina‐Meza",
+  "inst": "University of Kansas Medical Center",
+  "cc": "US"
+ },
+ {
+  "id": "A5043199383",
+  "topics": [
+   "Functional foods and bioactives"
+  ],
+  "papers": [
+   {
+    "t": "Evaluation of Physicochemical Properties, Bioactive Composition, and Antioxidant Activity of Prunus armeniaca L. Cultivars for Functional Food and Nutraceutical Development",
+    "u": "https://doi.org/10.3390/molecules31060988",
+    "y": 2026
+   },
+   {
+    "t": "Phenolic composition and biological activities of Ornithogalum sigmoideum Freyn & Sint. from Black Sea Region",
+    "u": "https://doi.org/10.1007/s11694-026-04151-x",
+    "y": 2026
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Sevgi Kolaylı",
+  "inst": "Karadeniz Technical University",
+  "cc": "TR"
+ },
+ {
+  "id": "A5100444546",
+  "topics": [
+   "Functional foods and bioactives"
+  ],
+  "papers": [
+   {
+    "t": "Comparative Analysis of Chemical Profiles and Bioactive Properties in Six Pigmented and Non-Pigmented Rice Varieties",
+    "u": "https://doi.org/10.3390/chemistry7020058",
+    "y": 2025
+   },
+   {
+    "t": "Artemisia extracts and phytochemicals inhibit glutamate-induced oxidative cell death and upregulate the Nrf2/HO-1 signaling pathway in HT22 neuronal cells",
+    "u": "https://doi.org/10.1016/j.jep.2025.119933",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Sanghyun Lee",
+  "inst": "Chung-Ang University",
+  "cc": "KR"
+ },
+ {
+  "id": "A5052160854",
+  "topics": [
+   "Functional foods and bioactives"
+  ],
+  "papers": [
+   {
+    "t": "Optimization of Bioactive Polysaccharide Extraction from Protaetia brevitarsis seulensis Larvae Using Deep Eutectic Solvents",
+    "u": "https://doi.org/10.1021/acsomega.5c11323",
+    "y": 2026
+   },
+   {
+    "t": "Structural characterization and immune-enhancing properties of an acidic heteroglycan from Protaetia brevitarsis seulensis larvae",
+    "u": "https://doi.org/10.1016/j.fufo.2024.100439",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Dongyup Hahn",
+  "inst": "Kyungpook National University",
+  "cc": "KR"
+ },
+ {
+  "id": "A5065048696",
+  "topics": [
+   "LC-MS and food analysis"
+  ],
+  "papers": [
+   {
+    "t": "Identification of chemical markers for blending phenomena in RAP mastics using FTIR spectroscopy and multivariate discriminant analysis",
+    "u": "https://doi.org/10.1016/j.conbuildmat.2025.141822",
+    "y": 2025
+   },
+   {
+    "t": "Exploration of chemical changes in bituminous mastics induced by aging: insights from FTIR spectroscopy, DSR measurements, and machine learning",
+    "u": "https://doi.org/10.1080/10298436.2024.2418927",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Konrad Mollenhauer",
+  "inst": "University of Kassel",
+  "cc": "DE"
+ },
+ {
+  "id": "A5101547183",
+  "topics": [
+   "LC-MS and food analysis"
+  ],
+  "papers": [
+   {
+    "t": "Chromatographic fingerprinting with diode array detection for screening regulated plants with potency enhancement properties",
+    "u": "https://doi.org/10.1080/19440049.2026.2628934",
+    "y": 2026
+   },
+   {
+    "t": "Mass Spectrometric Fingerprinting to Detect Fraud and Herbal Adulteration in Plant Food Supplements",
+    "u": "https://doi.org/10.3390/molecules30143001",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Eric Deconinck",
+  "inst": "Sciensano (Belgium)",
+  "cc": "BE"
+ },
+ {
+  "id": "A5002534401",
+  "topics": [
+   "LC-MS and food analysis"
+  ],
+  "papers": [
+   {
+    "t": "Detection of Sugar Syrups in Honey Using Untargeted Liquid Chromatography–Mass Spectrometry and Chemometrics",
+    "u": "https://doi.org/10.3390/metabo14110633",
+    "y": 2024
+   },
+   {
+    "t": "Application of untargeted liquid chromatography-mass spectrometry to routine analysis of food using three-dimensional bucketing and machine learning",
+    "u": "https://doi.org/10.1038/s41598-024-67459-y",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-27",
+  "name": "Stephan Seifert",
+  "inst": "Universität Hamburg",
+  "cc": "DE"
  }
 ]

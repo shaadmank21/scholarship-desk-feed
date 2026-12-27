@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T11:38:07Z",
+ "generated": "2026-12-27T12:03:44Z",
  "records": [
   {
    "level": "Central",
@@ -1813,7 +1813,11 @@
    "degree": "MS",
    "opens": "Open now",
    "result": "By mid-July 2027",
-   "prof": false
+   "prof": false,
+   "about": "University of Debrecen, MSc, Food Safety and Quality Engineering, Debrecen, Master of Science, 4 semesters, English",
+   "courses": [],
+   "curriculum": "https://apply.stipendiumhungaricum.hu/courses/course/972-ma-food-safety-and-quality-engineering",
+   "robot": true
   },
   {
    "level": "Central",
@@ -2043,7 +2047,11 @@
    "degree": "MS",
    "opens": "Open now",
    "result": "By mid-July 2027",
-   "prof": false
+   "prof": false,
+   "about": "Hungarian University of Agriculture and Life Sciences (MATE), MSc, Food Science and Technology Engineering (Budapest), Budapest, Master of Science, 4 semesters, English",
+   "courses": [],
+   "curriculum": "https://apply.stipendiumhungaricum.hu/courses/course/915",
+   "robot": true
   },
   {
    "level": "Central",
@@ -5488,7 +5496,11 @@
     "sop": "Name the professor/lab and your matching project."
    },
    "degree": "Both",
-   "prof": false
+   "prof": false,
+   "about": "※ Scholarship packages are subject to change depending on the circumstances of the supporting organization.",
+   "courses": [],
+   "curriculum": "https://en.snu.ac.kr/admission/graduate/scholarships/before_application",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -5684,7 +5696,11 @@
     "sop": "Name the professor/lab and your matching project."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://www.ust.ac.kr/",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -6091,7 +6107,11 @@
     "sop": "—"
    },
    "degree": "Both",
-   "prof": false
+   "prof": false,
+   "about": "Application Guidelines - Graduate School of Agricultural Science , Faculty of Agriculture Kobe University",
+   "courses": [],
+   "curriculum": "https://www.ans.kobe-u.ac.jp/english/nougakubu/admin.html",
+   "robot": true
   },
   {
    "level": "University",
@@ -6195,7 +6215,11 @@
    "degree": "MS",
    "opens": "Open now",
    "result": "By 17 March 2027",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://admissions.kaust.edu.sa/fees-funding",
+   "robot": true
   },
   {
    "level": "University",
@@ -7145,7 +7169,11 @@
     "sop": "Name the lab and a concrete thesis idea."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "Yes. Most students are offered admission into the Food Science Graduate Program with a research assistantship or fellowship.",
+   "courses": [],
+   "curriculum": "https://ag.purdue.edu/department/foodsci/grad-faq.html",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -7244,7 +7272,11 @@
     "sop": "Name the lab and a concrete thesis idea."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "This research-focused degree prepares students for a variety of careers related to food science or for further training in a Ph.D. program. Students will write and defend a Master's Thesis summarizing their work.",
+   "courses": [],
+   "curriculum": "https://www.udel.edu/academics/colleges/canr/departments/animal-and-food-sciences/graduate-programs/food-science-ms-thesis.html",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -7734,7 +7766,11 @@
     "sop": "Name the lab and a concrete thesis idea."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "The MS/Ph.D. Graduate Student Guide and MFT Student Guide and Checklist (pdfs) from the Department of Food Science and Technology contains information useful to prospective students as well as enrolled students.…",
+   "courses": [],
+   "curriculum": "https://foodscience.caes.uga.edu/graduate/future-students.html",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -7833,7 +7869,11 @@
     "sop": "Name the lab and a concrete thesis idea."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "The mission of the Department of Food, Bioprocessing and Nutrition Sciences is to foster and provide premier research, education and outreach efforts in food, bioprocessing and nutrition sciences to improve the…",
+   "courses": [],
+   "curriculum": "https://catalog.ncsu.edu/graduate/agriculture-life-sciences/food-science",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -7933,7 +7973,11 @@
     "sop": "Name the lab and a concrete thesis idea."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "Deadlines, instructions, and more for applying to the Food Science graduate program at Penn State",
+   "courses": [],
+   "curriculum": "https://foodscience.psu.edu/graduate/apply",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -8235,7 +8279,26 @@
     "sop": "Name the lab and a concrete thesis idea."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "The Department of Food Science and Technology suggests students submit applications at least six months before the semester they wish to start. Our deadlines are February 1 (domestic and international) for fall…",
+   "courses": [
+    "Graduate Professionalism in Food Science (fall of your first year",
+    "Biometry or  : Statistics in Research (fall only",
+    "Building Multicultural Competence in Agriculture and Life Sciences",
+    "Biochemistry for the Life Sciences (fall only",
+    "STAT 5### : a second graduate level statistics course",
+    "Food Chemistry (, without lab",
+    "Food Microbiology (, without lab",
+    "Applied Food Microbiology and Sanitation (online",
+    "Epidemiology of Food & Waterborne Diseases (online, annually",
+    "Sensory Evaluation of Foods",
+    "Good Agricultural Practices and Good Manufacturing Practices (online",
+    "?- Food Analysis (graduate, no lab, annually",
+    "Advances in Food Microbiology (no lab, annually",
+    "Global Food Laws and Regulations (online"
+   ],
+   "curriculum": "https://fst.vt.edu/degrees-and-programs/graduate/admission.html",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -8334,7 +8397,11 @@
     "sop": "Name the lab and a concrete thesis idea."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "Students are admitted into the Food Science and Human Nutrition MS Thesis or PHD program by request of a faculty advisor. Students in the FSHN MS Thesis or PHD program will be supported in one or more of the…",
+   "courses": [],
+   "curriculum": "https://fshn.illinois.edu/future-students/financial-support/graduate-financial-support",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -8751,7 +8818,11 @@
     "sop": "Name the project and show the exact methods you already use."
    },
    "degree": "MS",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://teagasc.ie/about/research-innovation/the-walsh-scholars-programme/",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -9347,7 +9418,11 @@
     "sop": "Name the lab and pitch an AI-guided by-product valorisation project close to their work."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://fns.wisc.edu/graduate/food-science-graduate-program/",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -9458,7 +9533,11 @@
     "sop": "Link your sweet-potato-leaf valorisation and in-vivo results to one FST lab's current work."
    },
    "degree": "Both",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://fst.osu.edu/future-students/prospective-graduate-students",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -10647,7 +10726,11 @@
    "topics": [],
    "opens": "Open now",
    "result": "By mid-July 2027",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://stipendiumhungaricum.hu/",
+   "robot": true
   },
   {
    "level": "Central",
@@ -10749,7 +10832,11 @@
    "topics": [],
    "opens": "2027-02-12 (last year's date)",
    "result": "",
-   "prof": false
+   "prof": false,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760090",
+   "robot": true
   },
   {
    "level": "University",
@@ -11280,7 +11367,11 @@
    ],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://www.phdscanner.com/opportunities/phd-vacancies-boku-university-austria-postgraduate-research-associate-30-hweek-phd-position-dc09697d-4ee9-4775-8ffb-99699e3b2639",
+   "robot": true
   },
   {
    "level": "Central",
@@ -11492,7 +11583,11 @@
    ],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://www.owlindex.com/service-explorer/master-explorer/details/f98feef8-4a4b-42a4-b7b4-64ad759d699b/",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -12820,7 +12915,11 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": false
+   "prof": false,
+   "about": "The Graduate Program in Nutrition and Food Science is an interdisciplinary and interdepartmental program administered by the Department of Nutrition and Food Science (NFSC). The program draws upon faculty and…",
+   "courses": [],
+   "curriculum": "https://academiccatalog.umd.edu/graduate/programs/nutrition-food-science-nfsc/",
+   "robot": true
   },
   {
    "level": "University",
@@ -13116,7 +13215,11 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://www.phdscanner.com/phd-vacancies/standard/discipline/Chemistry-(Organic,-Inorganic)",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -13226,7 +13329,11 @@
     "n": "Leo Yeung",
     "ti": "Professor",
     "e": "Leo.Yeung@oru.se"
-   }
+   },
+   "about": "",
+   "courses": [],
+   "curriculum": "https://www.oru.se/english/career/available-positions/",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -13336,7 +13443,11 @@
     "n": "Leo Yeung",
     "ti": "Professor",
     "e": "Leo.Yeung@oru.se"
-   }
+   },
+   "about": "Örebro University and the School of Science and Technology are looking for a doctoral student for the doctoral programme in Chemistry, with an initial focus on licentiate studies and the possibility of extending to a…",
+   "courses": [],
+   "curriculum": "https://web103.reachmee.com/ext/I003/354/main?site=12&validator=fe5113edcdf298b951d93f1ee85f632e&lang=UK&rmpage=job&rmjob=13137",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -13641,7 +13752,11 @@
    "topics": [],
    "opens": "",
    "result": "",
-   "prof": true
+   "prof": true,
+   "about": "",
+   "courses": [],
+   "curriculum": "https://www.phdscanner.com/opportunities/phd-vacancies-university-of-bayreuth-germany-research-assistant-mfd-with-the-opportunity-to-pursue-a-doctorate-54a366c2-7704-43b7-b593-b105dc961dc0",
+   "robot": true
   },
   {
    "level": "Professor/Lab",
@@ -14272,6 +14387,107 @@
    "prof": false
   },
   {
+   "id": "auto-c31f388d92",
+   "auto": true,
+   "found": "2026-12-27",
+   "degree": "MS",
+   "prof": false,
+   "level": "University",
+   "type": "Found automatically",
+   "name": "Portugal – Master Position in Plant-Based Food Biotechnology at UCP",
+   "short": "Portugal – Master Position in Plant-Based Food Biotechnology at UCP",
+   "region": "Europe",
+   "country": "Portugal",
+   "flags": [
+    "PT"
+   ],
+   "hosts": "With Prof. Doutora Manuela Pintado · Source: PhDFinder (food)",
+   "duration": "two years",
+   "intake": "01 February 2027",
+   "deadline": "2027-01-10",
+   "dateStatus": "confirmed",
+   "deadlineTime": "",
+   "fields": [
+    "Biotech",
+    "Nutrition",
+    "Agriculture"
+   ],
+   "funding": {
+    "level": "Full",
+    "tuition": "Confirm on the advert",
+    "stip": {
+     "amt": null,
+     "cur": "EUR",
+     "per": "month",
+     "note": "Advert mentions: €1,359.64 per month"
+    },
+    "travel": "Not stated",
+    "housing": "Not stated",
+    "insurance": "Not stated",
+    "total": "Advert mentions: €1,359.64 per month. Confirm that tuition and living costs are both covered."
+   },
+   "english": {
+    "text": "See the advert",
+    "ielts": null,
+    "moi": null
+   },
+   "fee": {
+    "free": null,
+    "text": "See the advert"
+   },
+   "bd": {
+    "eligible": null,
+    "note": "Confirm on the advert"
+   },
+   "second": {
+    "ok": null,
+    "note": "Confirm on the advert"
+   },
+   "apply": "https://partner.fintiba.com/phdfinder",
+   "official": "https://partner.fintiba.com/phdfinder",
+   "listing": "https://phdfinder.com/2026/12/25/portugal-master-position-in-plant-based-food-biotechnology-at-ucp/",
+   "src": [
+    {
+     "t": "University advert",
+     "u": "https://partner.fintiba.com/phdfinder"
+    },
+    {
+     "t": "PhDFinder (food)",
+     "u": "https://phdfinder.com/2026/12/25/portugal-master-position-in-plant-based-food-biotechnology-at-ucp/"
+    }
+   ],
+   "verify": {
+    "level": "Candidate (found automatically)",
+    "checked": "2026-12-27",
+    "note": "Found by the automatic finder. No person has checked it yet, so read the advert first."
+   },
+   "cautions": [
+    "Found automatically: confirm funding, deadline and eligibility on the advert."
+   ],
+   "docs": [
+    "CV + publication list",
+    "Motivation letter for this project",
+    "Transcripts and degree certificates",
+    "2 referee contacts",
+    "IELTS report"
+   ],
+   "fit": {
+    "score": 97,
+    "comp": "High",
+    "why": [
+     "Protein extraction and ingredients, close to your lab work",
+     "Related to your chemistry and food background",
+     "Extraction, enzymes or fermentation, close to your lab work"
+    ],
+    "gaps": [],
+    "plan": [
+     "Read the full advert.",
+     "Email the professor with a short, specific question."
+    ],
+    "sop": "—"
+   }
+  },
+  {
    "id": "auto-624fd880dd",
    "auto": true,
    "found": "2026-12-27",
@@ -14371,6 +14587,307 @@
    "courses": [],
    "curriculum": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/valorizing-insect-frass-as-biobased-inputs-in-vegetable-production",
    "robot": true
+  },
+  {
+   "id": "auto-8676cef6b6",
+   "auto": true,
+   "found": "2026-12-27",
+   "degree": "PhD",
+   "prof": true,
+   "level": "Professor/Lab",
+   "type": "Found automatically",
+   "name": "Norway – PhD Position in Copper Enzyme Design at NMBU",
+   "short": "Norway – PhD Position in Copper Enzyme Design at NMBU",
+   "region": "Europe",
+   "country": "Norway",
+   "flags": [
+    "NO"
+   ],
+   "hosts": "With Dr. Tom Emrich-Mills · Source: PhDFinder (food)",
+   "duration": "four years",
+   "intake": "First half of 2027",
+   "deadline": "2027-01-24",
+   "dateStatus": "confirmed",
+   "deadlineTime": "",
+   "fields": [
+    "Food",
+    "Biotech",
+    "AI/Data"
+   ],
+   "funding": {
+    "level": "Full",
+    "tuition": "Confirm on the advert",
+    "stip": {
+     "amt": null,
+     "cur": "EUR",
+     "per": "month",
+     "note": "Advert mentions: nok 550,800"
+    },
+    "travel": "Not stated",
+    "housing": "Not stated",
+    "insurance": "Not stated",
+    "total": "Advert mentions: nok 550,800. Confirm that tuition and living costs are both covered."
+   },
+   "english": {
+    "text": "See the advert",
+    "ielts": null,
+    "moi": null
+   },
+   "fee": {
+    "free": null,
+    "text": "See the advert"
+   },
+   "bd": {
+    "eligible": null,
+    "note": "Confirm on the advert"
+   },
+   "second": {
+    "ok": true,
+    "note": "A PhD normally asks for a master's degree."
+   },
+   "apply": "https://partner.fintiba.com/phdfinder",
+   "official": "https://partner.fintiba.com/phdfinder",
+   "listing": "https://phdfinder.com/2026/12/23/norway-phd-position-in-copper-enzyme-design-at-nmbu/",
+   "src": [
+    {
+     "t": "University advert",
+     "u": "https://partner.fintiba.com/phdfinder"
+    },
+    {
+     "t": "PhDFinder (food)",
+     "u": "https://phdfinder.com/2026/12/23/norway-phd-position-in-copper-enzyme-design-at-nmbu/"
+    }
+   ],
+   "verify": {
+    "level": "Candidate (found automatically)",
+    "checked": "2026-12-27",
+    "note": "Found by the automatic finder. No person has checked it yet, so read the advert first."
+   },
+   "cautions": [
+    "Found automatically: confirm funding, deadline and eligibility on the advert."
+   ],
+   "docs": [
+    "CV + publication list",
+    "Motivation letter for this project",
+    "Transcripts and degree certificates",
+    "2 referee contacts",
+    "IELTS report"
+   ],
+   "fit": {
+    "score": 91,
+    "comp": "High",
+    "why": [
+     "Extraction, enzymes or fermentation, close to your lab work",
+     "Food processing and food science, your MS field",
+     "Uses machine learning, which you apply in Python"
+    ],
+    "gaps": [],
+    "plan": [
+     "Read the full advert.",
+     "Email the professor with a short, specific question."
+    ],
+    "sop": "—"
+   }
+  },
+  {
+   "id": "auto-86b5fc6141",
+   "auto": true,
+   "found": "2026-12-27",
+   "degree": "PhD",
+   "prof": true,
+   "level": "Professor/Lab",
+   "type": "Found automatically",
+   "name": "Poland – PhD Position in Rare Earth Elements Extraction at IOC PAS",
+   "short": "Poland – PhD Position in Rare Earth Elements Extraction at IOC PAS",
+   "region": "Europe",
+   "country": "Poland",
+   "flags": [
+    "PL"
+   ],
+   "hosts": "With Dr Kajetan Dąbrowa · Source: PhDFinder (analytical chemistry)",
+   "duration": "two years",
+   "intake": "1 March 2027",
+   "deadline": "2027-01-03",
+   "dateStatus": "confirmed",
+   "deadlineTime": "",
+   "fields": [
+    "Analytical",
+    "Biotech",
+    "Agriculture"
+   ],
+   "funding": {
+    "level": "Full",
+    "tuition": "Confirm on the advert",
+    "stip": {
+     "amt": null,
+     "cur": "EUR",
+     "per": "month",
+     "note": "Advert mentions: € 95.00"
+    },
+    "travel": "Not stated",
+    "housing": "Not stated",
+    "insurance": "Not stated",
+    "total": "Advert mentions: € 95.00. Confirm that tuition and living costs are both covered."
+   },
+   "english": {
+    "text": "See the advert",
+    "ielts": null,
+    "moi": null
+   },
+   "fee": {
+    "free": null,
+    "text": "See the advert"
+   },
+   "bd": {
+    "eligible": null,
+    "note": "Confirm on the advert"
+   },
+   "second": {
+    "ok": true,
+    "note": "A PhD normally asks for a master's degree."
+   },
+   "apply": "https://partner.fintiba.com/phdfinder",
+   "official": "https://partner.fintiba.com/phdfinder",
+   "listing": "https://phdfinder.com/2026/12/24/poland-phd-position-in-rare-earth-elements-extraction-at-ioc-pas/",
+   "src": [
+    {
+     "t": "University advert",
+     "u": "https://partner.fintiba.com/phdfinder"
+    },
+    {
+     "t": "PhDFinder (analytical chemistry)",
+     "u": "https://phdfinder.com/2026/12/24/poland-phd-position-in-rare-earth-elements-extraction-at-ioc-pas/"
+    }
+   ],
+   "verify": {
+    "level": "Candidate (found automatically)",
+    "checked": "2026-12-27",
+    "note": "Found by the automatic finder. No person has checked it yet, so read the advert first."
+   },
+   "cautions": [
+    "Found automatically: confirm funding, deadline and eligibility on the advert."
+   ],
+   "docs": [
+    "CV + publication list",
+    "Motivation letter for this project",
+    "Transcripts and degree certificates",
+    "2 referee contacts",
+    "IELTS report"
+   ],
+   "fit": {
+    "score": 81,
+    "comp": "High",
+    "why": [
+     "Extraction, enzymes or fermentation, close to your lab work",
+     "Uses analytical methods you already know (LC-MS, GC-MS, FTIR, chemometrics)",
+     "Related to your chemistry and food background"
+    ],
+    "gaps": [],
+    "plan": [
+     "Read the full advert.",
+     "Email the professor with a short, specific question."
+    ],
+    "sop": "—"
+   }
+  },
+  {
+   "id": "auto-1cf787a536",
+   "auto": true,
+   "found": "2026-12-27",
+   "degree": "PhD",
+   "prof": true,
+   "level": "Professor/Lab",
+   "type": "Found automatically",
+   "name": "Precision Molecular Spectroscopy",
+   "short": "Precision Molecular Spectroscopy",
+   "region": "Europe",
+   "country": "France",
+   "flags": [
+    "FR"
+   ],
+   "hosts": "With Dr. Bashar Kassar · Source: PhDFinder (analytical chemistry)",
+   "duration": "two years",
+   "intake": "15 February 2027",
+   "deadline": "2027-01-12",
+   "dateStatus": "confirmed",
+   "deadlineTime": "",
+   "fields": [
+    "Analytical",
+    "Agriculture"
+   ],
+   "funding": {
+    "level": "Full",
+    "tuition": "Confirm on the advert",
+    "stip": {
+     "amt": null,
+     "cur": "EUR",
+     "per": "month",
+     "note": "Advert mentions: € 95.00"
+    },
+    "travel": "Not stated",
+    "housing": "Not stated",
+    "insurance": "Not stated",
+    "total": "Advert mentions: € 95.00. Confirm that tuition and living costs are both covered."
+   },
+   "english": {
+    "text": "See the advert",
+    "ielts": null,
+    "moi": null
+   },
+   "fee": {
+    "free": null,
+    "text": "See the advert"
+   },
+   "bd": {
+    "eligible": null,
+    "note": "Confirm on the advert"
+   },
+   "second": {
+    "ok": true,
+    "note": "A PhD normally asks for a master's degree."
+   },
+   "apply": "https://partner.fintiba.com/phdfinder",
+   "official": "https://partner.fintiba.com/phdfinder",
+   "listing": "https://phdfinder.com/2026/12/24/precision-molecular-spectroscopy/",
+   "src": [
+    {
+     "t": "University advert",
+     "u": "https://partner.fintiba.com/phdfinder"
+    },
+    {
+     "t": "PhDFinder (analytical chemistry)",
+     "u": "https://phdfinder.com/2026/12/24/precision-molecular-spectroscopy/"
+    }
+   ],
+   "verify": {
+    "level": "Candidate (found automatically)",
+    "checked": "2026-12-27",
+    "note": "Found by the automatic finder. No person has checked it yet, so read the advert first."
+   },
+   "cautions": [
+    "Found automatically: confirm funding, deadline and eligibility on the advert."
+   ],
+   "docs": [
+    "CV + publication list",
+    "Motivation letter for this project",
+    "Transcripts and degree certificates",
+    "2 referee contacts",
+    "IELTS report"
+   ],
+   "fit": {
+    "score": 75,
+    "comp": "High",
+    "why": [
+     "Uses analytical methods you already know (LC-MS, GC-MS, FTIR, chemometrics)",
+     "Related to your chemistry and food background"
+    ],
+    "gaps": [],
+    "plan": [
+     "Read the full advert.",
+     "Email the professor with a short, specific question."
+    ],
+    "sop": "—"
+   }
   }
  ],
  "sources": [
@@ -14378,18 +14895,6 @@
    "name": "PhDFinder",
    "ok": true,
    "items": 9
-  },
-  {
-   "name": "PhDFinder (food)",
-   "ok": false,
-   "items": 0,
-   "note": "not well-formed (invalid token): line 113, column 51"
-  },
-  {
-   "name": "PhDFinder (analytical chemistry)",
-   "ok": false,
-   "items": 0,
-   "note": "not well-formed (invalid token): line 113, column 51"
   },
   {
    "name": "Agristok",
@@ -14424,76 +14929,56 @@
   {
    "name": "EURAXESS (food)",
    "ok": true,
-   "items": 10
+   "items": 20
   },
   {
    "name": "EURAXESS (food chemistry)",
    "ok": true,
-   "items": 10
+   "items": 20
   },
   {
    "name": "EURAXESS (analytical chemistry)",
    "ok": true,
-   "items": 10
+   "items": 20
   },
   {
    "name": "EURAXESS (food engineering)",
    "ok": true,
-   "items": 10
+   "items": 20
   },
   {
    "name": "EURAXESS (functional food)",
    "ok": true,
-   "items": 10
+   "items": 20
   },
   {
    "name": "EURAXESS (by-product valorisation)",
-   "ok": true,
-   "items": 10
+   "ok": false,
+   "items": 0,
+   "note": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "EURAXESS (mass spectrometry)",
-   "ok": true,
-   "items": 10
+   "ok": false,
+   "items": 0,
+   "note": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "EURAXESS (fermentation food)",
-   "ok": true,
-   "items": 10
+   "ok": false,
+   "items": 0,
+   "note": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "EURAXESS (nutrition PhD)",
-   "ok": true,
-   "items": 10
-  },
-  {
-   "name": "PhDScanner (food)",
    "ok": false,
    "items": 0,
-   "note": "the site opened, but shows no openings to a robot"
-  },
-  {
-   "name": "PhDScanner (chemistry)",
-   "ok": false,
-   "items": 0,
-   "note": "the site opened, but shows no openings to a robot"
-  },
-  {
-   "name": "Wageningen University",
-   "ok": false,
-   "items": 0,
-   "note": "the site opened, but shows no openings to a robot"
+   "note": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Aarhus University",
    "ok": true,
    "items": 11
-  },
-  {
-   "name": "University of Copenhagen",
-   "ok": false,
-   "items": 0,
-   "note": "the site opened, but shows no openings to a robot"
   },
   {
    "name": "Lund University",
@@ -14504,24 +14989,6 @@
    "name": "Stockholm University",
    "ok": true,
    "items": 37
-  },
-  {
-   "name": "PhDScanner (Wageningen)",
-   "ok": false,
-   "items": 0,
-   "note": "the site opened, but shows no openings to a robot"
-  },
-  {
-   "name": "PhDScanner (Denmark)",
-   "ok": false,
-   "items": 0,
-   "note": "the site opened, but shows no openings to a robot"
-  },
-  {
-   "name": "AcademicTransfer (Netherlands)",
-   "ok": false,
-   "items": 0,
-   "note": "the site opened, but shows no openings to a robot"
   },
   {
    "name": "Nature Careers",
@@ -14569,12 +15036,86 @@
    "items": 24
   },
   {
+   "name": "PhDFinder (food)",
+   "ok": true,
+   "items": 20
+  },
+  {
+   "name": "PhDFinder (analytical chemistry)",
+   "ok": true,
+   "items": 20
+  },
+  {
+   "name": "Wageningen University",
+   "ok": true,
+   "items": 50
+  },
+  {
+   "name": "AcademicTransfer (Netherlands)",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "EURAXESS (Netherlands food)",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "EURAXESS (Copenhagen)",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "EURAXESS (Denmark food)",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "EURAXESS (chemometrics)",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "name": "KTH",
+   "ok": true,
+   "items": 94
+  },
+  {
+   "name": "Umeå University",
+   "ok": true,
+   "items": 76
+  },
+  {
+   "name": "Örebro University",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "jobs.ac.uk (analytical chemistry)",
+   "ok": true,
+   "items": 25
+  },
+  {
+   "name": "Nature Careers (food)",
+   "ok": true,
+   "items": 20
+  },
+  {
    "name": "LinkedIn job alerts (from your email)",
    "ok": false,
    "items": 0
   }
  ],
  "candidates": [
+  {
+   "id": "0dfe79791b83",
+   "title": "Germany – PhD Position in Plant Cytoskeleton at MLU Halle-Wittenberg",
+   "url": "https://phdfinder.com/2026/12/27/germany-phd-position-in-plant-cytoskeleton-at-mlu-halle-wittenberg/",
+   "source": "phdfinder.com",
+   "found": "2026-12-27",
+   "degree": "PhD",
+   "snippet": "University: Martin-Luther-University Halle-Wittenberg Country: Germany Deadline: 2027-01-05 Fields: Biology, Biotechnology, Chemistry, Biochemistry, Genetics This PhD position is part of the DFG-funded CytoLink project at Martin-Luther-Univ"
+  },
   {
    "id": "5c0b049526f9",
    "title": "Funded PhD Position in Plant Biochemistry and Cell Biology at TUM, Germany",
@@ -14741,11 +15282,6 @@
   }
  ],
  "changed_pages": [
-  {
-   "name": "KAIST (MS or PhD)",
-   "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
-   "hint": "closed from 12 PM ~ 1PM) | Korean Standard Time (UTC+09:00) Address : #110, E 16-1 (YANG Boon S"
-  },
   {
    "name": "PhD · Teagasc Walsh Scholars",
    "url": "https://teagasc.ie/about/research-innovation/the-walsh-scholars-programme/",
