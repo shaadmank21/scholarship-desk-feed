@@ -105,6 +105,34 @@
   "cc": "TR"
  },
  {
+  "id": "A5019121848",
+  "topics": [
+   "By-product valorisation",
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Green Extraction of Antioxidants from Hazelnut By-products Using Microwave-Assisted Extraction, Ultrasound-Assisted Extraction, and Pressurized Liquid Extraction",
+    "u": "https://doi.org/10.1007/s11947-025-03775-z",
+    "y": 2025
+   },
+   {
+    "t": "Optimization and Modeling of Ultrasound‐ and Microwave‐Assisted Extraction of Turmeric to Efficiently Recover Curcumin and Phenolic Antioxidants Followed by Food Enrichment to Enhance Health‐Promoting",
+    "u": "https://doi.org/10.1002/fsn3.70093",
+    "y": 2025
+   },
+   {
+    "t": "Microwave-assisted extraction of valuable phenolics from sunflower pomace with natural deep eutectic solvents and food applications of the extracts",
+    "u": "https://doi.org/10.1007/s13399-024-05942-2",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Reşat Apak",
+  "inst": "Istanbul University-Cerrahpaşa",
+  "cc": "TR"
+ },
+ {
   "id": "A5056818722",
   "topics": [
    "Functional foods and bioactives"
@@ -648,6 +676,33 @@
   "cc": "ES"
  },
  {
+  "id": "A5081222354",
+  "topics": [
+   "Dietary fibre and health"
+  ],
+  "papers": [
+   {
+    "t": "Specific dietary fibers steer toward distal colonic saccharolytic fermentation using the microbiota of individuals with overweight/obesity",
+    "u": "https://doi.org/10.1016/j.foodres.2025.116271",
+    "y": 2025
+   },
+   {
+    "t": "Intrinsic chicory root fibers modulate colonic microbial butyrate-producing pathways and improve insulin sensitivity in individuals with obesity",
+    "u": "https://doi.org/10.1016/j.xcrm.2025.102237",
+    "y": 2025
+   },
+   {
+    "t": "Distinct gut microbiota and metabolome features of tissue-specific insulin resistance in overweight and obesity",
+    "u": "https://doi.org/10.1080/19490976.2025.2501185",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Ellen E. Blaak",
+  "inst": "Maastricht University Medical Centre",
+  "cc": "NL"
+ },
+ {
   "id": "A5033066083",
   "topics": [
    "By-product valorisation"
@@ -756,28 +811,6 @@
   "name": "Ae‐Jin Choi",
   "inst": "Rural Development Administration",
   "cc": "KR"
- },
- {
-  "id": "A5019121848",
-  "topics": [
-   "By-product valorisation"
-  ],
-  "papers": [
-   {
-    "t": "Green Extraction of Antioxidants from Hazelnut By-products Using Microwave-Assisted Extraction, Ultrasound-Assisted Extraction, and Pressurized Liquid Extraction",
-    "u": "https://doi.org/10.1007/s11947-025-03775-z",
-    "y": 2025
-   },
-   {
-    "t": "Microwave-assisted extraction of valuable phenolics from sunflower pomace with natural deep eutectic solvents and food applications of the extracts",
-    "u": "https://doi.org/10.1007/s13399-024-05942-2",
-    "y": 2024
-   }
-  ],
-  "seen": "2026-12-27",
-  "name": "Reşat Apak",
-  "inst": "Istanbul University-Cerrahpaşa",
-  "cc": "TR"
  },
  {
   "id": "A5065680403",
@@ -2075,6 +2108,226 @@
   "seen": "2026-12-28",
   "name": "Juliana Maria Leite Nóbrega de Moura Bell",
   "inst": "University of California, Davis",
+  "cc": "US"
+ },
+ {
+  "id": "A5060838664",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Integrated Enzyme‐ and Ultrasound‐Assisted Extraction of Fennel Seed Proteins: Process Optimization, Structure, and Functionality",
+    "u": "https://doi.org/10.1002/fsn3.72010",
+    "y": 2026
+   },
+   {
+    "t": "Combined enzymatic pretreatment and ultrasound-assisted extraction for the production of basil seed protein isolates: Yield and techno-functional properties",
+    "u": "https://doi.org/10.1007/s11694-026-04350-6",
+    "y": 2026
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Hilal İşleroğlu",
+  "inst": "Tokat Gaziosmanpaşa Üniversitesi",
+  "cc": "TR"
+ },
+ {
+  "id": "A5083342014",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Chemical composition, antioxidant properties, and enzyme inhibitory activities of methanol extract from Sideritis montana subsp. montana using ultrasound-assisted extraction",
+    "u": "https://doi.org/10.21448/ijsm.1628337",
+    "y": 2025
+   },
+   {
+    "t": "Ultrasound Assisted Extraction of Phenolic and Flavonoid Compounds from Anthemis cotula: Antioxidant Potential Assessment",
+    "u": "https://doi.org/10.18466/cbayarfbe.1627552",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Cengiz Sarıkürkçü",
+  "inst": "Afyonkarahisar Sağlık Bilimleri Üniversitesi",
+  "cc": "TR"
+ },
+ {
+  "id": "A5090932874",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Efficient Ultrasound-Assisted Extraction of Bioactive Molecules from Brown Macroalga Sargassum horneri: Optimal Extraction, Antioxidant and Cytotoxicity Evaluation",
+    "u": "https://doi.org/10.3390/ijms26062749",
+    "y": 2025
+   },
+   {
+    "t": "Phytochemical Characterization and Bioactivity Evaluation of Extracts Obtained via Ultrasound-Assisted Extraction of Medicinal Plant Phedimus aizoon",
+    "u": "https://doi.org/10.3390/plants13141915",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Hah Young Yoo",
+  "inst": "Sangmyung University",
+  "cc": "KR"
+ },
+ {
+  "id": "A5021439706",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Deep Eutectic Solvent-Based Ultrasound-Assisted Extraction of Pomegranate Peel: Phenolic Composition and Biological Activities of the Extracts",
+    "u": "https://doi.org/10.3390/foods15234204",
+    "y": 2026
+   },
+   {
+    "t": "Application of Taguchi Method to Optimize Deep Eutectic Solvent-Based Ultrasound-Assisted Extraction of Polysaccharides from Maca and Its Biological Activity",
+    "u": "https://doi.org/10.1007/s11947-024-03625-4",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Kyung Young Yoon",
+  "inst": "Yeungnam University",
+  "cc": "KR"
+ },
+ {
+  "id": "A5085322682",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Enhancing the Recovery of Phenolic and Antioxidant Compounds from Malva sylvestris via Ultrasound-Assisted Extraction",
+    "u": "https://doi.org/10.24925/turjaf.v14i5.1280-1288.8551",
+    "y": 2026
+   },
+   {
+    "t": "Optimization of Ultrasonic Assisted Extraction of Bioactive Compounds of Rumex acetosella",
+    "u": "https://doi.org/10.24925/turjaf.v13is3.3769-3775.7989",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Nalan Yazıcıoğlu",
+  "inst": "Sağlık Bilimleri Üniversitesi",
+  "cc": "TR"
+ },
+ {
+  "id": "A5089854237",
+  "topics": [
+   "Dietary fibre and health"
+  ],
+  "papers": [
+   {
+    "t": "Single, but not mixed dietary fibers suppress body weight gain and adiposity in high fat-fed mice",
+    "u": "https://doi.org/10.3389/fmicb.2025.1544433",
+    "y": 2025
+   },
+   {
+    "t": "Resident gut microbiota community determines the efficacy of soluble fiber in reducing adiposity",
+    "u": "https://doi.org/10.3389/fmicb.2024.1392016",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Peter J. Morgan",
+  "inst": "University of Aberdeen",
+  "cc": "GB"
+ },
+ {
+  "id": "A5060648419",
+  "topics": [
+   "Dietary fibre and health"
+  ],
+  "papers": [
+   {
+    "t": "Study Protocol: Impact of a Diet in Which Digestible Carbohydrates Are Substituted by Dietary Fiber on Glycemia, Satiety, Energy Intake and the Gut Microbiome",
+    "u": "https://doi.org/10.1016/j.cdnut.2025.107372",
+    "y": 2025
+   },
+   {
+    "t": "Impact of a Diet in Which Digestible Carbohydrates Are Systematically Substituted With Isolated Dietary Fibers on Glycemia, Satiety, Energy Intake and the Gut Microbiome",
+    "u": "https://doi.org/10.1016/j.cdnut.2025.107260",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Jens Walter",
+  "inst": "University College Cork",
+  "cc": "IE"
+ },
+ {
+  "id": "A5101895616",
+  "topics": [
+   "Dietary fibre and health"
+  ],
+  "papers": [
+   {
+    "t": "The Impact of Apple Pectin on Gut Microbiota and Bile Acid Homeostasis in mice treated with an alternating Low-Fat/High-Fat Diet",
+    "u": "https://doi.org/10.26599/fshw.2026.9250995",
+    "y": 2026
+   },
+   {
+    "t": "Impact of Citrus Pectin on Gut Microbiota Metabolism Dysbiosis Induced by Transient Alternating High-Fat Diet",
+    "u": "https://doi.org/10.1021/acs.jafc.5c08064",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Hang Xiao",
+  "inst": "University of Massachusetts Amherst",
+  "cc": "US"
+ },
+ {
+  "id": "A5047166527",
+  "topics": [
+   "Dietary fibre and health"
+  ],
+  "papers": [
+   {
+    "t": "Dietary Fiber Type Modulates Microbiome Glycine Lipids via Bacteroidota Expansion in High-Fat Diet-Fed Mice",
+    "u": "https://doi.org/10.1016/j.cdnut.2026.109076",
+    "y": 2026
+   },
+   {
+    "t": "Fiber-Dependent Microbiome Glycine Lipids Ameliorate Steatotic Liver Disease in Mice via Mitochondrial Enhancement",
+    "u": "https://doi.org/10.1016/j.gastha.2026.101064",
+    "y": 2026
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Christopher N. Blesso",
+  "inst": "University of Connecticut",
+  "cc": "US"
+ },
+ {
+  "id": "A5089760163",
+  "topics": [
+   "Dietary fibre and health"
+  ],
+  "papers": [
+   {
+    "t": "Protein combined with certain dietary fibers increases butyrate production in gut microbiota fermentation",
+    "u": "https://doi.org/10.1039/d3fo04187e",
+    "y": 2024
+   },
+   {
+    "t": "Designed Dietary Fiber Prebiotics for Gut-Brain Axis Health",
+    "u": "https://doi.org/10.1016/j.cdnut.2024.103435",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Bruce R. Hamaker",
+  "inst": "Purdue University West Lafayette",
   "cc": "US"
  }
 ]
