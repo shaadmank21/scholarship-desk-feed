@@ -192,5 +192,104 @@
    ],
    "sop": "—"
   }
+ },
+ {
+  "id": "auto-ddef0c1a71",
+  "auto": true,
+  "found": "2026-12-28",
+  "degree": "PhD",
+  "prof": true,
+  "level": "Professor/Lab",
+  "type": "Found automatically",
+  "name": "PhD in Multimodal 3D Spatial Metabolomics of Bacterial Biofilms at University of Nottingham, UK",
+  "short": "PhD in Multimodal 3D Spatial Metabolomics of Bacterial Biofilms at University of Nottin…",
+  "region": "Europe",
+  "country": "United Kingdom",
+  "flags": [
+   "GB"
+  ],
+  "hosts": "With Dr. Rupesh · Source: ResearchersJob (food)",
+  "duration": "See the advert",
+  "intake": "See the advert",
+  "deadline": "2027-01-15",
+  "dateStatus": "confirmed",
+  "deadlineTime": "",
+  "fields": [
+   "Analytical",
+   "Agriculture"
+  ],
+  "funding": {
+   "level": "Full",
+   "tuition": "Confirm on the advert",
+   "stip": {
+    "amt": null,
+    "cur": "EUR",
+    "per": "month",
+    "note": "Advert mentions: studentship"
+   },
+   "travel": "Not stated",
+   "housing": "Not stated",
+   "insurance": "Not stated",
+   "total": "Advert mentions: studentship. Confirm that tuition and living costs are both covered."
+  },
+  "english": {
+   "text": "See the advert",
+   "ielts": null,
+   "moi": null
+  },
+  "fee": {
+   "free": null,
+   "text": "See the advert"
+  },
+  "bd": {
+   "eligible": null,
+   "note": "Confirm on the advert"
+  },
+  "second": {
+   "ok": true,
+   "note": "A PhD normally asks for a master's degree."
+  },
+  "apply": "https://www.findaphd.com/phds/project/development-of-multimodal-3d-spatial-metabolomics-to-characterise-molecular-heterogeneity-in-bacterial-biofilms/?p203907",
+  "official": "https://www.findaphd.com/phds/project/development-of-multimodal-3d-spatial-metabolomics-to-characterise-molecular-heterogeneity-in-bacterial-biofilms/?p203907",
+  "listing": "https://researchersjob.com/phd-spatial-metabolomics-biofilms-nottingham-uk/",
+  "src": [
+   {
+    "t": "University advert",
+    "u": "https://www.findaphd.com/phds/project/development-of-multimodal-3d-spatial-metabolomics-to-characterise-molecular-heterogeneity-in-bacterial-biofilms/?p203907"
+   },
+   {
+    "t": "ResearchersJob (food)",
+    "u": "https://researchersjob.com/phd-spatial-metabolomics-biofilms-nottingham-uk/"
+   }
+  ],
+  "verify": {
+   "level": "Candidate (found automatically)",
+   "checked": "2026-12-28",
+   "note": "Found by the automatic finder. No person has checked it yet, so read the advert first."
+  },
+  "cautions": [
+   "Found automatically: confirm funding, deadline and eligibility on the advert."
+  ],
+  "docs": [
+   "CV + publication list",
+   "Motivation letter for this project",
+   "Transcripts and degree certificates",
+   "2 referee contacts",
+   "IELTS report"
+  ],
+  "fit": {
+   "score": 75,
+   "comp": "High",
+   "why": [
+    "Uses analytical methods you already know (LC-MS, GC-MS, FTIR, chemometrics)",
+    "Related to your chemistry and food background"
+   ],
+   "gaps": [],
+   "plan": [
+    "Read the full advert.",
+    "Email the professor with a short, specific question."
+   ],
+   "sop": "—"
+  }
  }
 ]
