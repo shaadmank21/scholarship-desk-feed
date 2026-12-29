@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T04:40:15Z",
+ "generated": "2026-12-29T13:29:08Z",
  "records": [
   {
    "level": "Central",
@@ -15153,7 +15153,7 @@
   {
    "name": "Lund University",
    "ok": true,
-   "items": 121
+   "items": 122
   },
   {
    "name": "Stockholm University",
@@ -15452,11 +15452,6 @@
   }
  ],
  "changed_pages": [
-  {
-   "name": "ChEMoinformatics+",
-   "url": "https://masterchemoinfo.u-strasbg.fr/en/news",
-   "hint": "until March 15, 2027 ! https://masterchemoinfo"
-  },
   {
    "name": "GKS Embassy Track",
    "url": "https://www.studyinkorea.go.kr/",

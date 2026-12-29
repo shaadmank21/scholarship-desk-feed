@@ -133,6 +133,48 @@
   "cc": "TR"
  },
  {
+  "id": "A5060802710",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "Mycotoxin contamination in peanuts (Arachis hypogaea L.) at post-harvest stage in eastern Ethiopia",
+    "u": "https://doi.org/10.1016/j.afres.2026.101753",
+    "y": 2026
+   },
+   {
+    "t": "Nixtamalization of Maize to Reduce Mycotoxin Exposure: A Human Biomonitoring Intervention Study in Soweto, South Africa",
+    "u": "https://doi.org/10.3390/toxins17110527",
+    "y": 2025
+   },
+   {
+    "t": "Human biomonitoring of mycotoxins: key challenges and future directions",
+    "u": "https://doi.org/10.1007/s12550-025-00612-2",
+    "y": 2025
+   },
+   {
+    "t": "Unraveling the fate of mycotoxins during the production of legume protein and other derived products",
+    "u": "https://doi.org/10.1038/s41538-024-00303-9",
+    "y": 2024
+   },
+   {
+    "t": "Ochratoxin A and AFM1 in Cheese and Cheese Substitutes: LC-MS/MS Method Validation, Natural Occurrence, and Risk Assessment",
+    "u": "https://doi.org/10.3390/toxins16120547",
+    "y": 2024
+   },
+   {
+    "t": "Diversity of Mycotoxins in Stored Paddy Rice: Contamination Patterns in the Mekong Delta, Vietnam",
+    "u": "https://doi.org/10.3390/toxins17010006",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Sarah De Saeger",
+  "inst": "Ghent University",
+  "cc": "BE"
+ },
+ {
   "id": "A5056818722",
   "topics": [
    "Functional foods and bioactives"
@@ -355,6 +397,38 @@
   "name": "Ho‐Young Park",
   "inst": "Korea Food Research Institute",
   "cc": "KR"
+ },
+ {
+  "id": "A5017963229",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "The effect of biological control on mycotoxin concentrations and the mycobiome in durum wheat grain and stems",
+    "u": "https://doi.org/10.1038/s41598-026-40947-z",
+    "y": 2026
+   },
+   {
+    "t": "Mycotoxin migration in jam samples: a study on natural contamination and experimental inoculation",
+    "u": "https://doi.org/10.1163/18750796-bja10028",
+    "y": 2025
+   },
+   {
+    "t": "Urinary biomarker-based seasonal mycotoxin exposure assessment in rural resident populations of North-central Nigeria",
+    "u": "https://doi.org/10.1016/j.envint.2025.109713",
+    "y": 2025
+   },
+   {
+    "t": "Quantification of 700 mycotoxins and other secondary metabolites of fungi and plants in grain products",
+    "u": "https://doi.org/10.1038/s41538-024-00294-7",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Rudolf Krska",
+  "inst": "Austrian Competence Centre for Feed and Food Quality, Safety & Innovation (Austria)",
+  "cc": "AT"
  },
  {
   "id": "A5028879715",
@@ -733,6 +807,87 @@
   "name": "Ellen E. Blaak",
   "inst": "Maastricht University Medical Centre",
   "cc": "NL"
+ },
+ {
+  "id": "A5080341644",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "Optimization and validation of a targeted high-throughput UHPLC-MS/MS method for the analysis of multiple mycotoxins in chicken serum, egg yolk and white",
+    "u": "https://doi.org/10.1007/s12550-025-00618-w",
+    "y": 2025
+   },
+   {
+    "t": "Multi-mycotoxin occurrence and their risk to poultry health in semi-intensive broiler farms in Kenya",
+    "u": "https://doi.org/10.1016/j.psj.2025.105008",
+    "y": 2025
+   },
+   {
+    "t": "Awareness of Poultry Farmers of Interconnected Health Risks: A Cross-Sectional Study on Mycotoxins, Biosecurity, and Salmonellosis in Jimma, Ethiopia",
+    "u": "https://doi.org/10.3390/ani14233441",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Gunther Antonissen",
+  "inst": "Ghent University",
+  "cc": "BE"
+ },
+ {
+  "id": "A5057864588",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "Occurrence of multi-mycotoxins and tropane alkaloids in legume-based foods: a comparative exposure assessment between Italy and Thailand",
+    "u": "https://doi.org/10.1038/s41538-026-01082-1",
+    "y": 2026
+   },
+   {
+    "t": "A multiplex microarray lateral flow immunoassay device for simultaneous determination of five mycotoxins in rice",
+    "u": "https://doi.org/10.1038/s41538-024-00342-2",
+    "y": 2024
+   },
+   {
+    "t": "Evaluating the green credentials and performance of deep eutectic solvents in the extraction of antibiotics and mycotoxins in foods",
+    "u": "https://doi.org/10.1080/17518253.2024.2427797",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Nitsara Karoonuthaisiri",
+  "inst": "Queen's University Belfast",
+  "cc": "GB"
+ },
+ {
+  "id": "A5059857211",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "Mycotoxin contamination in plant-based beverages and meat alternatives: A survey of the UK market",
+    "u": "https://doi.org/10.1016/j.foodcont.2025.111910",
+    "y": 2025
+   },
+   {
+    "t": "Comprehensive Analysis of Mycotoxins in Green Coffee Food Supplements: Method Development, Occurrence, and Health Risk Assessment",
+    "u": "https://doi.org/10.3390/toxins17070316",
+    "y": 2025
+   },
+   {
+    "t": "Multi-class analysis of mycotoxin prevalence and potential health risks in commercial apple puree: Implications for early childhood populations in the Italian market",
+    "u": "https://doi.org/10.1016/j.foodres.2025.116788",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Chiara Dall’Asta",
+  "inst": "University of Parma",
+  "cc": "IT"
  },
  {
   "id": "A5033066083",
@@ -2383,5 +2538,93 @@
   "name": "光博 渡辺",
   "inst": "Keio University",
   "cc": "JP"
+ },
+ {
+  "id": "A5019386255",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "Mycotoxins: An ongoing challenge to food safety and security",
+    "u": "https://doi.org/10.1371/journal.ppat.1013672",
+    "y": 2025
+   },
+   {
+    "t": "Fungal and multi-metabolite contamination of retailed rice in open markets in two Nigerian States",
+    "u": "https://doi.org/10.1007/s12550-025-00593-2",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Chibundu N. Ezekiel",
+  "inst": "BOKU University",
+  "cc": "AT"
+ },
+ {
+  "id": "A5043368288",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "Mycotoxin occurrence and risk assessment in plant-based meat, cheese, and fish alternatives based on an adapted UHPLC-MS/MS multi-method",
+    "u": "https://doi.org/10.1007/s12550-026-00636-2",
+    "y": 2026
+   },
+   {
+    "t": "Development of a high-throughput UHPLC-MS/MS method for the analysis of Fusarium and Alternaria toxins in cereals and cereal-based food",
+    "u": "https://doi.org/10.1007/s00216-024-05486-4",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Michael Rychlik",
+  "inst": "Technical University of Munich",
+  "cc": "DE"
+ },
+ {
+  "id": "A5039475936",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "Discovery of the Alternaria mycotoxins alterperylenol and altertoxin I as novel immunosuppressive and antiestrogenic compounds in vitro",
+    "u": "https://doi.org/10.1007/s00204-024-03877-1",
+    "y": 2024
+   },
+   {
+    "t": "Opposing effects of mycotoxins alternariol and deoxynivalenol on the immunomodulatory effects of oxaliplatin and triapine",
+    "u": "https://doi.org/10.1016/j.tox.2024.154039",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Doris Marko",
+  "inst": "University of Vienna",
+  "cc": "AT"
+ },
+ {
+  "id": "A5083199376",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "Occurrence, Patterns, and Sources of Environmental Contaminants In Novel Plant-Based Foods",
+    "u": "https://doi.org/10.1021/acs.jafc.6c09841",
+    "y": 2026
+   },
+   {
+    "t": "Organophosphorus Flame Retardant, Phthalate, and Alternative Plasticizer Contamination in Novel Plant-Based Food: A Food Safety Investigation",
+    "u": "https://doi.org/10.1021/acs.est.4c11805",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Giulia Poma",
+  "inst": "University of Antwerp",
+  "cc": "BE"
  }
 ]
