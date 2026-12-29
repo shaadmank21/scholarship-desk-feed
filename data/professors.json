@@ -325,6 +325,38 @@
   "cc": "CA"
  },
  {
+  "id": "A5061767669",
+  "topics": [
+   "Dietary fibre and health"
+  ],
+  "papers": [
+   {
+    "t": "An exopolysaccharide-rich fraction from Bifidobacterium animalis subsp. lactis MG741 ameliorates high-fat diet–induced MASLD by enhancing intestinal barrier function",
+    "u": "https://doi.org/10.1016/j.ijbiomac.2026.151802",
+    "y": 2026
+   },
+   {
+    "t": "Preventive role of Pastinaca sativa in mitigating metabolic dysfunction-associated steatotic liver disease via modulation of metabolic endotoxemia",
+    "u": "https://doi.org/10.1038/s41538-024-00366-8",
+    "y": 2025
+   },
+   {
+    "t": "Prebiotic Activity of Acorus gramineus Rhizome Extract and Its Effects on Obesity and Gut Inflammation",
+    "u": "https://doi.org/10.1002/fsn3.70020",
+    "y": 2025
+   },
+   {
+    "t": "Resistant starch-enriched brown rice exhibits prebiotic properties and enhances gut health in obese mice",
+    "u": "https://doi.org/10.1016/j.foodres.2024.114417",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "Ho‐Young Park",
+  "inst": "Korea Food Research Institute",
+  "cc": "KR"
+ },
+ {
   "id": "A5028879715",
   "topics": [
    "Functional foods and bioactives"
@@ -2329,5 +2361,27 @@
   "name": "Bruce R. Hamaker",
   "inst": "Purdue University West Lafayette",
   "cc": "US"
+ },
+ {
+  "id": "A5035483702",
+  "topics": [
+   "Dietary fibre and health"
+  ],
+  "papers": [
+   {
+    "t": "Rice-Flour-Based Diet Is Associated with Reduced Obesity-Related and Glucose-Related Outcomes and Increased Ucp3 Expression in KK-Ay Mice",
+    "u": "https://doi.org/10.3390/foods15183209",
+    "y": 2026
+   },
+   {
+    "t": "Porphyran from discolored nori prevents metabolic syndrome through microbiota-bile acid-ceramide pathway",
+    "u": "https://doi.org/10.1016/j.isci.2025.112603",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-29",
+  "name": "光博 渡辺",
+  "inst": "Keio University",
+  "cc": "JP"
  }
 ]

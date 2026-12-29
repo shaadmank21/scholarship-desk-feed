@@ -291,5 +291,106 @@
    ],
    "sop": "—"
   }
+ },
+ {
+  "id": "auto-1ee402d05e",
+  "auto": true,
+  "found": "2026-12-29",
+  "degree": "PhD",
+  "prof": true,
+  "level": "Professor/Lab",
+  "type": "Found automatically",
+  "name": "PhD Position in Coenzyme Biology at University of Bergen, Norway",
+  "short": "PhD Position in Coenzyme Biology at University of Bergen, Norway",
+  "region": "Europe",
+  "country": "Norway",
+  "flags": [
+   "NO"
+  ],
+  "hosts": "With Dr. Rupesh · Source: ResearchersJob",
+  "duration": "three-year",
+  "intake": "See the advert",
+  "deadline": "2027-01-29",
+  "dateStatus": "confirmed",
+  "deadlineTime": "",
+  "fields": [
+   "Biotech",
+   "AI/Data",
+   "Agriculture"
+  ],
+  "funding": {
+   "level": "Full",
+   "tuition": "Confirm on the advert",
+   "stip": {
+    "amt": null,
+    "cur": "EUR",
+    "per": "month",
+    "note": "Advert mentions: nok 600,000"
+   },
+   "travel": "Not stated",
+   "housing": "Not stated",
+   "insurance": "Not stated",
+   "total": "Advert mentions: nok 600,000. Confirm that tuition and living costs are both covered."
+  },
+  "english": {
+   "text": "See the advert",
+   "ielts": null,
+   "moi": null
+  },
+  "fee": {
+   "free": null,
+   "text": "See the advert"
+  },
+  "bd": {
+   "eligible": null,
+   "note": "Confirm on the advert"
+  },
+  "second": {
+   "ok": true,
+   "note": "A PhD normally asks for a master's degree."
+  },
+  "apply": "https://www.jobbnorge.no/en/available-jobs/job/313173/phd-position-at-the-department-of-biomedicine",
+  "official": "https://www.jobbnorge.no/en/available-jobs/job/313173/phd-position-at-the-department-of-biomedicine",
+  "listing": "https://researchersjob.com/phd-position-in-coenzyme-biology-at-university-of-bergen-norway/",
+  "src": [
+   {
+    "t": "University advert",
+    "u": "https://www.jobbnorge.no/en/available-jobs/job/313173/phd-position-at-the-department-of-biomedicine"
+   },
+   {
+    "t": "ResearchersJob",
+    "u": "https://researchersjob.com/phd-position-in-coenzyme-biology-at-university-of-bergen-norway/"
+   }
+  ],
+  "verify": {
+   "level": "Candidate (found automatically)",
+   "checked": "2026-12-29",
+   "note": "Found by the automatic finder. No person has checked it yet, so read the advert first."
+  },
+  "cautions": [
+   "Found automatically: confirm funding, deadline and eligibility on the advert."
+  ],
+  "docs": [
+   "CV + publication list",
+   "Motivation letter for this project",
+   "Transcripts and degree certificates",
+   "2 referee contacts",
+   "IELTS report"
+  ],
+  "fit": {
+   "score": 75,
+   "comp": "High",
+   "why": [
+    "Extraction, enzymes or fermentation, close to your lab work",
+    "Uses machine learning, which you apply in Python",
+    "Related to your chemistry and food background"
+   ],
+   "gaps": [],
+   "plan": [
+    "Read the full advert.",
+    "Email the professor with a short, specific question."
+   ],
+   "sop": "—"
+  }
  }
 ]
