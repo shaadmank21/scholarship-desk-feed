@@ -175,6 +175,48 @@
   "cc": "BE"
  },
  {
+  "id": "A5030329860",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "Co-reactant-free electrochemiluminescence biosensor enabled by photoelectron transfer and DNA amplification for trace detection of ochratoxin A in grains",
+    "u": "https://doi.org/10.1016/j.aca.2026.345566",
+    "y": 2026
+   },
+   {
+    "t": "Molecular confinement-engineered electrochemiluminescence aptasensor for ultrasensitive monitoring of zearalenone in cereals",
+    "u": "https://doi.org/10.1016/j.foodres.2026.118546",
+    "y": 2026
+   },
+   {
+    "t": "Hafnium metal-organic frameworks coupling with DNAzyme-driven bipedal DNA walkers as dual-mode aptasensing platform for sensitive detection of ochratoxin A",
+    "u": "https://doi.org/10.1016/j.cej.2025.165379",
+    "y": 2025
+   },
+   {
+    "t": "A dual-quenching sensing strategy based on the quenching effect of Au/Ni-Co nanocages towards hydrophobic armor functionalized-Ru@HKUST-1/Pd for ultrasensitive detection of zearalenone",
+    "u": "https://doi.org/10.1016/j.bios.2025.118259",
+    "y": 2025
+   },
+   {
+    "t": "Magnetic separation assisted NiTiO3/CdIn2S4 Z-scheme heterojunction photoelectrochemical aptasensor for zearalenone detection",
+    "u": "https://doi.org/10.1016/j.jcis.2025.138481",
+    "y": 2025
+   },
+   {
+    "t": "High-performance photoelectrochemical aptasensors with NiMoO4/MoS2/CdS ternary heterojunctions: ultrasensitive and selective quantification of zearalenone for food safety",
+    "u": "https://doi.org/10.1016/j.foodchem.2025.146666",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-30",
+  "name": "Qin Lei Wei",
+  "inst": "Sungkyunkwan University",
+  "cc": "KR"
+ },
+ {
   "id": "A5056818722",
   "topics": [
    "Functional foods and bioactives"
@@ -890,6 +932,114 @@
   "cc": "IT"
  },
  {
+  "id": "A5073609562",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Chemical composition and opportunities for sustainable valorization of cork industry byproducts",
+    "u": "https://doi.org/10.1016/j.biombioe.2026.110511",
+    "y": 2026
+   },
+   {
+    "t": "Sequential extraction of protein, phenolic compounds, and oligosaccharides from brewer’s spent grains",
+    "u": "https://doi.org/10.1016/j.seppur.2025.133385",
+    "y": 2025
+   },
+   {
+    "t": "Recovery of essential oils, polyphenols, fermentable sugars, and pectin from orange residues: Evaluation of extraction methodologies and characterization of value-added bioactive compounds",
+    "u": "https://doi.org/10.1016/j.seppur.2024.130590",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-30",
+  "name": "Solange Inês Mussatto",
+  "inst": "Technical University of Denmark",
+  "cc": "DK"
+ },
+ {
+  "id": "A5068727264",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "Repackable microfluidic molecularly imprinted solid-phase extraction coupled with mass spectrometry (μMISPE-MS) for rapid analysis of mycotoxin in agri-foods: an example of zearalenone",
+    "u": "https://doi.org/10.1039/d4lc00760c",
+    "y": 2025
+   },
+   {
+    "t": "Development of a microfluidic device to enrich and detect zearalenone in food using quantum dot-embedded molecularly imprinted polymers",
+    "u": "https://doi.org/10.1039/d4lc00193a",
+    "y": 2024
+   },
+   {
+    "t": "Microfluidic Optical Aptasensor for Small Molecules Based on Analyte-Tuned Growth of Gold Nanoseeds and Machine Learning-Enhanced Spectrum Analysis: Rapid Detection of Mycotoxins",
+    "u": "https://doi.org/10.1021/acssensors.4c02739",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-30",
+  "name": "Xiaonan Lu",
+  "inst": "Collège MacDonald",
+  "cc": "CA"
+ },
+ {
+  "id": "A5082161852",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "AI-Assisted Electrochemical Immunosensing for Matrix-Aware Detection of Aflatoxin M1 and Atrazine in Food Matrices",
+    "u": "https://doi.org/10.3390/bios16070352",
+    "y": 2026
+   },
+   {
+    "t": "Advancing food Safety: Two-plex electrochemical biosensor for mycotoxin detection in food matrices",
+    "u": "https://doi.org/10.1016/j.biosx.2025.100626",
+    "y": 2025
+   },
+   {
+    "t": "Electrochemical Sensor Platform for Rapid Detection of Foodborne Toxins",
+    "u": "https://doi.org/10.3390/bios15060361",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-30",
+  "name": "Shalini Prasad",
+  "inst": "The University of Texas at Dallas",
+  "cc": "US"
+ },
+ {
+  "id": "A5055982663",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "Developments in analytical techniques for mycotoxin determination: an update for 2023-24",
+    "u": "https://doi.org/10.1163/18750796-bja10013",
+    "y": 2025
+   },
+   {
+    "t": "International interlaboratory study to normalize liquid chromatography-based mycotoxin retention times through implementation of a retention index system",
+    "u": "https://doi.org/10.1016/j.chroma.2025.465732",
+    "y": 2025
+   },
+   {
+    "t": "Developments in analytical techniques for mycotoxin determination: an update for 2022-23",
+    "u": "https://doi.org/10.1163/18750796-bja10002",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-30",
+  "name": "Mark W. Sumarah",
+  "inst": "Agriculture and Agri-Food Canada",
+  "cc": "CA"
+ },
+ {
   "id": "A5033066083",
   "topics": [
    "By-product valorisation"
@@ -906,32 +1056,10 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-27",
+  "seen": "2026-12-30",
   "name": "Turid Rustad",
   "inst": "Norwegian University of Science and Technology",
   "cc": "NO"
- },
- {
-  "id": "A5073609562",
-  "topics": [
-   "By-product valorisation"
-  ],
-  "papers": [
-   {
-    "t": "Chemical composition and opportunities for sustainable valorization of cork industry byproducts",
-    "u": "https://doi.org/10.1016/j.biombioe.2026.110511",
-    "y": 2026
-   },
-   {
-    "t": "Recovery of essential oils, polyphenols, fermentable sugars, and pectin from orange residues: Evaluation of extraction methodologies and characterization of value-added bioactive compounds",
-    "u": "https://doi.org/10.1016/j.seppur.2024.130590",
-    "y": 2024
-   }
-  ],
-  "seen": "2026-12-27",
-  "name": "Solange Inês Mussatto",
-  "inst": "Technical University of Denmark",
-  "cc": "DK"
  },
  {
   "id": "A5085927329",
@@ -950,7 +1078,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-27",
+  "seen": "2026-12-30",
   "name": "Mehdi Abdollahi",
   "inst": "Chalmers University of Technology",
   "cc": "SE"
@@ -972,7 +1100,7 @@
     "y": 2024
    }
   ],
-  "seen": "2026-12-27",
+  "seen": "2026-12-30",
   "name": "Ana Barros",
   "inst": "University of Trás-os-Montes and Alto Douro",
   "cc": "PT"
@@ -2626,5 +2754,225 @@
   "name": "Giulia Poma",
   "inst": "University of Antwerp",
   "cc": "BE"
+ },
+ {
+  "id": "A5090924308",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "Sustainable Organic Nanozyme with an Integrated Colorimetric Sensing System for Mycotoxin Detection",
+    "u": "https://doi.org/10.1021/acsanm.5c00013",
+    "y": 2025
+   },
+   {
+    "t": "Advancing Food Safety in Bangladesh: Challenges and the Promise of Smart Sensor Technology",
+    "u": "https://doi.org/10.1002/fsh3.70015",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-30",
+  "name": "Mohammed Kamruzzaman",
+  "inst": "University of Illinois Urbana-Champaign",
+  "cc": "US"
+ },
+ {
+  "id": "A5019685623",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "Leveraging SERS and Transformer Models for Simultaneous Detection of Multiple Pesticides in Fresh Produce",
+    "u": "https://doi.org/10.1021/acsami.4c17777",
+    "y": 2024
+   },
+   {
+    "t": "Detection of micro- and nanoplastic particles in leafy green vegetables by SERS coupled with gold-silver core–shell nanoparticles",
+    "u": "https://doi.org/10.1007/s00604-024-06836-w",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-30",
+  "name": "Mengshi Lin",
+  "inst": "University of Missouri",
+  "cc": "US"
+ },
+ {
+  "id": "A5018361664",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "Thermal imaging-guided detection of transparent plastic contaminants on chicken breast: A combined vision and simulation approach",
+    "u": "https://doi.org/10.1016/j.foodres.2025.117993",
+    "y": 2025
+   },
+   {
+    "t": "Palm-size wireless piezoelectric immune-biosensing system for rapid E. coli O157:H7 detection",
+    "u": "https://doi.org/10.1016/j.sintl.2025.100341",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-30",
+  "name": "Dongyi Wang",
+  "inst": "University of Arkansas at Fayetteville",
+  "cc": "US"
+ },
+ {
+  "id": "A5023322506",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "Assessment of heavy metals and fungi contamination of spices available in Saudi Arabian food cuisines",
+    "u": "https://doi.org/10.1016/j.focha.2024.100694",
+    "y": 2024
+   },
+   {
+    "t": "Heavy metal and mycotoxin-producing fungi contamination of coffee consumed in Saudi Arabia",
+    "u": "https://doi.org/10.1016/j.focha.2024.100798",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-30",
+  "name": "Kim Andrews",
+  "inst": "Prince Mohammad bin Fahd University",
+  "cc": "SA"
+ },
+ {
+  "id": "A5054950153",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Green biorefinery of Laminaria hyperborea industrial side-streams: Subcritical water extraction optimization via response surface methodology",
+    "u": "https://doi.org/10.1016/j.biteb.2026.102928",
+    "y": 2026
+   },
+   {
+    "t": "Circular valorization of green leafy side streams via pressurized liquid extraction techniques for recovery of bioactive compounds",
+    "u": "https://doi.org/10.1016/j.fochx.2025.102944",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-30",
+  "name": "Amparo Jiménez‐Quero",
+  "inst": "Chalmers University of Technology",
+  "cc": "SE"
+ },
+ {
+  "id": "A5084588582",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Valorization of aquaculture side streams from sea bream and sea bass by enzymatic hydrolysis and fractionation: chemical and biological insights",
+    "u": "https://doi.org/10.3389/fnut.2025.1663294",
+    "y": 2025
+   },
+   {
+    "t": "Protein hydrolysates from Italian sea bream and sea bass aquaculture side streams – chemical, biological, and techno-functional characterization",
+    "u": "https://doi.org/10.3389/fmars.2025.1572015",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-30",
+  "name": "Kjersti Lian",
+  "inst": "Nofima",
+  "cc": "NO"
+ },
+ {
+  "id": "A5007072518",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Upcycling of whitefish side streams: Gentle processing improves sensory quality compared to traditional fishmeal processing",
+    "u": "https://doi.org/10.1016/j.lwt.2026.119571",
+    "y": 2026
+   },
+   {
+    "t": "Upcycling of Side-Streams On-Board Factory Fishing Vessels",
+    "u": "https://doi.org/10.1080/10498850.2025.2599810",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-30",
+  "name": "Tor Andreas Samuelsen",
+  "inst": "Nofima",
+  "cc": "NO"
+ },
+ {
+  "id": "A5069711623",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Exploring the sustainable production of Pleurotus ostreatus on food industry side streams: Efficiency, nutritional composition and sensory evaluation",
+    "u": "https://doi.org/10.1016/j.foohum.2026.101622",
+    "y": 2026
+   },
+   {
+    "t": "Pleurotus djamor Mycelium: Sustainable Production of a Promising Protein Source from Carrot Side Streams",
+    "u": "https://doi.org/10.1021/acs.jafc.5c11223",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-30",
+  "name": "Martin Gand",
+  "inst": "Justus-Liebig-Universität Gießen",
+  "cc": "DE"
+ },
+ {
+  "id": "A5074626462",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Total fungal RNA extraction from complex solid- state fermentation products",
+    "u": "https://doi.org/10.1007/s00253-026-13946-3",
+    "y": 2026
+   },
+   {
+    "t": "Upcycling Oat Hulls via Solid-State Fermentation Using Edible Filamentous Fungi: A Co-Culture Approach with Neurospora intermedia and Rhizopus oryzae",
+    "u": "https://doi.org/10.3390/jof11110810",
+    "y": 2025
+   }
+  ],
+  "seen": "2026-12-30",
+  "name": "Mette Lübeck",
+  "inst": "Aalborg University",
+  "cc": "DK"
+ },
+ {
+  "id": "A5088771788",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Recovery of Carotenoids via Novel Extraction Technologies for the Valorization of Tomato By-Products",
+    "u": "https://doi.org/10.3390/pr13092964",
+    "y": 2025
+   },
+   {
+    "t": "Recovery of Omega-3-Rich Lipids: Toward the Sustainable Valorization of Sea-Bass Industry Side Streams",
+    "u": "https://doi.org/10.3390/separations11040101",
+    "y": 2024
+   }
+  ],
+  "seen": "2026-12-30",
+  "name": "Petros Taoukis",
+  "inst": "National Technical University of Athens",
+  "cc": "GR"
  }
 ]

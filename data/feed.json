@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:29:08Z",
+ "generated": "2026-12-29T21:12:05Z",
  "records": [
   {
    "level": "Central",
@@ -14856,6 +14856,111 @@
    "robot": true
   },
   {
+   "id": "auto-b213ad3d2b",
+   "auto": true,
+   "found": "2026-12-30",
+   "degree": "PhD",
+   "prof": true,
+   "level": "Professor/Lab",
+   "type": "Found automatically",
+   "name": "Denmark – PhD Position in Sensory Flavour Analysis at Aarhus University",
+   "short": "Denmark – PhD Position in Sensory Flavour Analysis at Aarhus University",
+   "region": "Europe",
+   "country": "Denmark",
+   "flags": [
+    "DK"
+   ],
+   "hosts": "With Professor Trine Kastrup Dalsgaard · Source: PhDFinder (food)",
+   "duration": "See the advert",
+   "intake": "1 April 2027",
+   "deadline": "2027-01-15",
+   "dateStatus": "confirmed",
+   "deadlineTime": "",
+   "fields": [
+    "Bioeconomy",
+    "Food",
+    "Analytical"
+   ],
+   "funding": {
+    "level": "Full",
+    "tuition": "Confirm on the advert",
+    "stip": {
+     "amt": null,
+     "cur": "EUR",
+     "per": "month",
+     "note": "Advert mentions: fellowship"
+    },
+    "travel": "Not stated",
+    "housing": "Not stated",
+    "insurance": "Not stated",
+    "total": "Advert mentions: fellowship. Confirm that tuition and living costs are both covered."
+   },
+   "english": {
+    "text": "See the advert",
+    "ielts": null,
+    "moi": null
+   },
+   "fee": {
+    "free": null,
+    "text": "See the advert"
+   },
+   "bd": {
+    "eligible": null,
+    "note": "Confirm on the advert"
+   },
+   "second": {
+    "ok": true,
+    "note": "A PhD normally asks for a master's degree."
+   },
+   "apply": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/bridging-human-perception-and-instrumental-flavour-analysis",
+   "official": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/bridging-human-perception-and-instrumental-flavour-analysis",
+   "listing": "https://phdfinder.com/2026/12/29/denmark-phd-position-in-sensory-flavour-analysis-at-aarhus-university/",
+   "src": [
+    {
+     "t": "University advert",
+     "u": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/bridging-human-perception-and-instrumental-flavour-analysis"
+    },
+    {
+     "t": "PhDFinder (food)",
+     "u": "https://phdfinder.com/2026/12/29/denmark-phd-position-in-sensory-flavour-analysis-at-aarhus-university/"
+    }
+   ],
+   "verify": {
+    "level": "Candidate (found automatically)",
+    "checked": "2026-12-30",
+    "note": "Found by the automatic finder. No person has checked it yet, so read the advert first."
+   },
+   "cautions": [
+    "Found automatically: confirm funding, deadline and eligibility on the advert."
+   ],
+   "docs": [
+    "CV + publication list",
+    "Motivation letter for this project",
+    "Transcripts and degree certificates",
+    "2 referee contacts",
+    "IELTS report"
+   ],
+   "fit": {
+    "score": 97,
+    "comp": "High",
+    "why": [
+     "Uses analytical methods you already know (LC-MS, GC-MS, FTIR, chemometrics)",
+     "By-product valorisation, the topic of your MS thesis",
+     "Food processing and food science, your MS field"
+    ],
+    "gaps": [],
+    "plan": [
+     "Read the full advert.",
+     "Email Trine.dalsgaard@food.au.dk with a short, specific question."
+    ],
+    "sop": "—"
+   },
+   "about": "Applicants are invited for a PhD fellowship/scholarship at Graduate School of Technical Sciences, Aarhus University, Denmark, within the Food Science programme. The position is available from 1 April 2027 or later.…",
+   "courses": [],
+   "curriculum": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/bridging-human-perception-and-instrumental-flavour-analysis",
+   "robot": true
+  },
+  {
    "id": "auto-ddef0c1a71",
    "auto": true,
    "found": "2026-12-28",
@@ -15461,6 +15566,11 @@
    "name": "KAIST (MS or PhD)",
    "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
    "hint": "closed from 12 PM ~ 1PM) | Korean Standard Time (UTC+09:00) Address : #110, E 16-1 (YANG Boon S"
+  },
+  {
+   "name": "UST-KFRI · AI Food Biotech",
+   "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/AB/view.do?majorNo=36",
+   "hint": ""
   },
   {
    "name": "PhD · Teagasc Walsh Scholars",
