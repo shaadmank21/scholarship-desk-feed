@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T12:46:00Z",
+ "generated": "2026-12-30T23:45:02Z",
  "records": [
   {
    "level": "Central",
@@ -15258,7 +15258,7 @@
   {
    "name": "Lund University",
    "ok": true,
-   "items": 121
+   "items": 119
   },
   {
    "name": "Stockholm University",
@@ -15353,12 +15353,12 @@
   {
    "name": "KTH",
    "ok": true,
-   "items": 89
+   "items": 87
   },
   {
    "name": "Umeå University",
    "ok": true,
-   "items": 73
+   "items": 71
   },
   {
    "name": "Örebro University",
@@ -15558,14 +15558,24 @@
  ],
  "changed_pages": [
   {
-   "name": "Danube AgriFood (DAFM)",
-   "url": "https://agrifoodmaster.eu/index.html",
-   "hint": "deadline will be 28 February, 2027"
+   "name": "ChEMoinformatics+",
+   "url": "https://masterchemoinfo.u-strasbg.fr/en/news",
+   "hint": "until March 15, 2027 ! https://masterchemoinfo"
   },
   {
    "name": "GKS Embassy Track",
    "url": "https://www.studyinkorea.go.kr/",
    "hint": "close Why Korea More / Less The Appeal of Korea High-Quality Education Various Scholarship Oppo"
+  },
+  {
+   "name": "KAIST (MS or PhD)",
+   "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
+   "hint": "closed from 12 PM ~ 1PM) | Korean Standard Time (UTC+09:00) Address : #110, E 16-1 (YANG Boon S"
+  },
+  {
+   "name": "UST-KFRI · AI Food Biotech",
+   "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/AB/view.do?majorNo=36",
+   "hint": ""
   },
   {
    "name": "PhD · Teagasc Walsh Scholars",
