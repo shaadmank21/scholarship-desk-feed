@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T03:31:24Z",
+ "generated": "2026-12-30T12:46:00Z",
  "records": [
   {
    "level": "Central",
@@ -15172,9 +15172,8 @@
  "sources": [
   {
    "name": "PhDFinder",
-   "ok": false,
-   "items": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 9
   },
   {
    "name": "Agristok",
@@ -15288,9 +15287,8 @@
   },
   {
    "name": "SLU",
-   "ok": false,
-   "items": 0,
-   "note": "HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "items": 18
   },
   {
    "name": "Scholar Idea",
@@ -15314,15 +15312,13 @@
   },
   {
    "name": "PhDFinder (food)",
-   "ok": false,
-   "items": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 20
   },
   {
    "name": "PhDFinder (analytical chemistry)",
-   "ok": false,
-   "items": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 20
   },
   {
    "name": "Wageningen University",
@@ -15562,14 +15558,14 @@
  ],
  "changed_pages": [
   {
-   "name": "ChEMoinformatics+",
-   "url": "https://masterchemoinfo.u-strasbg.fr/en/news",
-   "hint": "until March 15, 2027 ! https://masterchemoinfo"
-  },
-  {
    "name": "Danube AgriFood (DAFM)",
    "url": "https://agrifoodmaster.eu/index.html",
-   "hint": ""
+   "hint": "deadline will be 28 February, 2027"
+  },
+  {
+   "name": "GKS Embassy Track",
+   "url": "https://www.studyinkorea.go.kr/",
+   "hint": "close Why Korea More / Less The Appeal of Korea High-Quality Education Various Scholarship Oppo"
   },
   {
    "name": "PhD · Teagasc Walsh Scholars",
