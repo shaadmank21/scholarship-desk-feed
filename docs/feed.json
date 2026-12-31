@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T03:38:19Z",
+ "generated": "2026-12-31T13:01:22Z",
  "records": [
   {
    "level": "Central",
@@ -15383,6 +15383,15 @@
  ],
  "candidates": [
   {
+   "id": "6c3f0a64f6b3",
+   "title": "NAPB-APBA Borlaug Scholarship 2027–2028: Fully Funded Opportunities for African PhD Students in Plant Breeding - Global South Opportunities",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95TkdEU1Q2cGE3SThaMDFuSXVTRFBqcUxZZkdOU3VqTXVQZG1sbnVrSThCandORjRkcV9zc29tYmtMNnNlZ2EyS1VrcDVocG1FWjVpRUM2Y0lfeUtRQjNlWXFhZ0c0Tko5?oc=5",
+   "source": "news.google.com",
+   "found": "2026-12-31",
+   "degree": "PhD",
+   "snippet": "NAPB-APBA Borlaug Scholarship 2027–2028: Fully Funded Opportunities for African PhD Students in Plant Breeding Global South Opportunities"
+  },
+  {
    "id": "0dfe79791b83",
    "title": "Germany – PhD Position in Plant Cytoskeleton at MLU Halle-Wittenberg",
    "url": "https://phdfinder.com/2026/12/27/germany-phd-position-in-plant-cytoskeleton-at-mlu-halle-wittenberg/",
@@ -15557,6 +15566,16 @@
   }
  ],
  "changed_pages": [
+  {
+   "name": "GKS Embassy Track",
+   "url": "https://www.studyinkorea.go.kr/",
+   "hint": "close Why Korea More / Less The Appeal of Korea High-Quality Education Various Scholarship Oppo"
+  },
+  {
+   "name": "KAIST (MS or PhD)",
+   "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
+   "hint": "closed from 12 PM ~ 1PM) | Korean Standard Time (UTC+09:00) Address : #110, E 16-1 (YANG Boon S"
+  },
   {
    "name": "PhD · Teagasc Walsh Scholars",
    "url": "https://teagasc.ie/about/research-innovation/the-walsh-scholars-programme/",
