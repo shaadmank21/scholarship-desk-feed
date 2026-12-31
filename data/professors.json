@@ -99,10 +99,43 @@
     "y": 2024
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-01",
   "name": "Esra Çapanoğlu",
-  "inst": "Turkish Academy of Sciences",
+  "inst": "Istanbul Technical University",
   "cc": "TR"
+ },
+ {
+  "id": "A5021439706",
+  "topics": [
+   "Plant proteins",
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Deep Eutectic Solvent-Based Ultrasound-Assisted Extraction of Pomegranate Peel: Phenolic Composition and Biological Activities of the Extracts",
+    "u": "https://doi.org/10.3390/foods15234204",
+    "y": 2026
+   },
+   {
+    "t": "Effects of enzyme combinations on physicochemical characteristics and antioxidant activities of domestic soybean protein hydrolysates",
+    "u": "https://doi.org/10.11002/fsp.2026.33.4.672",
+    "y": 2026
+   },
+   {
+    "t": "Physicochemical, functional, and nutritional characteristics of sesame meal protein hydrolysates produced by enzymatic hydrolysis",
+    "u": "https://doi.org/10.11002/fppi.2025.24.2.131",
+    "y": 2025
+   },
+   {
+    "t": "Application of Taguchi Method to Optimize Deep Eutectic Solvent-Based Ultrasound-Assisted Extraction of Polysaccharides from Maca and Its Biological Activity",
+    "u": "https://doi.org/10.1007/s11947-024-03625-4",
+    "y": 2024
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Kyung Young Yoon",
+  "inst": "Yeungnam University",
+  "cc": "KR"
  },
  {
   "id": "A5019121848",
@@ -130,6 +163,29 @@
   "seen": "2026-12-30",
   "name": "Reşat Apak",
   "inst": "Istanbul University-Cerrahpaşa",
+  "cc": "TR"
+ },
+ {
+  "id": "A5060838664",
+  "topics": [
+   "Plant proteins",
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Integrated Enzyme‐ and Ultrasound‐Assisted Extraction of Fennel Seed Proteins: Process Optimization, Structure, and Functionality",
+    "u": "https://doi.org/10.1002/fsn3.72010",
+    "y": 2026
+   },
+   {
+    "t": "Combined enzymatic pretreatment and ultrasound-assisted extraction for the production of basil seed protein isolates: Yield and techno-functional properties",
+    "u": "https://doi.org/10.1007/s11694-026-04350-6",
+    "y": 2026
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Hilal İşleroğlu",
+  "inst": "Tokat Gaziosmanpaşa Üniversitesi",
   "cc": "TR"
  },
  {
@@ -215,6 +271,80 @@
   "name": "Qin Lei Wei",
   "inst": "Sungkyunkwan University",
   "cc": "KR"
+ },
+ {
+  "id": "A5003528535",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Raspberry Pomace as a Bioactive-Rich Food Ingredient: Composition, Extractability, Functionality, and Applications",
+    "u": "https://doi.org/10.1080/87559129.2026.2663034",
+    "y": 2026
+   },
+   {
+    "t": "Blackcurrant Pomace: Composition, Processing, Bioaccessibility, Bioactivity, and Food Applications",
+    "u": "https://doi.org/10.1016/j.fbio.2026.110831",
+    "y": 2026
+   },
+   {
+    "t": "Influence of ultrasound-assisted extraction of bioactives from garlic (Allium sativum) sprouts using response surface methodology",
+    "u": "https://doi.org/10.1016/j.ultsonch.2025.107286",
+    "y": 2025
+   },
+   {
+    "t": "Optimization of the effect of cold plasma treatment on UAE-NADES green extraction of chickpea roots (Cicer arietinum) bioactive compounds",
+    "u": "https://doi.org/10.1016/j.ultsonch.2025.107276",
+    "y": 2025
+   },
+   {
+    "t": "Application of emerging technologies for extraction of pigments using green solvents: case of deep eutectic solvents combined with ultrasound-assisted extraction technique",
+    "u": "https://doi.org/10.1007/s13399-024-05674-3",
+    "y": 2024
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Tuba Esatbeyoglu",
+  "inst": "Leibniz University Hannover",
+  "cc": "DE"
+ },
+ {
+  "id": "A5062549895",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Single and sequential ultrasound-, microwave-, and homogenization-assisted extraction of navy bean protein: Process-structure-function relationships",
+    "u": "https://doi.org/10.1016/j.ifset.2026.104955",
+    "y": 2026
+   },
+   {
+    "t": "Enhancing the techno-functionality of ultrasound-extracted dry bean starch using argon cold plasma: structural, gelatinization, rheological, and digestibility insights",
+    "u": "https://doi.org/10.1016/j.foodhyd.2026.112563",
+    "y": 2026
+   },
+   {
+    "t": "Effects of extraction method and flour type on nutritional, antioxidant, antinutritional, volatile, and proteomic profiles of navy bean protein extracts",
+    "u": "https://doi.org/10.1016/j.foodchem.2026.151397",
+    "y": 2026
+   },
+   {
+    "t": "Enzyme-assisted extraction of navy bean protein from whole and dehulled flour: Effects on extractability, structure, and techno-functional properties",
+    "u": "https://doi.org/10.1016/j.ijbiomac.2025.149476",
+    "y": 2025
+   },
+   {
+    "t": "Combining proteolytic enzyme with non-thermal ultrasound and microwave methods for enhanced extractability and modified functionality of dry bean (Phaseolus vulgaris) starch: A chemical-free strategy",
+    "u": "https://doi.org/10.1016/j.ijbiomac.2025.148419",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Annamalai Manickavasagan",
+  "inst": "University of Guelph",
+  "cc": "CA"
  },
  {
   "id": "A5056818722",
@@ -313,38 +443,6 @@
   "cc": "CA"
  },
  {
-  "id": "A5003528535",
-  "topics": [
-   "Ultrasound and enzyme extraction"
-  ],
-  "papers": [
-   {
-    "t": "Raspberry Pomace as a Bioactive-Rich Food Ingredient: Composition, Extractability, Functionality, and Applications",
-    "u": "https://doi.org/10.1080/87559129.2026.2663034",
-    "y": 2026
-   },
-   {
-    "t": "Influence of ultrasound-assisted extraction of bioactives from garlic (Allium sativum) sprouts using response surface methodology",
-    "u": "https://doi.org/10.1016/j.ultsonch.2025.107286",
-    "y": 2025
-   },
-   {
-    "t": "Optimization of the effect of cold plasma treatment on UAE-NADES green extraction of chickpea roots (Cicer arietinum) bioactive compounds",
-    "u": "https://doi.org/10.1016/j.ultsonch.2025.107276",
-    "y": 2025
-   },
-   {
-    "t": "Application of emerging technologies for extraction of pigments using green solvents: case of deep eutectic solvents combined with ultrasound-assisted extraction technique",
-    "u": "https://doi.org/10.1007/s13399-024-05674-3",
-    "y": 2024
-   }
-  ],
-  "seen": "2026-12-28",
-  "name": "Tuba Esatbeyoglu",
-  "inst": "Leibniz University Hannover",
-  "cc": "DE"
- },
- {
   "id": "A5053060196",
   "topics": [
    "Ultrasound and enzyme extraction"
@@ -371,42 +469,10 @@
     "y": 2024
    }
   ],
-  "seen": "2026-12-28",
+  "seen": "2027-01-01",
   "name": "Vincenzo Fogliano",
   "inst": "Wageningen University & Research",
   "cc": "NL"
- },
- {
-  "id": "A5062549895",
-  "topics": [
-   "Ultrasound and enzyme extraction"
-  ],
-  "papers": [
-   {
-    "t": "Single and sequential ultrasound-, microwave-, and homogenization-assisted extraction of navy bean protein: Process-structure-function relationships",
-    "u": "https://doi.org/10.1016/j.ifset.2026.104955",
-    "y": 2026
-   },
-   {
-    "t": "Enhancing the techno-functionality of ultrasound-extracted dry bean starch using argon cold plasma: structural, gelatinization, rheological, and digestibility insights",
-    "u": "https://doi.org/10.1016/j.foodhyd.2026.112563",
-    "y": 2026
-   },
-   {
-    "t": "Enzyme-assisted extraction of navy bean protein from whole and dehulled flour: Effects on extractability, structure, and techno-functional properties",
-    "u": "https://doi.org/10.1016/j.ijbiomac.2025.149476",
-    "y": 2025
-   },
-   {
-    "t": "Combining proteolytic enzyme with non-thermal ultrasound and microwave methods for enhanced extractability and modified functionality of dry bean (Phaseolus vulgaris) starch: A chemical-free strategy",
-    "u": "https://doi.org/10.1016/j.ijbiomac.2025.148419",
-    "y": 2025
-   }
-  ],
-  "seen": "2026-12-28",
-  "name": "Annamalai Manickavasagan",
-  "inst": "University of Guelph",
-  "cc": "CA"
  },
  {
   "id": "A5061767669",
@@ -471,6 +537,38 @@
   "name": "Rudolf Krska",
   "inst": "Austrian Competence Centre for Feed and Food Quality, Safety & Innovation (Austria)",
   "cc": "AT"
+ },
+ {
+  "id": "A5017452379",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Natural deep eutectic solvents and ultrasound-assisted extraction for the recovery of antioxidant phenolic compounds from orange pomace",
+    "u": "https://doi.org/10.1016/j.microc.2025.113366",
+    "y": 2025
+   },
+   {
+    "t": "Simultaneous combination of subcritical water extraction and enzyme-assisted extraction for protein recovery from lime peels. Characterization of protein hydrolysates",
+    "u": "https://doi.org/10.1016/j.foodchem.2025.143910",
+    "y": 2025
+   },
+   {
+    "t": "Green solvents and enzymes combined with advanced extraction techniques for the recovery of bioactive carotenoids and extractable/non-extractable polyphenols from grapefruit peels",
+    "u": "https://doi.org/10.1016/j.sampre.2025.100192",
+    "y": 2025
+   },
+   {
+    "t": "Sustainable strategies to obtain bioactive compounds from citrus peels by supercritical fluid extraction, ultrasound-assisted extraction, and natural deep eutectic solvents",
+    "u": "https://doi.org/10.1016/j.foodres.2025.115713",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "María Luisa Marina",
+  "inst": "Universidad de Alcalá",
+  "cc": "ES"
  },
  {
   "id": "A5028879715",
@@ -710,7 +808,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-28",
+  "seen": "2027-01-01",
   "name": "Derya Kahveci",
   "inst": "Istanbul Technical University",
   "cc": "TR"
@@ -791,7 +889,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-28",
+  "seen": "2027-01-01",
   "name": "Özlem Özmutlu Karslioglu",
   "inst": "Weihenstephan-Triesdorf University of Applied Sciences",
   "cc": "DE"
@@ -818,7 +916,7 @@
     "y": 2024
    }
   ],
-  "seen": "2026-12-28",
+  "seen": "2027-01-01",
   "name": "Herminia Domínguez",
   "inst": "Universidade de Vigo",
   "cc": "ES"
@@ -1037,6 +1135,114 @@
   "seen": "2026-12-30",
   "name": "Mark W. Sumarah",
   "inst": "Agriculture and Agri-Food Canada",
+  "cc": "CA"
+ },
+ {
+  "id": "A5000334025",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Comparative assessment of ultrasound-, microwave-, and high-pressure-assisted extraction for the recovery and functional characterization of lignocellulosic pea (Pisum sativum L.) haulm protein concen",
+    "u": "https://doi.org/10.1186/s43014-026-00445-1",
+    "y": 2026
+   },
+   {
+    "t": "Valorization of pea haulm phenolics for structurally reinforced and antioxidant-active soy protein films",
+    "u": "https://doi.org/10.1016/j.fbio.2026.108573",
+    "y": 2026
+   },
+   {
+    "t": "Pretreatment-driven intensification of ultrasound-assisted extraction of phenolic compounds from microwave-dried pea haulm biomass",
+    "u": "https://doi.org/10.1016/j.fbio.2025.107798",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Marie‐Josée Dumont",
+  "inst": "Université Laval",
+  "cc": "CA"
+ },
+ {
+  "id": "A5049096977",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Effects of Direct Steam Injection Conditions on the Physicochemical and Bioactive Properties of Enzymatically Extracted Black Bean Proteins",
+    "u": "https://doi.org/10.1002/sfp2.70084",
+    "y": 2026
+   },
+   {
+    "t": "Optimizing alkaline and enzymatic extraction of black bean proteins: a comparative study of kinetics, functionality, and nutritional properties",
+    "u": "https://doi.org/10.1039/d4fb00163j",
+    "y": 2025
+   },
+   {
+    "t": "Integrating functional and techno-economic analyses to optimize black bean protein extraction: a holistic framework for process development",
+    "u": "https://doi.org/10.1016/j.crfs.2025.101078",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Juliana Maria Leite Nóbrega de Moura Bell",
+  "inst": "University of California, Davis",
+  "cc": "US"
+ },
+ {
+  "id": "A5049072771",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Fibrillation Time Shapes the Structure and pH-Dependent Functionality of Hazelnut Protein Isolate",
+    "u": "https://doi.org/10.3390/foods15234416",
+    "y": 2026
+   },
+   {
+    "t": "Precipitation and recovery of soy protein extracted in natural deep eutectic solvents: Emphasizing solvent reusability for sustainable processing",
+    "u": "https://doi.org/10.1016/j.fochx.2026.104289",
+    "y": 2026
+   },
+   {
+    "t": "Ultrasound-assisted deep eutectic solvent extraction versus alkaline extraction: Functional and structural properties of hazelnut proteins",
+    "u": "https://doi.org/10.1016/j.fochx.2025.103080",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Gülşah Karabulut",
+  "inst": "Sakarya University",
+  "cc": "TR"
+ },
+ {
+  "id": "A5063182421",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Bioactive-rich kale extracts protect against UV-induced oxidative stress and DNA damage in human skin fibroblasts",
+    "u": "https://doi.org/10.26599/jfb.2026.95033440",
+    "y": 2026
+   },
+   {
+    "t": "Optimization of Ultrasound-Assisted Extraction of Glucosinolates from Upcycled Cauliflower Using Response Surface Methodology",
+    "u": "https://doi.org/10.3390/molecules30112326",
+    "y": 2025
+   },
+   {
+    "t": "Application of Response Surface Methodology for the Extraction of Phytochemicals from Upcycled Kale (Brassica oleracea var. acephala)",
+    "u": "https://doi.org/10.3390/nutraceuticals5010002",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "H.P. Vasantha Rupasinghe",
+  "inst": "Dalhousie University",
   "cc": "CA"
  },
  {
@@ -2090,7 +2296,7 @@
     "y": 2026
    }
   ],
-  "seen": "2026-12-28",
+  "seen": "2027-01-01",
   "name": "Erkan Karacabey",
   "inst": "Süleyman Demirel Üniversitesi",
   "cc": "TR"
@@ -2134,7 +2340,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-28",
+  "seen": "2027-01-01",
   "name": "Seda Ersus",
   "inst": "Ege University",
   "cc": "TR"
@@ -2156,7 +2362,7 @@
     "y": 2026
    }
   ],
-  "seen": "2026-12-28",
+  "seen": "2027-01-01",
   "name": "Yu‐Young Lee",
   "inst": "Rural Development Administration",
   "cc": "KR"
@@ -2200,7 +2406,7 @@
     "y": 2026
    }
   ],
-  "seen": "2026-12-28",
+  "seen": "2027-01-01",
   "name": "Charlotte Jacobsen",
   "inst": "Technical University of Denmark",
   "cc": "DK"
@@ -2222,7 +2428,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-28",
+  "seen": "2027-01-01",
   "name": "Iulian Zoltán Boboescu",
   "inst": "Wageningen University & Research",
   "cc": "NL"
@@ -2244,7 +2450,7 @@
     "y": 2026
    }
   ],
-  "seen": "2026-12-28",
+  "seen": "2027-01-01",
   "name": "Federico Casanova",
   "inst": "Technical University of Denmark",
   "cc": "DK"
@@ -2310,7 +2516,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-28",
+  "seen": "2027-01-01",
   "name": "Giorgia Purcaro",
   "inst": "University of Liège",
   "cc": "BE"
@@ -2338,28 +2544,6 @@
   "cc": "ES"
  },
  {
-  "id": "A5017452379",
-  "topics": [
-   "Ultrasound and enzyme extraction"
-  ],
-  "papers": [
-   {
-    "t": "Natural deep eutectic solvents and ultrasound-assisted extraction for the recovery of antioxidant phenolic compounds from orange pomace",
-    "u": "https://doi.org/10.1016/j.microc.2025.113366",
-    "y": 2025
-   },
-   {
-    "t": "Simultaneous combination of subcritical water extraction and enzyme-assisted extraction for protein recovery from lime peels. Characterization of protein hydrolysates",
-    "u": "https://doi.org/10.1016/j.foodchem.2025.143910",
-    "y": 2025
-   }
-  ],
-  "seen": "2026-12-28",
-  "name": "María Luisa Marina",
-  "inst": "Universidad de Alcalá",
-  "cc": "ES"
- },
- {
   "id": "A5054441760",
   "topics": [
    "Ultrasound and enzyme extraction"
@@ -2376,76 +2560,10 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-28",
+  "seen": "2027-01-01",
   "name": "Diomi Mamma",
   "inst": "National Technical University of Athens",
   "cc": "GR"
- },
- {
-  "id": "A5000334025",
-  "topics": [
-   "Ultrasound and enzyme extraction"
-  ],
-  "papers": [
-   {
-    "t": "Comparative assessment of ultrasound-, microwave-, and high-pressure-assisted extraction for the recovery and functional characterization of lignocellulosic pea (Pisum sativum L.) haulm protein concen",
-    "u": "https://doi.org/10.1186/s43014-026-00445-1",
-    "y": 2026
-   },
-   {
-    "t": "Pretreatment-driven intensification of ultrasound-assisted extraction of phenolic compounds from microwave-dried pea haulm biomass",
-    "u": "https://doi.org/10.1016/j.fbio.2025.107798",
-    "y": 2025
-   }
-  ],
-  "seen": "2026-12-28",
-  "name": "Marie‐Josée Dumont",
-  "inst": "Université Laval",
-  "cc": "CA"
- },
- {
-  "id": "A5049096977",
-  "topics": [
-   "Ultrasound and enzyme extraction"
-  ],
-  "papers": [
-   {
-    "t": "Optimizing alkaline and enzymatic extraction of black bean proteins: a comparative study of kinetics, functionality, and nutritional properties",
-    "u": "https://doi.org/10.1039/d4fb00163j",
-    "y": 2025
-   },
-   {
-    "t": "Integrating functional and techno-economic analyses to optimize black bean protein extraction: a holistic framework for process development",
-    "u": "https://doi.org/10.1016/j.crfs.2025.101078",
-    "y": 2025
-   }
-  ],
-  "seen": "2026-12-28",
-  "name": "Juliana Maria Leite Nóbrega de Moura Bell",
-  "inst": "University of California, Davis",
-  "cc": "US"
- },
- {
-  "id": "A5060838664",
-  "topics": [
-   "Ultrasound and enzyme extraction"
-  ],
-  "papers": [
-   {
-    "t": "Integrated Enzyme‐ and Ultrasound‐Assisted Extraction of Fennel Seed Proteins: Process Optimization, Structure, and Functionality",
-    "u": "https://doi.org/10.1002/fsn3.72010",
-    "y": 2026
-   },
-   {
-    "t": "Combined enzymatic pretreatment and ultrasound-assisted extraction for the production of basil seed protein isolates: Yield and techno-functional properties",
-    "u": "https://doi.org/10.1007/s11694-026-04350-6",
-    "y": 2026
-   }
-  ],
-  "seen": "2026-12-29",
-  "name": "Hilal İşleroğlu",
-  "inst": "Tokat Gaziosmanpaşa Üniversitesi",
-  "cc": "TR"
  },
  {
   "id": "A5083342014",
@@ -2489,28 +2607,6 @@
   "seen": "2026-12-29",
   "name": "Hah Young Yoo",
   "inst": "Sangmyung University",
-  "cc": "KR"
- },
- {
-  "id": "A5021439706",
-  "topics": [
-   "Ultrasound and enzyme extraction"
-  ],
-  "papers": [
-   {
-    "t": "Deep Eutectic Solvent-Based Ultrasound-Assisted Extraction of Pomegranate Peel: Phenolic Composition and Biological Activities of the Extracts",
-    "u": "https://doi.org/10.3390/foods15234204",
-    "y": 2026
-   },
-   {
-    "t": "Application of Taguchi Method to Optimize Deep Eutectic Solvent-Based Ultrasound-Assisted Extraction of Polysaccharides from Maca and Its Biological Activity",
-    "u": "https://doi.org/10.1007/s11947-024-03625-4",
-    "y": 2024
-   }
-  ],
-  "seen": "2026-12-29",
-  "name": "Kyung Young Yoon",
-  "inst": "Yeungnam University",
   "cc": "KR"
  },
  {
@@ -2974,5 +3070,159 @@
   "name": "Petros Taoukis",
   "inst": "National Technical University of Athens",
   "cc": "GR"
+ },
+ {
+  "id": "A5005384438",
+  "topics": [
+   "Plant proteins"
+  ],
+  "papers": [
+   {
+    "t": "Sainfoin (Onobrychis viciifolia L.) protein isolate as a new source of alternative plant-based protein: cytotoxicity, immunoreactivity, nutritional and functional properties",
+    "u": "https://doi.org/10.1007/s00217-025-04910-y",
+    "y": 2025
+   },
+   {
+    "t": "Physicochemical and functional properties of safflower protein isolate: Effect of drying methods and spray drying temperatures",
+    "u": "https://doi.org/10.1007/s13399-025-06876-z",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Necati Barış Tuncel",
+  "inst": "Çanakkale Onsekiz Mart Üniversitesi",
+  "cc": "TR"
+ },
+ {
+  "id": "A5078049708",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Non-thermal technologies modify protein structure and enhance functional properties of cricket protein concentrate",
+    "u": "https://doi.org/10.1016/j.ifset.2025.103945",
+    "y": 2025
+   },
+   {
+    "t": "Comparison of ultrasound, pulsed electric fields, and high pressure on cricket protein extraction and concentrate characteristics",
+    "u": "https://doi.org/10.1016/j.lwt.2025.117725",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Oliver Schlüter",
+  "inst": "Leibniz Institute for Agricultural Engineering and Bioeconomy",
+  "cc": "DE"
+ },
+ {
+  "id": "A5039451405",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Turning Palmaria palmata into a natural food colorant: Integrated downstream processing and spray drying optimization of R-phycoerythrin",
+    "u": "https://doi.org/10.1016/j.fufo.2026.101239",
+    "y": 2026
+   },
+   {
+    "t": "Extraction mechanisms of proteins from Palmaria palmata",
+    "u": "https://doi.org/10.1016/j.foodchem.2026.149680",
+    "y": 2026
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Antoinette Kazbar",
+  "inst": "Wageningen University & Research",
+  "cc": "NL"
+ },
+ {
+  "id": "A5064943438",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Metallo-chlorophyll derivatives as food colorant: Intact chloroplasts from spinach leaf recovered by enzyme-assisted extraction",
+    "u": "https://doi.org/10.15586/ijfs.v37i4.3028",
+    "y": 2025
+   },
+   {
+    "t": "Guest–Host Inclusion Complexes of β‐Cyclodextrin With Commercial Oil–Soluble Copper Chlorophyll and Natural Chlorophyll Recovered by Enzyme‐Assisted Extraction",
+    "u": "https://doi.org/10.1002/fft2.70077",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Marco Esti",
+  "inst": "Università degli Studi della Tuscia",
+  "cc": "IT"
+ },
+ {
+  "id": "A5034029091",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Green Extraction of Wheat Phenolic Acids Using Microwave‐Assisted Extraction",
+    "u": "https://doi.org/10.1111/1750-3841.70225",
+    "y": 2025
+   },
+   {
+    "t": "Resveratrol in food systems: challenges, innovations, and health potential",
+    "u": "https://doi.org/10.1016/j.jff.2025.107127",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Cristina M. Rosell",
+  "inst": "Richardson Centre for Food Technology and Research",
+  "cc": "CA"
+ },
+ {
+  "id": "A5075301616",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "An Exploratory Technical Screening on the Total Utilization of Okra (Abelmoschus esculentus): Comparative Extraction of Gum and Fiber‐Rich Residue Powders",
+    "u": "https://doi.org/10.1155/jfpp/6694820",
+    "y": 2026
+   },
+   {
+    "t": "Bioactive and Antioxidant Potential Agaricus bisporus Extracts Obtained by Different Extraction Methods and UV‐B Irradiation",
+    "u": "https://doi.org/10.1002/fbe2.70008",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Marvin L. Moncada",
+  "inst": "North Carolina State University",
+  "cc": "US"
+ },
+ {
+  "id": "A5025698104",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Regression Modeling of Ultrasound-Induced Exposure of Hydrophobic Residues in Zein: An Additive-Free Approach to Hydrophobic Film Development",
+    "u": "https://doi.org/10.1016/j.foodhyd.2026.113803",
+    "y": 2026
+   },
+   {
+    "t": "Dual-stage ultrasound application for rice bran protein extraction: A novel method to improve yield, functional properties, and nutritional profile",
+    "u": "https://doi.org/10.1016/j.ultsonch.2025.107681",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Md Mahfuzur Rahman",
+  "inst": "University of Arkansas at Fayetteville",
+  "cc": "US"
  }
 ]

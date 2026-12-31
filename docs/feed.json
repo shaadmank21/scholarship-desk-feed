@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T13:01:22Z",
+ "generated": "2026-12-31T20:55:16Z",
  "records": [
   {
    "level": "Central",
@@ -15383,6 +15383,15 @@
  ],
  "candidates": [
   {
+   "id": "dd411670b73e",
+   "title": "Canada – PhD Position in Plant Circadian Clock at University of Alberta",
+   "url": "https://phdfinder.com/2026/12/31/canada-phd-position-in-plant-circadian-clock-at-university-of-alberta/",
+   "source": "phdfinder.com",
+   "found": "2027-01-01",
+   "degree": "PhD",
+   "snippet": "University: University of Alberta Country: Canada Deadline: 2027-01-23 Fields: Biology, Biochemistry, Molecular Biology, Genetics, Biotechnology The Uhrig Lab in the Department of Biological Sciences at the University of Alberta, Edmonton, "
+  },
+  {
    "id": "6c3f0a64f6b3",
    "title": "NAPB-APBA Borlaug Scholarship 2027–2028: Fully Funded Opportunities for African PhD Students in Plant Breeding - Global South Opportunities",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95TkdEU1Q2cGE3SThaMDFuSXVTRFBqcUxZZkdOU3VqTXVQZG1sbnVrSThCandORjRkcV9zc29tYmtMNnNlZ2EyS1VrcDVocG1FWjVpRUM2Y0lfeUtRQjNlWXFhZ0c0Tko5?oc=5",
@@ -15567,14 +15576,19 @@
  ],
  "changed_pages": [
   {
+   "name": "ChEMoinformatics+",
+   "url": "https://masterchemoinfo.u-strasbg.fr/en/news",
+   "hint": "until March 15, 2027 ! https://masterchemoinfo"
+  },
+  {
    "name": "GKS Embassy Track",
    "url": "https://www.studyinkorea.go.kr/",
    "hint": "close Why Korea More / Less The Appeal of Korea High-Quality Education Various Scholarship Oppo"
   },
   {
-   "name": "KAIST (MS or PhD)",
-   "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
-   "hint": "closed from 12 PM ~ 1PM) | Korean Standard Time (UTC+09:00) Address : #110, E 16-1 (YANG Boon S"
+   "name": "UST-KFRI · AI Food Biotech",
+   "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/AB/view.do?majorNo=36",
+   "hint": ""
   },
   {
    "name": "PhD · Teagasc Walsh Scholars",
