@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:34:09Z",
+ "generated": "2027-01-01T21:22:59Z",
  "records": [
   {
    "level": "Central",
@@ -15172,8 +15172,9 @@
  "sources": [
   {
    "name": "PhDFinder",
-   "ok": true,
-   "items": 9
+   "ok": false,
+   "items": 0,
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "Agristok",
@@ -15182,13 +15183,15 @@
   },
   {
    "name": "ResearchersJob",
-   "ok": true,
-   "items": 10
+   "ok": false,
+   "items": 0,
+   "note": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "name": "ResearchersJob (food)",
-   "ok": true,
-   "items": 30
+   "ok": false,
+   "items": 0,
+   "note": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "name": "Opportunities for Youth",
@@ -15312,13 +15315,15 @@
   },
   {
    "name": "PhDFinder (food)",
-   "ok": true,
-   "items": 20
+   "ok": false,
+   "items": 0,
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "PhDFinder (analytical chemistry)",
-   "ok": true,
-   "items": 20
+   "ok": false,
+   "items": 0,
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "Wageningen University",
@@ -15576,14 +15581,24 @@
  ],
  "changed_pages": [
   {
-   "name": "FIPDes",
-   "url": "https://www.fipdes.eu/?Scholarships-160",
-   "hint": "Deadlines Selection procedure Fees Scholarships FAQ Career & Alumni FIPDA Alumni Association Emplo"
+   "name": "ChEMoinformatics+",
+   "url": "https://masterchemoinfo.u-strasbg.fr/en/news",
+   "hint": "until March 15, 2027 ! https://masterchemoinfo"
   },
   {
-   "name": "GKS Embassy Track",
-   "url": "https://www.studyinkorea.go.kr/",
-   "hint": "close Why Korea More / Less The Appeal of Korea High-Quality Education Various Scholarship Oppo"
+   "name": "Danube AgriFood (DAFM)",
+   "url": "https://agrifoodmaster.eu/index.html",
+   "hint": ""
+  },
+  {
+   "name": "KAIST (MS or PhD)",
+   "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
+   "hint": "closed from 12 PM ~ 1PM) | Korean Standard Time (UTC+09:00) Address : #110, E 16-1 (YANG Boon S"
+  },
+  {
+   "name": "UST-KFRI · AI Food Biotech",
+   "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/AB/view.do?majorNo=36",
+   "hint": ""
   },
   {
    "name": "PhD · Teagasc Walsh Scholars",

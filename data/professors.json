@@ -33,7 +33,7 @@
     "y": 2024
    }
   ],
-  "seen": "2026-12-31",
+  "seen": "2027-01-02",
   "name": "Valérie Orsat",
   "inst": "McGill University",
   "cc": "CA"
@@ -104,7 +104,7 @@
     "y": 2024
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Fereidoon Shahidi",
   "inst": "Memorial University of Newfoundland",
   "cc": "CA"
@@ -252,6 +252,11 @@
     "y": 2026
    },
    {
+    "t": "A self-validating patulin aptasensor based on a dual-signal output combining ZIS/ZnPc and bifunctional nanozyme",
+    "u": "https://doi.org/10.1016/j.snb.2026.140243",
+    "y": 2026
+   },
+   {
     "t": "Hafnium metal-organic frameworks coupling with DNAzyme-driven bipedal DNA walkers as dual-mode aptasensing platform for sensitive detection of ochratoxin A",
     "u": "https://doi.org/10.1016/j.cej.2025.165379",
     "y": 2025
@@ -265,14 +270,9 @@
     "t": "Magnetic separation assisted NiTiO3/CdIn2S4 Z-scheme heterojunction photoelectrochemical aptasensor for zearalenone detection",
     "u": "https://doi.org/10.1016/j.jcis.2025.138481",
     "y": 2025
-   },
-   {
-    "t": "High-performance photoelectrochemical aptasensors with NiMoO4/MoS2/CdS ternary heterojunctions: ultrasensitive and selective quantification of zearalenone for food safety",
-    "u": "https://doi.org/10.1016/j.foodchem.2025.146666",
-    "y": 2025
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Qin Lei Wei",
   "inst": "Sungkyunkwan University",
   "cc": "KR"
@@ -1135,7 +1135,7 @@
     "y": 2024
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Solange Inês Mussatto",
   "inst": "Technical University of Denmark",
   "cc": "DK"
@@ -1330,6 +1330,87 @@
   "cc": "TR"
  },
  {
+  "id": "A5085927329",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Impact of ultrasound–enzyme pretreatment sequence on recovery and functionality of proteins from an oat fiber-rich side stream",
+    "u": "https://doi.org/10.1016/j.fochx.2025.103452",
+    "y": 2025
+   },
+   {
+    "t": "Environmental Sustainability Assessment of pH-Shift Technology for Recovering Proteins from Diverse Fish Solid Side Streams",
+    "u": "https://doi.org/10.3390/su17010323",
+    "y": 2025
+   },
+   {
+    "t": "Sequential recovery of alginate from fucoidan extraction by-products of Nizamuddinia zanardinii seaweed using green extraction methods",
+    "u": "https://doi.org/10.1016/j.ultsonch.2025.107343",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-02",
+  "name": "Mehdi Abdollahi",
+  "inst": "Chalmers University of Technology",
+  "cc": "SE"
+ },
+ {
+  "id": "A5007072518",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Upcycling of whitefish side streams: Gentle processing improves sensory quality compared to traditional fishmeal processing",
+    "u": "https://doi.org/10.1016/j.lwt.2026.119571",
+    "y": 2026
+   },
+   {
+    "t": "Upcycling of Side-Streams On-Board Factory Fishing Vessels",
+    "u": "https://doi.org/10.1080/10498850.2025.2599810",
+    "y": 2025
+   },
+   {
+    "t": "Hybrid high-moisture meat analogs containing cod side-stream powder – effect of extrusion temperature and addition level on texture properties",
+    "u": "https://doi.org/10.1016/j.lwt.2025.118311",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-02",
+  "name": "Tor Andreas Samuelsen",
+  "inst": "Nofima",
+  "cc": "NO"
+ },
+ {
+  "id": "A5074626462",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Total fungal RNA extraction from complex solid- state fermentation products",
+    "u": "https://doi.org/10.1007/s00253-026-13946-3",
+    "y": 2026
+   },
+   {
+    "t": "Upcycling Oat Hulls via Solid-State Fermentation Using Edible Filamentous Fungi: A Co-Culture Approach with Neurospora intermedia and Rhizopus oryzae",
+    "u": "https://doi.org/10.3390/jof11110810",
+    "y": 2025
+   },
+   {
+    "t": "Combined Rhizopus oryzae Fermentation and Protein Extraction of Brewer’s Spent Grain Improves Protein Functionality",
+    "u": "https://doi.org/10.1007/s11947-025-03989-1",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-02",
+  "name": "Mette Lübeck",
+  "inst": "Aalborg University",
+  "cc": "DK"
+ },
+ {
   "id": "A5033066083",
   "topics": [
    "By-product valorisation"
@@ -1346,32 +1427,10 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Turid Rustad",
   "inst": "Norwegian University of Science and Technology",
   "cc": "NO"
- },
- {
-  "id": "A5085927329",
-  "topics": [
-   "By-product valorisation"
-  ],
-  "papers": [
-   {
-    "t": "Impact of ultrasound–enzyme pretreatment sequence on recovery and functionality of proteins from an oat fiber-rich side stream",
-    "u": "https://doi.org/10.1016/j.fochx.2025.103452",
-    "y": 2025
-   },
-   {
-    "t": "Environmental Sustainability Assessment of pH-Shift Technology for Recovering Proteins from Diverse Fish Solid Side Streams",
-    "u": "https://doi.org/10.3390/su17010323",
-    "y": 2025
-   }
-  ],
-  "seen": "2026-12-30",
-  "name": "Mehdi Abdollahi",
-  "inst": "Chalmers University of Technology",
-  "cc": "SE"
  },
  {
   "id": "A5016175037",
@@ -3018,7 +3077,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Amparo Jiménez‐Quero",
   "inst": "Chalmers University of Technology",
   "cc": "SE"
@@ -3040,30 +3099,8 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Kjersti Lian",
-  "inst": "Nofima",
-  "cc": "NO"
- },
- {
-  "id": "A5007072518",
-  "topics": [
-   "By-product valorisation"
-  ],
-  "papers": [
-   {
-    "t": "Upcycling of whitefish side streams: Gentle processing improves sensory quality compared to traditional fishmeal processing",
-    "u": "https://doi.org/10.1016/j.lwt.2026.119571",
-    "y": 2026
-   },
-   {
-    "t": "Upcycling of Side-Streams On-Board Factory Fishing Vessels",
-    "u": "https://doi.org/10.1080/10498850.2025.2599810",
-    "y": 2025
-   }
-  ],
-  "seen": "2026-12-30",
-  "name": "Tor Andreas Samuelsen",
   "inst": "Nofima",
   "cc": "NO"
  },
@@ -3084,32 +3121,10 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Martin Gand",
   "inst": "Justus-Liebig-Universität Gießen",
   "cc": "DE"
- },
- {
-  "id": "A5074626462",
-  "topics": [
-   "By-product valorisation"
-  ],
-  "papers": [
-   {
-    "t": "Total fungal RNA extraction from complex solid- state fermentation products",
-    "u": "https://doi.org/10.1007/s00253-026-13946-3",
-    "y": 2026
-   },
-   {
-    "t": "Upcycling Oat Hulls via Solid-State Fermentation Using Edible Filamentous Fungi: A Co-Culture Approach with Neurospora intermedia and Rhizopus oryzae",
-    "u": "https://doi.org/10.3390/jof11110810",
-    "y": 2025
-   }
-  ],
-  "seen": "2026-12-30",
-  "name": "Mette Lübeck",
-  "inst": "Aalborg University",
-  "cc": "DK"
  },
  {
   "id": "A5088771788",
@@ -3506,5 +3521,93 @@
   "name": "Susana Viegas",
   "inst": "Universidade Politécnica de Lisboa",
   "cc": "PT"
+ },
+ {
+  "id": "A5011393260",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "Public Communication of Foodborne Mycotoxin Risks on YouTube™: A Cross-Sectional Assessment of Video Quality, Reliability, and Educational Value",
+    "u": "https://doi.org/10.3390/toxins18080347",
+    "y": 2026
+   },
+   {
+    "t": "Molecular detection of Aspergillus niger and ochratoxin A in dried fruits and vegetables",
+    "u": "https://doi.org/10.64122/ihbx9256",
+    "y": 2026
+   }
+  ],
+  "seen": "2027-01-02",
+  "name": "A.Recai CELIK",
+  "inst": "Dicle University",
+  "cc": "TR"
+ },
+ {
+  "id": "A5028776996",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Valorization of Tomato By-Products: Advanced Extraction Methods and Bioprocessing of Bioactive Compounds and Functional Products",
+    "u": "https://doi.org/10.3390/app15073914",
+    "y": 2025
+   },
+   {
+    "t": "Sustainable Valorization of Coffee Silverskin Waste: Pressurized Liquid Extraction of Bioactive Compounds",
+    "u": "https://doi.org/10.3390/foods14040615",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-02",
+  "name": "Magdalini K Krokida",
+  "inst": "National Technical University of Athens",
+  "cc": "GR"
+ },
+ {
+  "id": "A5030006024",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Sustainable valorization of insect processing by products via enzymatic assisted extraction of chitin",
+    "u": "https://doi.org/10.3389/frfst.2026.1815905",
+    "y": 2026
+   },
+   {
+    "t": "Evaluating sustainable techniques for the extraction of oils from processed sea bass and sea bream aquaculture side streams",
+    "u": "https://doi.org/10.1039/d5fb00589b",
+    "y": 2026
+   }
+  ],
+  "seen": "2027-01-02",
+  "name": "Raffaella Boggia",
+  "inst": "National Biodiversity Future Center",
+  "cc": "IT"
+ },
+ {
+  "id": "A5057324664",
+  "topics": [
+   "By-product valorisation"
+  ],
+  "papers": [
+   {
+    "t": "Integrated multi-stream valorization of kitchen food waste through enzymatic hydrolysis and selective fermentation",
+    "u": "https://doi.org/10.1039/d5su00778j",
+    "y": 2026
+   },
+   {
+    "t": "Itaconic acid production from kitchen food waste with Aspergillus terreus",
+    "u": "https://doi.org/10.1016/j.biortech.2026.134997",
+    "y": 2026
+   }
+  ],
+  "seen": "2027-01-02",
+  "name": "Jikai Zhao",
+  "inst": "Kansas State University",
+  "cc": "US"
  }
 ]
