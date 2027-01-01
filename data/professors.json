@@ -230,7 +230,7 @@
     "y": 2024
    }
   ],
-  "seen": "2026-12-29",
+  "seen": "2027-01-01",
   "name": "Sarah De Saeger",
   "inst": "Ghent University",
   "cc": "BE"
@@ -350,6 +350,80 @@
   "name": "Annamalai Manickavasagan",
   "inst": "University of Guelph",
   "cc": "CA"
+ },
+ {
+  "id": "A5017963229",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "The effect of biological control on mycotoxin concentrations and the mycobiome in durum wheat grain and stems",
+    "u": "https://doi.org/10.1038/s41598-026-40947-z",
+    "y": 2026
+   },
+   {
+    "t": "Exploring the limits of UHPLC-MS/MS with polarity switching towards the quantification of 931 mycotoxins and other secondary metabolites in cereal-based food",
+    "u": "https://doi.org/10.1016/j.jfca.2026.108908",
+    "y": 2026
+   },
+   {
+    "t": "Mycotoxin migration in jam samples: a study on natural contamination and experimental inoculation",
+    "u": "https://doi.org/10.1163/18750796-bja10028",
+    "y": 2025
+   },
+   {
+    "t": "Urinary biomarker-based seasonal mycotoxin exposure assessment in rural resident populations of North-central Nigeria",
+    "u": "https://doi.org/10.1016/j.envint.2025.109713",
+    "y": 2025
+   },
+   {
+    "t": "Quantification of 700 mycotoxins and other secondary metabolites of fungi and plants in grain products",
+    "u": "https://doi.org/10.1038/s41538-024-00294-7",
+    "y": 2024
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Rudolf Krska",
+  "inst": "BOKU University",
+  "cc": "AT"
+ },
+ {
+  "id": "A5082161852",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "AI-Assisted Electrochemical Immunosensing for Matrix-Aware Detection of Aflatoxin M1 and Atrazine in Food Matrices",
+    "u": "https://doi.org/10.3390/bios16070352",
+    "y": 2026
+   },
+   {
+    "t": "Machine Learning-Guided Electrochemical Fingerprinting for Rapid Polyethylene Microplastic Detection in Seawater and Seafood Matrices",
+    "u": "https://doi.org/10.3390/pr14111690",
+    "y": 2026
+   },
+   {
+    "t": "Advancing food Safety: Two-plex electrochemical biosensor for mycotoxin detection in food matrices",
+    "u": "https://doi.org/10.1016/j.biosx.2025.100626",
+    "y": 2025
+   },
+   {
+    "t": "Electrochemical Sensor Platform for Rapid Detection of Foodborne Toxins",
+    "u": "https://doi.org/10.3390/bios15060361",
+    "y": 2025
+   },
+   {
+    "t": "Quick and Sensitive Two‐Plex Electrochemical Platform for Pathogen Detection in Water",
+    "u": "https://doi.org/10.1002/nano.70017",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Shalini Prasad",
+  "inst": "The University of Texas at Dallas",
+  "cc": "US"
  },
  {
   "id": "A5056818722",
@@ -506,42 +580,10 @@
     "y": 2024
    }
   ],
-  "seen": "2026-12-29",
+  "seen": "2027-01-01",
   "name": "Ho‐Young Park",
   "inst": "Korea Food Research Institute",
   "cc": "KR"
- },
- {
-  "id": "A5017963229",
-  "topics": [
-   "Food safety"
-  ],
-  "papers": [
-   {
-    "t": "The effect of biological control on mycotoxin concentrations and the mycobiome in durum wheat grain and stems",
-    "u": "https://doi.org/10.1038/s41598-026-40947-z",
-    "y": 2026
-   },
-   {
-    "t": "Mycotoxin migration in jam samples: a study on natural contamination and experimental inoculation",
-    "u": "https://doi.org/10.1163/18750796-bja10028",
-    "y": 2025
-   },
-   {
-    "t": "Urinary biomarker-based seasonal mycotoxin exposure assessment in rural resident populations of North-central Nigeria",
-    "u": "https://doi.org/10.1016/j.envint.2025.109713",
-    "y": 2025
-   },
-   {
-    "t": "Quantification of 700 mycotoxins and other secondary metabolites of fungi and plants in grain products",
-    "u": "https://doi.org/10.1038/s41538-024-00294-7",
-    "y": 2024
-   }
-  ],
-  "seen": "2026-12-29",
-  "name": "Rudolf Krska",
-  "inst": "Austrian Competence Centre for Feed and Food Quality, Safety & Innovation (Austria)",
-  "cc": "AT"
  },
  {
   "id": "A5017452379",
@@ -606,6 +648,38 @@
   "name": "Ellen E. Blaak",
   "inst": "Maastricht University Medical Centre",
   "cc": "NL"
+ },
+ {
+  "id": "A5043368288",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "Mycotoxin occurrence and risk assessment in plant-based meat, cheese, and fish alternatives based on an adapted UHPLC-MS/MS multi-method",
+    "u": "https://doi.org/10.1007/s12550-026-00636-2",
+    "y": 2026
+   },
+   {
+    "t": "Multi-Mycotoxin Quantification in Soy Protein Powders, Soymilk, Soybeans (Glycine max) and Other Legumes Using a New Targeted Differential Ion Mobility LCMS Method",
+    "u": "https://doi.org/10.1021/acs.jafc.5c16175",
+    "y": 2026
+   },
+   {
+    "t": "Development of a high-throughput UHPLC–MS/MS multi-method for the analysis of mycotoxins in plant-based milk alternatives as the basis for risk assessment",
+    "u": "https://doi.org/10.3389/fnut.2025.1709925",
+    "y": 2026
+   },
+   {
+    "t": "Development of a high-throughput UHPLC-MS/MS method for the analysis of Fusarium and Alternaria toxins in cereals and cereal-based food",
+    "u": "https://doi.org/10.1007/s00216-024-05486-4",
+    "y": 2024
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Michael Rychlik",
+  "inst": "Technical University of Munich",
+  "cc": "DE"
  },
  {
   "id": "A5028879715",
@@ -980,7 +1054,7 @@
     "y": 2024
    }
   ],
-  "seen": "2026-12-29",
+  "seen": "2027-01-01",
   "name": "Gunther Antonissen",
   "inst": "Ghent University",
   "cc": "BE"
@@ -1034,7 +1108,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-29",
+  "seen": "2027-01-01",
   "name": "Chiara Dall’Asta",
   "inst": "University of Parma",
   "cc": "IT"
@@ -1094,33 +1168,6 @@
   "cc": "CA"
  },
  {
-  "id": "A5082161852",
-  "topics": [
-   "Food safety"
-  ],
-  "papers": [
-   {
-    "t": "AI-Assisted Electrochemical Immunosensing for Matrix-Aware Detection of Aflatoxin M1 and Atrazine in Food Matrices",
-    "u": "https://doi.org/10.3390/bios16070352",
-    "y": 2026
-   },
-   {
-    "t": "Advancing food Safety: Two-plex electrochemical biosensor for mycotoxin detection in food matrices",
-    "u": "https://doi.org/10.1016/j.biosx.2025.100626",
-    "y": 2025
-   },
-   {
-    "t": "Electrochemical Sensor Platform for Rapid Detection of Foodborne Toxins",
-    "u": "https://doi.org/10.3390/bios15060361",
-    "y": 2025
-   }
-  ],
-  "seen": "2026-12-30",
-  "name": "Shalini Prasad",
-  "inst": "The University of Texas at Dallas",
-  "cc": "US"
- },
- {
   "id": "A5055982663",
   "topics": [
    "Food safety"
@@ -1142,7 +1189,7 @@
     "y": 2024
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-01",
   "name": "Mark W. Sumarah",
   "inst": "Agriculture and Agri-Food Canada",
   "cc": "CA"
@@ -2795,7 +2842,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-29",
+  "seen": "2027-01-01",
   "name": "光博 渡辺",
   "inst": "Keio University",
   "cc": "JP"
@@ -2817,32 +2864,10 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-29",
+  "seen": "2027-01-01",
   "name": "Chibundu N. Ezekiel",
   "inst": "BOKU University",
   "cc": "AT"
- },
- {
-  "id": "A5043368288",
-  "topics": [
-   "Food safety"
-  ],
-  "papers": [
-   {
-    "t": "Mycotoxin occurrence and risk assessment in plant-based meat, cheese, and fish alternatives based on an adapted UHPLC-MS/MS multi-method",
-    "u": "https://doi.org/10.1007/s12550-026-00636-2",
-    "y": 2026
-   },
-   {
-    "t": "Development of a high-throughput UHPLC-MS/MS method for the analysis of Fusarium and Alternaria toxins in cereals and cereal-based food",
-    "u": "https://doi.org/10.1007/s00216-024-05486-4",
-    "y": 2024
-   }
-  ],
-  "seen": "2026-12-29",
-  "name": "Michael Rychlik",
-  "inst": "Technical University of Munich",
-  "cc": "DE"
  },
  {
   "id": "A5039475936",
@@ -2883,7 +2908,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-29",
+  "seen": "2027-01-01",
   "name": "Giulia Poma",
   "inst": "University of Antwerp",
   "cc": "BE"
@@ -2905,7 +2930,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-01",
   "name": "Mohammed Kamruzzaman",
   "inst": "University of Illinois Urbana-Champaign",
   "cc": "US"
@@ -2949,7 +2974,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-01",
   "name": "Dongyi Wang",
   "inst": "University of Arkansas at Fayetteville",
   "cc": "US"
@@ -3393,5 +3418,93 @@
   "name": "Vishal Singh",
   "inst": "Pennsylvania State University",
   "cc": "US"
+ },
+ {
+  "id": "A5012568959",
+  "topics": [
+   "Dietary fibre and health"
+  ],
+  "papers": [
+   {
+    "t": "Hexanoic Acid Improves Metabolic Health in Mice Fed High-Fat Diet",
+    "u": "https://doi.org/10.3390/nu17172868",
+    "y": 2025
+   },
+   {
+    "t": "Acidipropionibacterium acidipropionici, a propionate-producing bacterium, contributes to GPR41 signaling and metabolic regulation in high-fat diet-induced obesity in mice",
+    "u": "https://doi.org/10.3389/fnut.2025.1542196",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Ikuo Kimura",
+  "inst": "Kyoto University",
+  "cc": "JP"
+ },
+ {
+  "id": "A5039415077",
+  "topics": [
+   "Dietary fibre and health"
+  ],
+  "papers": [
+   {
+    "t": "Impact of Millet Grain Diets on High-Fat-Diet-Induced Obese Rats: Gut Microbiota and Metabolomic Analysis",
+    "u": "https://doi.org/10.1177/1934578x261431451",
+    "y": 2026
+   },
+   {
+    "t": "Portulaca oleracea-derived indoline amide ameliorates obesity and NAFLD in rats through Nrf2-dependent antioxidant and anti-inflammatory mechanisms",
+    "u": "https://doi.org/10.1038/s41598-025-19208-y",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Mohammed Abdo Yahya",
+  "inst": "King Saud University",
+  "cc": "SA"
+ },
+ {
+  "id": "A5087756841",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "Risk prioritisation of (emerging) contaminants in aquaculture production",
+    "u": "https://doi.org/10.2903/j.efsa.2025.e231108",
+    "y": 2025
+   },
+   {
+    "t": "Ranking methodology for risk-based monitoring of contaminants in the Norwegian Atlantic salmon production chain",
+    "u": "https://doi.org/10.1016/j.foodcont.2025.111712",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Annette Bernhard",
+  "inst": "Norwegian Institute of Marine Research",
+  "cc": "NO"
+ },
+ {
+  "id": "A5017077513",
+  "topics": [
+   "Food safety"
+  ],
+  "papers": [
+   {
+    "t": "The need of a one health approach to tackle microbiological contamination in animal and dairy production - the case of Portuguese feedlots farms and dairies",
+    "u": "https://doi.org/10.1016/j.hazadv.2026.101230",
+    "y": 2026
+   },
+   {
+    "t": "Unraveling the occupational exposure to mycotoxins in a waste management setting: results from a case study in Norway",
+    "u": "https://doi.org/10.3389/fpubh.2025.1536836",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Susana Viegas",
+  "inst": "Universidade Politécnica de Lisboa",
+  "cc": "PT"
  }
 ]
