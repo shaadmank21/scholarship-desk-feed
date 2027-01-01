@@ -39,6 +39,44 @@
   "cc": "CA"
  },
  {
+  "id": "A5021439706",
+  "topics": [
+   "Plant proteins",
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Deep Eutectic Solvent-Based Ultrasound-Assisted Extraction of Pomegranate Peel: Phenolic Composition and Biological Activities of the Extracts",
+    "u": "https://doi.org/10.3390/foods15234204",
+    "y": 2026
+   },
+   {
+    "t": "Effects of enzyme combinations on physicochemical characteristics and antioxidant activities of domestic soybean protein hydrolysates",
+    "u": "https://doi.org/10.11002/fsp.2026.33.4.672",
+    "y": 2026
+   },
+   {
+    "t": "Physicochemical, functional, and nutritional characteristics of sesame meal protein hydrolysates produced by enzymatic hydrolysis",
+    "u": "https://doi.org/10.11002/fppi.2025.24.2.131",
+    "y": 2025
+   },
+   {
+    "t": "Optimization of Deep Eutectic Solvent-Based Ultrasound-Assisted Extraction of Bioactive Compounds from Maca Leaves Using the Taguchi Method",
+    "u": "https://doi.org/10.3390/molecules30071635",
+    "y": 2025
+   },
+   {
+    "t": "Application of Taguchi Method to Optimize Deep Eutectic Solvent-Based Ultrasound-Assisted Extraction of Polysaccharides from Maca and Its Biological Activity",
+    "u": "https://doi.org/10.1007/s11947-024-03625-4",
+    "y": 2024
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Kyung Young Yoon",
+  "inst": "Yeungnam University",
+  "cc": "KR"
+ },
+ {
   "id": "A5026509039",
   "topics": [
    "By-product valorisation",
@@ -105,39 +143,6 @@
   "cc": "TR"
  },
  {
-  "id": "A5021439706",
-  "topics": [
-   "Plant proteins",
-   "Ultrasound and enzyme extraction"
-  ],
-  "papers": [
-   {
-    "t": "Deep Eutectic Solvent-Based Ultrasound-Assisted Extraction of Pomegranate Peel: Phenolic Composition and Biological Activities of the Extracts",
-    "u": "https://doi.org/10.3390/foods15234204",
-    "y": 2026
-   },
-   {
-    "t": "Effects of enzyme combinations on physicochemical characteristics and antioxidant activities of domestic soybean protein hydrolysates",
-    "u": "https://doi.org/10.11002/fsp.2026.33.4.672",
-    "y": 2026
-   },
-   {
-    "t": "Physicochemical, functional, and nutritional characteristics of sesame meal protein hydrolysates produced by enzymatic hydrolysis",
-    "u": "https://doi.org/10.11002/fppi.2025.24.2.131",
-    "y": 2025
-   },
-   {
-    "t": "Application of Taguchi Method to Optimize Deep Eutectic Solvent-Based Ultrasound-Assisted Extraction of Polysaccharides from Maca and Its Biological Activity",
-    "u": "https://doi.org/10.1007/s11947-024-03625-4",
-    "y": 2024
-   }
-  ],
-  "seen": "2027-01-01",
-  "name": "Kyung Young Yoon",
-  "inst": "Yeungnam University",
-  "cc": "KR"
- },
- {
   "id": "A5019121848",
   "topics": [
    "By-product valorisation",
@@ -160,7 +165,7 @@
     "y": 2024
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-01",
   "name": "Reşat Apak",
   "inst": "Istanbul University-Cerrahpaşa",
   "cc": "TR"
@@ -571,6 +576,38 @@
   "cc": "ES"
  },
  {
+  "id": "A5081222354",
+  "topics": [
+   "Dietary fibre and health"
+  ],
+  "papers": [
+   {
+    "t": "Specific dietary fibers steer toward distal colonic saccharolytic fermentation using the microbiota of individuals with overweight/obesity",
+    "u": "https://doi.org/10.1016/j.foodres.2025.116271",
+    "y": 2025
+   },
+   {
+    "t": "Intrinsic chicory root fibers modulate colonic microbial butyrate-producing pathways and improve insulin sensitivity in individuals with obesity",
+    "u": "https://doi.org/10.1016/j.xcrm.2025.102237",
+    "y": 2025
+   },
+   {
+    "t": "Distinct gut microbiota and metabolome features of tissue-specific insulin resistance in overweight and obesity",
+    "u": "https://doi.org/10.1080/19490976.2025.2501185",
+    "y": 2025
+   },
+   {
+    "t": "Effects of a slowly fermentable fiber mixture against the background of a high-protein diet on insulin sensitivity and metabolic health in individuals with overweight: a randomized, placebo-controlled",
+    "u": "https://doi.org/10.1080/19490976.2025.2606473",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Ellen E. Blaak",
+  "inst": "Maastricht University Medical Centre",
+  "cc": "NL"
+ },
+ {
   "id": "A5028879715",
   "topics": [
    "Functional foods and bioactives"
@@ -922,33 +959,6 @@
   "cc": "ES"
  },
  {
-  "id": "A5081222354",
-  "topics": [
-   "Dietary fibre and health"
-  ],
-  "papers": [
-   {
-    "t": "Specific dietary fibers steer toward distal colonic saccharolytic fermentation using the microbiota of individuals with overweight/obesity",
-    "u": "https://doi.org/10.1016/j.foodres.2025.116271",
-    "y": 2025
-   },
-   {
-    "t": "Intrinsic chicory root fibers modulate colonic microbial butyrate-producing pathways and improve insulin sensitivity in individuals with obesity",
-    "u": "https://doi.org/10.1016/j.xcrm.2025.102237",
-    "y": 2025
-   },
-   {
-    "t": "Distinct gut microbiota and metabolome features of tissue-specific insulin resistance in overweight and obesity",
-    "u": "https://doi.org/10.1080/19490976.2025.2501185",
-    "y": 2025
-   }
-  ],
-  "seen": "2026-12-29",
-  "name": "Ellen E. Blaak",
-  "inst": "Maastricht University Medical Centre",
-  "cc": "NL"
- },
- {
   "id": "A5080341644",
   "topics": [
    "Food safety"
@@ -1244,6 +1254,33 @@
   "name": "H.P. Vasantha Rupasinghe",
   "inst": "Dalhousie University",
   "cc": "CA"
+ },
+ {
+  "id": "A5062994694",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Biorefining of Walnut Shells into Polyphenol-Rich Extracts Using Ultrasound-Assisted, Enzyme-Assisted, and Pressurized Liquid Extraction Coupled with Chemometrics",
+    "u": "https://doi.org/10.3390/foods14132245",
+    "y": 2025
+   },
+   {
+    "t": "Natural deep eutectic solvent-based ultrasound-assisted extraction of phenolics from sunflower seed shells: effects of roasting and bioaccessibility assessment",
+    "u": "https://doi.org/10.1093/ijfood/vvaf111",
+    "y": 2025
+   },
+   {
+    "t": "Ultrasound‐assisted extraction of phenolic compounds from walnut (Juglans regia L.) shell waste using choline chloride‐based natural deep eutectic solvents (NADES): an in vitro bioaccessibility study",
+    "u": "https://doi.org/10.1002/jsfa.14405",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Senem Kamiloğlu",
+  "inst": "Bursa Uludağ Üni̇versi̇tesi̇",
+  "cc": "TR"
  },
  {
   "id": "A5033066083",
@@ -2582,7 +2619,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-29",
+  "seen": "2027-01-01",
   "name": "Cengiz Sarıkürkçü",
   "inst": "Afyonkarahisar Sağlık Bilimleri Üniversitesi",
   "cc": "TR"
@@ -2626,7 +2663,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-29",
+  "seen": "2027-01-01",
   "name": "Nalan Yazıcıoğlu",
   "inst": "Sağlık Bilimleri Üniversitesi",
   "cc": "TR"
@@ -2670,7 +2707,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-29",
+  "seen": "2027-01-01",
   "name": "Jens Walter",
   "inst": "University College Cork",
   "cc": "IE"
@@ -2692,7 +2729,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-29",
+  "seen": "2027-01-01",
   "name": "Hang Xiao",
   "inst": "University of Massachusetts Amherst",
   "cc": "US"
@@ -2714,7 +2751,7 @@
     "y": 2026
    }
   ],
-  "seen": "2026-12-29",
+  "seen": "2027-01-01",
   "name": "Christopher N. Blesso",
   "inst": "University of Connecticut",
   "cc": "US"
@@ -3223,6 +3260,138 @@
   "seen": "2027-01-01",
   "name": "Md Mahfuzur Rahman",
   "inst": "University of Arkansas at Fayetteville",
+  "cc": "US"
+ },
+ {
+  "id": "A5084777783",
+  "topics": [
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Ultrasound‐Assisted Extraction and Optimization of Zeaxanthin Dipalmitate, Total Carotenoids, Phenolics, and Antioxidant Compounds From Goji Berry: Quality Insights Into Mineral and Color Attributes",
+    "u": "https://doi.org/10.1111/1750-3841.70829",
+    "y": 2026
+   },
+   {
+    "t": "Comparative evaluation of ultrasound-assisted and conventional extraction methods for anthocyanin recovery and antioxidant potential from blackcurrant",
+    "u": "https://doi.org/10.1007/s11694-025-03793-7",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Emel Yılmaz",
+  "inst": "Trakya University",
+  "cc": "TR"
+ },
+ {
+  "id": "A5029648123",
+  "topics": [
+   "Dietary fibre and health"
+  ],
+  "papers": [
+   {
+    "t": "Interest of inulin in obesity: comparison of the prebiotic effect of edible-food sources versus purified inulin from chicory root",
+    "u": "https://doi.org/10.1007/s00394-025-03640-x",
+    "y": 2025
+   },
+   {
+    "t": "Effect of inulin supplementation on fecal and blood metabolome in alcohol use disorder patients: A randomised, controlled dietary intervention",
+    "u": "https://doi.org/10.1016/j.clnesp.2025.01.046",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Nathalie M. Delzenne",
+  "inst": "UCLouvain",
+  "cc": "BE"
+ },
+ {
+  "id": "A5053532063",
+  "topics": [
+   "Dietary fibre and health"
+  ],
+  "papers": [
+   {
+    "t": "Effects of dietary fibers varying in physicochemical properties on total endogenous protein losses and protein digestibility in broilers",
+    "u": "https://doi.org/10.1016/j.psj.2026.106902",
+    "y": 2026
+   },
+   {
+    "t": "Quantifying the interactions between dietary fibers and macronutrient digestibility in broiler chickens: The importance of considering fiber solubility",
+    "u": "https://doi.org/10.1016/j.anifeedsci.2025.116241",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Sonja de Vries",
+  "inst": "Wageningen University & Research",
+  "cc": "NL"
+ },
+ {
+  "id": "A5053142611",
+  "topics": [
+   "Dietary fibre and health"
+  ],
+  "papers": [
+   {
+    "t": "White kidney bean episperm polysaccharides improve cognitive impairment in D-galactose-induced aging mice via modulation of oxidative stress, neuroinflammation, and the gut-brain axis",
+    "u": "https://doi.org/10.1016/j.foodres.2026.119439",
+    "y": 2026
+   },
+   {
+    "t": "Pectins mitigate Candidalysin-induced gut barrier disruption and inflammation in vitro in a degree of methyl-esterification-dependent manner",
+    "u": "https://doi.org/10.1016/j.fhfh.2025.100232",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Paul de Vos",
+  "inst": "University Medical Center Groningen",
+  "cc": "NL"
+ },
+ {
+  "id": "A5062306746",
+  "topics": [
+   "Dietary fibre and health"
+  ],
+  "papers": [
+   {
+    "t": "The Impact of Dietary Fiber on the Relationship Between Sensory-Specific Desires, Food Cravings, and Eating Behavior in Individuals With Overweight and Obesity",
+    "u": "https://doi.org/10.1016/j.cdnut.2026.108560",
+    "y": 2026
+   },
+   {
+    "t": "Incorporating 25 g/d of Pea Fiber into Food for 4 Wk Reduces Glucose Area under the Curve in Individuals with Overweight and Obesity",
+    "u": "https://doi.org/10.1016/j.tjnut.2025.11.010",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Katherene Osei-Boadi Anguah",
+  "inst": "University of Missouri",
+  "cc": "US"
+ },
+ {
+  "id": "A5143585107",
+  "topics": [
+   "Dietary fibre and health"
+  ],
+  "papers": [
+   {
+    "t": "Structurally Distinct Dietary Fibers Differentially Modulate Colon Tumorigenesis in a Mouse Model of Sporadic Colorectal Cancer",
+    "u": "https://doi.org/10.1016/j.cdnut.2026.108155",
+    "y": 2026
+   },
+   {
+    "t": "Invited: Longitudinal Assessment of Diets with Varying Carbohydrate-to-Fat Ratios and Fiber Supplementation on Immunometabolic Markers, Liver Function, and Gut Microbiome",
+    "u": "https://doi.org/10.1016/j.tjnut.2025.101285",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-01",
+  "name": "Vishal Singh",
+  "inst": "Pennsylvania State University",
   "cc": "US"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:55:16Z",
+ "generated": "2027-01-01T03:47:12Z",
  "records": [
   {
    "level": "Central",
@@ -15258,12 +15258,12 @@
   {
    "name": "Lund University",
    "ok": true,
-   "items": 119
+   "items": 112
   },
   {
    "name": "Stockholm University",
    "ok": true,
-   "items": 32
+   "items": 30
   },
   {
    "name": "Nature Careers",
@@ -15323,7 +15323,7 @@
   {
    "name": "Wageningen University",
    "ok": true,
-   "items": 57
+   "items": 58
   },
   {
    "name": "AcademicTransfer (Netherlands)",
@@ -15353,12 +15353,12 @@
   {
    "name": "KTH",
    "ok": true,
-   "items": 87
+   "items": 80
   },
   {
    "name": "Umeå University",
    "ok": true,
-   "items": 71
+   "items": 66
   },
   {
    "name": "Örebro University",
@@ -15581,14 +15581,19 @@
    "hint": "until March 15, 2027 ! https://masterchemoinfo"
   },
   {
+   "name": "ECT+ One Health",
+   "url": "https://www.ectplus.eu/",
+   "hint": ""
+  },
+  {
+   "name": "SH · MATE Food Safety & Quality",
+   "url": "https://foodscience.uni-mate.hu/msc-in-food-safety-and-quality-engineering",
+   "hint": ""
+  },
+  {
    "name": "GKS Embassy Track",
    "url": "https://www.studyinkorea.go.kr/",
    "hint": "close Why Korea More / Less The Appeal of Korea High-Quality Education Various Scholarship Oppo"
-  },
-  {
-   "name": "UST-KFRI · AI Food Biotech",
-   "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/AB/view.do?majorNo=36",
-   "hint": ""
   },
   {
    "name": "PhD · Teagasc Walsh Scholars",
