@@ -1675,7 +1675,7 @@
     "y": 2026
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Sevgi Kolaylı",
   "inst": "Karadeniz Technical University",
   "cc": "TR"
@@ -1697,7 +1697,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Sanghyun Lee",
   "inst": "Chung-Ang University",
   "cc": "KR"
@@ -1763,7 +1763,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Eric Deconinck",
   "inst": "Sciensano (Belgium)",
   "cc": "BE"
@@ -3637,5 +3637,49 @@
   "name": "Amit Kumar Jaiswal",
   "inst": "Technological University Dublin",
   "cc": "IE"
+ },
+ {
+  "id": "A5100703827",
+  "topics": [
+   "Functional foods and bioactives"
+  ],
+  "papers": [
+   {
+    "t": "Phytochemical Characterization and Bioactive Potential of Stachys germanica L.: LC – MS / MS Profiling and Multi‐Target Biological Activities",
+    "u": "https://doi.org/10.1002/fsn3.72238",
+    "y": 2026
+   },
+   {
+    "t": "Phenolic-rich Rubus caesius roots from Turkmenistan: in vitro antioxidant, enzyme inhibition, antibacterial, and antifungal properties and in silico analysis",
+    "u": "https://doi.org/10.1039/d6ra04860a",
+    "y": 2026
+   }
+  ],
+  "seen": "2027-01-02",
+  "name": "Gökhan Zengin",
+  "inst": "Selçuk University",
+  "cc": "TR"
+ },
+ {
+  "id": "A5026900535",
+  "topics": [
+   "LC-MS and food analysis"
+  ],
+  "papers": [
+   {
+    "t": "Prenatal Exposure to Persistent Organic Pollutants Is Associated with Altered Lipid and Metabolomic Profiles in Mothers and Newborns",
+    "u": "https://doi.org/10.1021/envhealth.6c00104",
+    "y": 2026
+   },
+   {
+    "t": "The SIMPLIFY Protocol: A Monophasic Extraction System Suitable for Exposomics, Metabolomics, Lipidomics, and Proteomics Research",
+    "u": "https://doi.org/10.1021/acs.analchem.5c05322",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-02",
+  "name": "Tuulia Hyötyläinen",
+  "inst": "Örebro University",
+  "cc": "SE"
  }
 ]
