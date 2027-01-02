@@ -39,6 +39,49 @@
   "cc": "CA"
  },
  {
+  "id": "A5003528535",
+  "topics": [
+   "Functional foods and bioactives",
+   "Ultrasound and enzyme extraction"
+  ],
+  "papers": [
+   {
+    "t": "Raspberry Pomace as a Bioactive-Rich Food Ingredient: Composition, Extractability, Functionality, and Applications",
+    "u": "https://doi.org/10.1080/87559129.2026.2663034",
+    "y": 2026
+   },
+   {
+    "t": "Blackcurrant Pomace: Composition, Processing, Bioaccessibility, Bioactivity, and Food Applications",
+    "u": "https://doi.org/10.1016/j.fbio.2026.110831",
+    "y": 2026
+   },
+   {
+    "t": "Effect of soybean protein isolate-Aronia melanocarpa extract interaction on the bioaccessibility of anthocyanins after low-pressure cold plasma treatment",
+    "u": "https://doi.org/10.1016/j.fochx.2026.104000",
+    "y": 2026
+   },
+   {
+    "t": "Influence of ultrasound-assisted extraction of bioactives from garlic (Allium sativum) sprouts using response surface methodology",
+    "u": "https://doi.org/10.1016/j.ultsonch.2025.107286",
+    "y": 2025
+   },
+   {
+    "t": "Optimization of the effect of cold plasma treatment on UAE-NADES green extraction of chickpea roots (Cicer arietinum) bioactive compounds",
+    "u": "https://doi.org/10.1016/j.ultsonch.2025.107276",
+    "y": 2025
+   },
+   {
+    "t": "The influence of fruit juice extracts on glucose intestinal transporters and antioxidant genes in a Caco-2 and HT29-MTX co-culture cell system",
+    "u": "https://doi.org/10.1039/d4fo03950e",
+    "y": 2025
+   }
+  ],
+  "seen": "2027-01-02",
+  "name": "Tuba Esatbeyoglu",
+  "inst": "Leibniz University Hannover",
+  "cc": "DE"
+ },
+ {
   "id": "A5021439706",
   "topics": [
    "Plant proteins",
@@ -278,43 +321,6 @@
   "cc": "KR"
  },
  {
-  "id": "A5003528535",
-  "topics": [
-   "Ultrasound and enzyme extraction"
-  ],
-  "papers": [
-   {
-    "t": "Raspberry Pomace as a Bioactive-Rich Food Ingredient: Composition, Extractability, Functionality, and Applications",
-    "u": "https://doi.org/10.1080/87559129.2026.2663034",
-    "y": 2026
-   },
-   {
-    "t": "Blackcurrant Pomace: Composition, Processing, Bioaccessibility, Bioactivity, and Food Applications",
-    "u": "https://doi.org/10.1016/j.fbio.2026.110831",
-    "y": 2026
-   },
-   {
-    "t": "Influence of ultrasound-assisted extraction of bioactives from garlic (Allium sativum) sprouts using response surface methodology",
-    "u": "https://doi.org/10.1016/j.ultsonch.2025.107286",
-    "y": 2025
-   },
-   {
-    "t": "Optimization of the effect of cold plasma treatment on UAE-NADES green extraction of chickpea roots (Cicer arietinum) bioactive compounds",
-    "u": "https://doi.org/10.1016/j.ultsonch.2025.107276",
-    "y": 2025
-   },
-   {
-    "t": "Application of emerging technologies for extraction of pigments using green solvents: case of deep eutectic solvents combined with ultrasound-assisted extraction technique",
-    "u": "https://doi.org/10.1007/s13399-024-05674-3",
-    "y": 2024
-   }
-  ],
-  "seen": "2027-01-01",
-  "name": "Tuba Esatbeyoglu",
-  "inst": "Leibniz University Hannover",
-  "cc": "DE"
- },
- {
   "id": "A5062549895",
   "topics": [
    "Ultrasound and enzyme extraction"
@@ -452,7 +458,7 @@
     "y": 2024
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Carmen Lammi",
   "inst": "University of Milan",
   "cc": "IT"
@@ -703,7 +709,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Amritbir Singh Riar",
   "inst": "Forschungsinstitut für Biologischen Landbau",
   "cc": "CH"
@@ -730,7 +736,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Αλέξανδρος Τσούπρας",
   "inst": "Democritus University of Thrace",
   "cc": "GR"
@@ -1471,7 +1477,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Ae‐Jin Choi",
   "inst": "Rural Development Administration",
   "cc": "KR"
@@ -1493,7 +1499,7 @@
     "y": 2026
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Ki Han Kwon",
   "inst": "Kookmin University",
   "cc": "KR"
@@ -1515,7 +1521,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Javier A. Linares‐Pastén",
   "inst": "Lund University",
   "cc": "SE"
@@ -1559,7 +1565,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Atanas G. Atanasov",
   "inst": "Danube Private University",
   "cc": "AT"
@@ -1581,7 +1587,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Pedro Ferreira‐Santos",
   "inst": "Universidade de Vigo",
   "cc": "ES"
@@ -1603,7 +1609,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Manuela Pintado",
   "inst": "Universidade Católica Portuguesa",
   "cc": "PT"
@@ -1625,7 +1631,7 @@
     "y": 2025
    }
   ],
-  "seen": "2026-12-30",
+  "seen": "2027-01-02",
   "name": "Anna Laura Capriotti",
   "inst": "Sapienza University of Rome",
   "cc": "IT"
@@ -3609,5 +3615,27 @@
   "name": "Jikai Zhao",
   "inst": "Kansas State University",
   "cc": "US"
+ },
+ {
+  "id": "A5083426408",
+  "topics": [
+   "Functional foods and bioactives"
+  ],
+  "papers": [
+   {
+    "t": "Spray Drying of Aonla Juice Mixed With Giloy Extract for Process Optimization, Product Development and Characterization",
+    "u": "https://doi.org/10.1002/fsn3.72031",
+    "y": 2026
+   },
+   {
+    "t": "Development and characterisation of Prunus nepalensis fruit-aquafaba probiotic powder by vacuum freeze drying",
+    "u": "https://doi.org/10.1016/j.lwt.2026.119675",
+    "y": 2026
+   }
+  ],
+  "seen": "2027-01-02",
+  "name": "Amit Kumar Jaiswal",
+  "inst": "Technological University Dublin",
+  "cc": "IE"
  }
 ]

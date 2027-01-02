@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T21:22:59Z",
+ "generated": "2027-01-02T03:21:43Z",
  "records": [
   {
    "level": "Central",
@@ -15172,9 +15172,8 @@
  "sources": [
   {
    "name": "PhDFinder",
-   "ok": false,
-   "items": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 9
   },
   {
    "name": "Agristok",
@@ -15183,15 +15182,13 @@
   },
   {
    "name": "ResearchersJob",
-   "ok": false,
-   "items": 0,
-   "note": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "items": 10
   },
   {
    "name": "ResearchersJob (food)",
-   "ok": false,
-   "items": 0,
-   "note": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "items": 30
   },
   {
    "name": "Opportunities for Youth",
@@ -15261,7 +15258,7 @@
   {
    "name": "Lund University",
    "ok": true,
-   "items": 112
+   "items": 108
   },
   {
    "name": "Stockholm University",
@@ -15315,15 +15312,13 @@
   },
   {
    "name": "PhDFinder (food)",
-   "ok": false,
-   "items": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 20
   },
   {
    "name": "PhDFinder (analytical chemistry)",
-   "ok": false,
-   "items": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 20
   },
   {
    "name": "Wageningen University",
@@ -15358,7 +15353,7 @@
   {
    "name": "KTH",
    "ok": true,
-   "items": 80
+   "items": 77
   },
   {
    "name": "Umeå University",
@@ -15588,17 +15583,12 @@
   {
    "name": "Danube AgriFood (DAFM)",
    "url": "https://agrifoodmaster.eu/index.html",
-   "hint": ""
+   "hint": "deadline will be 28 February, 2027"
   },
   {
-   "name": "KAIST (MS or PhD)",
-   "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
-   "hint": "closed from 12 PM ~ 1PM) | Korean Standard Time (UTC+09:00) Address : #110, E 16-1 (YANG Boon S"
-  },
-  {
-   "name": "UST-KFRI · AI Food Biotech",
-   "url": "https://www.ust.ac.kr/prog/major/eng/sub03_03_02/AB/view.do?majorNo=36",
-   "hint": ""
+   "name": "GKS Embassy Track",
+   "url": "https://www.studyinkorea.go.kr/",
+   "hint": "close Why Korea More / Less The Appeal of Korea High-Quality Education Various Scholarship Oppo"
   },
   {
    "name": "PhD · Teagasc Walsh Scholars",
